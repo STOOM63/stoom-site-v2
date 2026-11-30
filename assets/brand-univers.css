@@ -1,0 +1,146 @@
+/* STOOM — prototype des univers graphiques.
+   Portée volontairement limitée au contenu principal de Fantasia.
+   Aucune modification du catalogue ni des scripts. */
+body[data-page="alkimiya"] main{
+  --universe-bg:#100e1a;
+  --universe-deep:#100d18;
+  --universe-panel:#20172b;
+  --universe-accent:#e0c58e;
+  --universe-secondary:#c8a9ee;
+  --universe-muted:#d1c5db;
+  --universe-line:rgba(224,197,142,.23);
+  --universe-violet:141,99,199;
+  --cyan:var(--universe-accent);
+  --blue:var(--universe-secondary);
+  --muted:var(--universe-muted);
+  --line:var(--universe-line);
+  position:relative;
+  isolation:isolate;
+  background:
+    radial-gradient(ellipse at 92% 10%,rgba(var(--universe-violet),.12),transparent 40%),
+    linear-gradient(180deg,var(--universe-bg),#151020 55%,var(--universe-deep));
+  color:#faf6f0;
+}
+body[data-page="alkimiya"] main .brand-hero{
+  position:relative; isolation:isolate;
+  padding:clamp(38px,5vw,76px) 0;
+  border-bottom:1px solid var(--universe-line);
+  background:linear-gradient(180deg,#0e1220 0%,#1b142b 60%,#171121 100%);
+}
+body[data-page="alkimiya"] main .brand-hero::before{
+  content:""; position:absolute; inset:0; z-index:0;
+  background:
+    radial-gradient(ellipse at 80% 45%,rgba(126,77,183,.30),transparent 50%),
+    radial-gradient(ellipse at 20% 5%,rgba(224,197,142,.09),transparent 38%),
+    linear-gradient(120deg,rgba(16,14,26,.2),transparent 55%);
+  pointer-events:none;
+}
+body[data-page="alkimiya"] main .brand-hero::after{
+  content:""; position:absolute; inset:0; width:auto;height:auto;
+  border:0;border-radius:0;box-shadow:none;
+  background-image:
+    repeating-linear-gradient(45deg,transparent 0 42px,rgba(224,197,142,.035) 42px 43px,transparent 43px 84px),
+    repeating-linear-gradient(-45deg,transparent 0 42px,rgba(224,197,142,.035) 42px 43px,transparent 43px 84px);
+  mask-image:radial-gradient(ellipse at 82% 45%,#000,transparent 68%);
+  pointer-events:none;z-index:0;
+}
+body[data-page="alkimiya"] main .brand-hero-grid{
+  grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(25px,4vw,60px);align-items:center;
+}
+body[data-page="alkimiya"] main .brand-copy h1{color:#faf5eb!important}
+body[data-page="alkimiya"] main .brand-copy h1>span{
+  color:var(--universe-accent)!important;
+  font-size:.72em!important;
+  font-weight:600!important;
+  letter-spacing:.01em!important;
+}
+body[data-page="alkimiya"] main .brand-copy p{color:#e0d6e8;font-weight:500;line-height:1.75}
+body[data-page="alkimiya"] main .brand-copy p>strong{
+  display:inline-block;color:var(--universe-accent);margin-bottom:6px;font-weight:700;font-size:1.08em;
+}
+body[data-page="alkimiya"] main .eyebrow{
+  background:transparent;border:0;border-radius:0;padding:0 0 7px;
+  border-bottom:1px solid var(--universe-line);color:var(--universe-accent);
+  box-shadow:none;letter-spacing:.13em;
+}
+body[data-page="alkimiya"] main .brand-actions .btn{
+  border-radius:5px;border:1px solid var(--universe-line);
+  color:#f5e5c4;background:rgba(224,197,142,.07);
+}
+body[data-page="alkimiya"] main .brand-actions .btn:hover{
+  border-color:var(--universe-accent);background:rgba(224,197,142,.12);transform:none;
+}
+body[data-page="alkimiya"] main .brand-visual.stoom-immersive{
+  --frame-accent:224,197,142;
+  border:1px solid rgba(224,197,142,.48);
+  border-radius:12px;
+  box-shadow:0 22px 65px #080510a0,0 0 0 5px rgba(224,197,142,.035),0 0 52px rgba(var(--universe-violet),.27);
+}
+body[data-page="alkimiya"] main .brand-visual.stoom-immersive::after{
+  box-shadow:inset 0 0 0 1px rgba(224,197,142,.13),inset 0 0 20px rgba(13,9,23,.17);
+}
+body[data-page="alkimiya"] main .section{
+  padding:clamp(36px,5vw,64px) 0;background:none;
+}
+body[data-page="alkimiya"] main .section-heading{
+  max-width:none;border-bottom:1px solid var(--universe-line);padding-bottom:20px;margin-bottom:20px;
+}
+body[data-page="alkimiya"] main .section-heading h2{color:#fff7e9!important}
+body[data-page="alkimiya"] main .section-heading h2::before{
+  width:44px;height:2px;border-radius:0;background:linear-gradient(90deg,var(--universe-accent),var(--universe-secondary));
+}
+body[data-page="alkimiya"] main .section-heading p{color:var(--universe-muted);font-weight:500}
+body[data-page="alkimiya"] main .catalog-toolbar{
+  border:1px solid var(--universe-line);border-radius:8px;
+  padding:14px 18px;background:rgba(21,15,32,.78);gap:16px;margin-bottom:22px;
+}
+body[data-page="alkimiya"] main .field label{color:var(--universe-accent)}
+body[data-page="alkimiya"] main .filter-select,body[data-page="alkimiya"] main .sort-select{
+  color:#f8f2ff;background:#21182c;border:1px solid var(--universe-line);border-radius:6px;
+}
+body[data-page="alkimiya"] main select option{background:#21182c;color:#f8f2ff}
+body[data-page="alkimiya"] main .product-count{color:#ded0e8}
+body[data-page="alkimiya"] main .product-grid{gap:20px}
+body[data-page="alkimiya"] main .product-card{
+  border:1px solid var(--universe-line);border-radius:8px;background:var(--universe-panel);box-shadow:none;
+}
+body[data-page="alkimiya"] main .product-card:hover{
+  transform:none;box-shadow:none;border-color:rgba(224,197,142,.52);
+}
+body[data-page="alkimiya"] main .product-image-wrap{
+  background:#fff;border-bottom:1px solid var(--universe-line);
+}
+body[data-page="alkimiya"] main .product-image{
+  background:#fff;object-fit:contain;filter:none;transform:none;
+}
+body[data-page="alkimiya"] main .product-card:hover .product-image{transform:none;opacity:1}
+body[data-page="alkimiya"] main .product-content{
+  background:linear-gradient(180deg,#251b31,#1b1426);padding:20px;
+}
+body[data-page="alkimiya"] main .product-content h2{
+  color:#fff6e8;font-size:1.2rem;font-weight:700!important;
+}
+body[data-page="alkimiya"] main .product-flavour,body[data-page="alkimiya"] main .product-description{
+  color:var(--universe-muted);font-weight:500;
+}
+body[data-page="alkimiya"] main .tag-mini{
+  border-color:var(--universe-line);background:#30243c;color:#e5d7ed;border-radius:4px;
+}
+body[data-page="alkimiya"] main .available{
+  color:var(--universe-muted);border-bottom-color:var(--universe-line);
+}
+body[data-page="alkimiya"] main :is(a,button,select):focus-visible{
+  outline:2px solid var(--universe-accent);outline-offset:3px;
+}
+@media(max-width:980px){
+  body[data-page="alkimiya"] main .brand-hero-grid{grid-template-columns:1fr}
+  body[data-page="alkimiya"] main .brand-visual.stoom-immersive{max-width:760px;margin:0 auto}
+}
+@media(max-width:640px){
+  body[data-page="alkimiya"] main .brand-hero{padding:30px 0}
+  body[data-page="alkimiya"] main .brand-copy p{font-size:.88rem}
+  body[data-page="alkimiya"] main .brand-copy h1>span{font-size:.65em!important}
+  body[data-page="alkimiya"] main .catalog-toolbar{padding:12px;gap:10px}
+  body[data-page="alkimiya"] main .product-grid{gap:14px}
+  body[data-page="alkimiya"] main .product-content{padding:16px}
+}
