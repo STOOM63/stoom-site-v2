@@ -1,6 +1,6 @@
 /* STOOM : finitions des 13 univers signalés. Aucun changement de contenu ni des médias. */
 main[data-universe="leperfectmatch"][data-scene-refined]{--r-bg:#101326;--r-panel:#20182d;--r-ink:#f0f3ff;--r-muted:#d2c8e3;--r-accent:#ffa4df;--r-alt:#7ebcff;--r-g1:#1457ad;--r-g2:#ae287e;--r-radius:12px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 41px,currentColor 42px 43px,transparent 44px 85px),repeating-linear-gradient(0deg,transparent 0 41px,currentColor 42px 43px,transparent 44px 85px);}
-main[data-universe="maitrevapotier"][data-scene-refined]{--r-bg:#f7f0e5;--r-panel:#fffdf7;--r-ink:#2c2430;--r-muted:#635664;--r-accent:#784b35;--r-alt:#73577d;--r-g1:#ebcc97;--r-g2:#e6bcc8;--r-radius:4px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 5px,currentColor 6px,transparent 7px 12px),repeating-linear-gradient(0deg,transparent 0 5px,currentColor 6px,transparent 7px 12px);}
+main[data-universe="maitrevapotier"][data-scene-refined]{--r-bg:#101927;--r-panel:#1d2938;--r-ink:#f8f2e7;--r-muted:#d1d2d5;--r-accent:#e4c69a;--r-alt:#b6c4d7;--r-g1:#334c68;--r-g2:#86684a;--r-radius:6px;--r-pattern:repeating-linear-gradient(45deg,transparent 0 52px,currentColor 53px,transparent 54px 106px),repeating-linear-gradient(-45deg,transparent 0 52px,currentColor 53px,transparent 54px 106px);}
 main[data-universe="tornadoliq"][data-scene-refined]{--r-bg:#0b1020;--r-panel:#19142c;--r-ink:#f4f8ff;--r-muted:#ccd0e3;--r-accent:#e2f88a;--r-alt:#8cbfff;--r-g1:#243fbc;--r-g2:#791ca2;--r-radius:3px;--r-pattern:repeating-linear-gradient(128deg,transparent 0 45px,currentColor 46px 48px,transparent 49px 100px);}
 main[data-universe="biggybear"][data-scene-refined]{--r-bg:#f8f0f0;--r-panel:#fffdfc;--r-ink:#31243a;--r-muted:#67576d;--r-accent:#8c436f;--r-alt:#4d7054;--r-g1:#f0c5d9;--r-g2:#d9e3bc;--r-radius:18px;--r-pattern:repeating-radial-gradient(circle at 85% 50%,transparent 0 35px,currentColor 36px 37px,transparent 38px 70px);}
 main[data-universe="petitnuage"][data-scene-refined]{--r-bg:#eef3ef;--r-panel:#fffdf7;--r-ink:#243940;--r-muted:#4b6269;--r-accent:#216d72;--r-alt:#866334;--r-g1:#b9e0db;--r-g2:#f4d6aa;--r-radius:16px;--r-pattern:repeating-radial-gradient(ellipse at 82% 100%,transparent 0 30px,currentColor 31px 32px,transparent 33px 60px);}
@@ -126,3 +126,18 @@ body main:is([data-universe="origins"],[data-universe="jnr"])[data-scene-refined
  position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;background:#fff;display:block;
 }
 body main[data-universe="lafabriquefrancaise"][data-scene-refined] .product-image-wrap{background:#fff}
+
+/* Maître Vapotier : bleu encre et champagne. */
+body main[data-universe="maitrevapotier"][data-scene-refined]{
+ background:radial-gradient(ellipse at 92% 10%,#384b6029,transparent 44%),linear-gradient(180deg,#101927,#152131 50%,#101927);
+}
+body main[data-universe="maitrevapotier"][data-scene-refined] .brand-hero{
+ background:radial-gradient(ellipse at 86% 37%,#7d664b4d,transparent 56%),radial-gradient(ellipse at 22% 12%,#354d6970,transparent 58%),linear-gradient(160deg,#111b29,#182536 62%,#131e2d);
+}
+body main[data-universe="maitrevapotier"][data-scene-refined] .brand-hero::after{opacity:.13;mask-image:radial-gradient(ellipse at 80% 47%,#000,transparent 77%)}
+body main[data-universe="maitrevapotier"][data-scene-refined] .brand-visual.stoom-immersive{
+ border:1px solid #d5b98c99;box-shadow:0 0 0 4px #d5b98c12,0 0 0 5px #d5b98c44,0 22px 48px #070d1588;border-radius:4px;
+}
+body main[data-universe="maitrevapotier"][data-scene-refined] .product-card{border-color:#d5b98c44}
+body main[data-universe="maitrevapotier"][data-scene-refined] .product-content{background:linear-gradient(155deg,#233143,#1a2534)}
+body main[data-universe="maitrevapotier"][data-scene-refined] .product-content h2{color:#f8f2e7}
