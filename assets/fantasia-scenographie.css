@@ -1,0 +1,110 @@
+/* Prototype Fantasia : scénographie, sans modifier les images ni le catalogue. */
+body main[data-universe="alkimiya"]{
+ --f-gold:#e5c992;--f-muted:#b8a585;--f-line:#bca16c55;
+ background:
+ radial-gradient(ellipse at 12% 20%,#422a592b,transparent 44%),
+ radial-gradient(ellipse at 95% 58%,#38255040,transparent 38%),
+ linear-gradient(180deg,#100e1a,#191126 48%,#100d17);
+}
+body main[data-universe="alkimiya"] .brand-hero{
+ padding:clamp(44px,6vw,88px) 0;
+ background:radial-gradient(ellipse at 75% 42%,#43266199,transparent 59%),linear-gradient(180deg,#101321,#171122 86%,#1b1427);
+ border-bottom:0;
+ overflow:hidden;
+}
+body main[data-universe="alkimiya"] .brand-hero::before{
+ background:radial-gradient(ellipse at 78% 45%,#8d63c72e,transparent 48%),linear-gradient(90deg,#100e1a70,transparent 60%);
+}
+body main[data-universe="alkimiya"] .brand-hero::after{
+ background-image:repeating-linear-gradient(45deg,transparent 0 40px,#c6aa7620 40px 41px,transparent 41px 82px),repeating-linear-gradient(-45deg,transparent 0 40px,#c6aa7620 40px 41px,transparent 41px 82px);
+ mask-image:radial-gradient(ellipse at 84% 45%,#000 0,transparent 72%);
+}
+body main[data-universe="alkimiya"] .brand-hero-grid{
+ grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(30px,5vw,76px);
+}
+body main[data-universe="alkimiya"] .brand-copy{
+ position:relative;padding:14px 0 16px;
+}
+body main[data-universe="alkimiya"] .brand-copy .eyebrow{
+ border:0;border-bottom:1px solid var(--f-line);padding:0 0 10px;letter-spacing:.18em;color:var(--f-gold);
+}
+body main[data-universe="alkimiya"] .brand-copy h1{
+ margin-top:22px;margin-bottom:26px;
+ font-size:clamp(2.6rem,5vw,5.2rem)!important;
+ letter-spacing:-.05em!important;
+}
+body main[data-universe="alkimiya"] .brand-copy h1>span{
+ color:var(--f-gold)!important;letter-spacing:.08em!important;font-size:.57em!important;
+}
+body main[data-universe="alkimiya"] .brand-copy p{
+ border-left:1px solid var(--f-line);padding-left:17px;color:#e3dce9;font-weight:500;
+}
+body main[data-universe="alkimiya"] .brand-copy p strong{color:var(--f-gold)}
+body main[data-universe="alkimiya"] .brand-visual.stoom-immersive{
+ min-height:0;height:auto;max-height:none;overflow:visible;
+ border:1px solid #d5b77f99;border-radius:4px;
+ box-shadow:0 0 0 6px #c7a86f12,0 0 0 7px #c7a86f30,0 24px 60px #080510a0;
+ background:transparent;
+}
+body main[data-universe="alkimiya"] .brand-visual.stoom-immersive::before{
+ content:none!important;display:none!important;
+}
+body main[data-universe="alkimiya"] .brand-visual.stoom-immersive::after{
+ inset:7px;box-shadow:none;border:1px solid #e5c99255;border-radius:2px;
+}
+body main[data-universe="alkimiya"] .brand-visual.stoom-immersive>img{
+ display:block;width:100%;height:auto;max-height:none;
+ aspect-ratio:1536/970;object-fit:cover;object-position:center top;border-radius:3px;
+}
+body main[data-universe="alkimiya"] .fantasia-divider{
+ display:flex;align-items:center;justify-content:center;gap:16px;
+ color:var(--f-gold);max-width:1120px;width:calc(100% - 48px);margin:0 auto;
+}
+body main[data-universe="alkimiya"] .fantasia-divider::before,
+body main[data-universe="alkimiya"] .fantasia-divider::after{
+ content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--f-line));
+}
+body main[data-universe="alkimiya"] .fantasia-divider::after{transform:scaleX(-1)}
+body main[data-universe="alkimiya"] .fantasia-divider svg{width:96px;height:36px;flex:none;display:block}
+body main[data-universe="alkimiya"] #catalogue{padding-top:clamp(26px,4vw,48px)}
+body main[data-universe="alkimiya"] #catalogue .section-heading{
+ text-align:center;border:0;max-width:780px;margin:0 auto 30px;padding:0;
+}
+body main[data-universe="alkimiya"] .section-heading h2::before{display:none}
+body main[data-universe="alkimiya"] .section-heading h2 span{color:var(--f-gold)}
+body main[data-universe="alkimiya"] .section-heading p{margin:12px auto 0;color:#d9cfe0;max-width:650px}
+body main[data-universe="alkimiya"] .catalog-toolbar{
+ border:1px solid #bca16c42;border-radius:5px;background:#1a1424;padding:16px 18px;
+}
+body main[data-universe="alkimiya"] .product-grid{gap:clamp(13px,2vw,24px)}
+body main[data-universe="alkimiya"] .product-card{
+ border-radius:5px;border-color:#bca16c44;background:#20172b;
+ box-shadow:0 8px 20px #08051033;
+}
+body main[data-universe="alkimiya"] .product-image-wrap{
+ aspect-ratio:1/1;height:auto;padding:0;background:#fff;
+ border-bottom:1px solid #bca16c44;
+}
+body main[data-universe="alkimiya"] .product-image-wrap .product-image{object-fit:contain;background:#fff}
+body main[data-universe="alkimiya"] .product-content{
+ background:linear-gradient(180deg,#271e32,#1d1626);padding:18px;
+}
+body main[data-universe="alkimiya"] .product-content h2{
+ font-size:1.15rem;font-weight:700!important;color:#fff4e3;
+ padding-bottom:10px;border-bottom:1px solid #c7a86f32;
+}
+body main[data-universe="alkimiya"] .tag-mini{background:#30253c;border-color:#bca16c42;color:#eadac0}
+@media(max-width:980px){
+ body main[data-universe="alkimiya"] .brand-hero-grid{grid-template-columns:1fr}
+ body main[data-universe="alkimiya"] .brand-visual.stoom-immersive{max-width:760px;margin:0 auto}
+}
+@media(max-width:640px){
+ body main[data-universe="alkimiya"] .brand-hero{padding:32px 0}
+ body main[data-universe="alkimiya"] .brand-copy{padding:0}
+ body main[data-universe="alkimiya"] .brand-copy h1{font-size:clamp(2.4rem,10vw,3.8rem)!important;margin:16px 0 20px}
+ body main[data-universe="alkimiya"] .brand-copy p{padding-left:12px}
+ body main[data-universe="alkimiya"] .fantasia-divider{width:calc(100% - 36px);gap:10px}
+ body main[data-universe="alkimiya"] .fantasia-divider svg{width:72px}
+ body main[data-universe="alkimiya"] .catalog-toolbar{padding:12px}
+ body main[data-universe="alkimiya"] .product-content{padding:14px}
+}
