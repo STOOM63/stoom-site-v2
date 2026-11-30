@@ -64,7 +64,7 @@ body .brand-copy h1 > span {
 }
 body .brand-copy h1 > br:has(+ span) { display: none; }
 body .section-heading h2, body .section-title h2,
-body .section-head h2, body .material-content h2,
+body .section-head h2, body .material-banner .material-content h2,
 body .home-panel h2, body .brand-local-copy h2,
 body .final-card h2 {
   font-size: clamp(1.65rem, 2.8vw, 2.85rem) !important;
