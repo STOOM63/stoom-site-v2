@@ -48,6 +48,14 @@
   "bouton": "Découvrir"
     },
   {
+    "titre": "Al-Kimiya – Fantasia",
+    "categorie": "E-liquides 50 ml",
+    "description": "Six références de la gamme Fantasia. Informations sur les recettes et caractéristiques techniques.",
+    "image": "uploads/alkimiya%20vignette.png",
+    "lien": "alkimiya.html",
+    "bouton": "Voir les références"
+  },
+  {
     "titre": "Biggy Bear",
     "categorie": "E-liquides Fruités",
     "description": "Grands formats, prix mini !",
