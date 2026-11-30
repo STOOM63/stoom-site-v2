@@ -1,0 +1,92 @@
+/* STOOM : finitions des 13 univers signalés. Aucun changement de contenu ni des médias. */
+main[data-universe="leperfectmatch"][data-scene-refined]{--r-bg:#101326;--r-panel:#20182d;--r-ink:#f0f3ff;--r-muted:#d2c8e3;--r-accent:#ffa4df;--r-alt:#7ebcff;--r-g1:#1457ad;--r-g2:#ae287e;--r-radius:12px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 41px,currentColor 42px 43px,transparent 44px 85px),repeating-linear-gradient(0deg,transparent 0 41px,currentColor 42px 43px,transparent 44px 85px);}
+main[data-universe="maitrevapotier"][data-scene-refined]{--r-bg:#f7f0e5;--r-panel:#fffdf7;--r-ink:#2c2430;--r-muted:#635664;--r-accent:#784b35;--r-alt:#73577d;--r-g1:#ebcc97;--r-g2:#e6bcc8;--r-radius:4px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 5px,currentColor 6px,transparent 7px 12px),repeating-linear-gradient(0deg,transparent 0 5px,currentColor 6px,transparent 7px 12px);}
+main[data-universe="tornadoliq"][data-scene-refined]{--r-bg:#0b1020;--r-panel:#19142c;--r-ink:#f4f8ff;--r-muted:#ccd0e3;--r-accent:#e2f88a;--r-alt:#8cbfff;--r-g1:#243fbc;--r-g2:#791ca2;--r-radius:3px;--r-pattern:repeating-linear-gradient(128deg,transparent 0 45px,currentColor 46px 48px,transparent 49px 100px);}
+main[data-universe="biggybear"][data-scene-refined]{--r-bg:#f8f0f0;--r-panel:#fffdfc;--r-ink:#31243a;--r-muted:#67576d;--r-accent:#8c436f;--r-alt:#4d7054;--r-g1:#f0c5d9;--r-g2:#d9e3bc;--r-radius:18px;--r-pattern:repeating-radial-gradient(circle at 85% 50%,transparent 0 35px,currentColor 36px 37px,transparent 38px 70px);}
+main[data-universe="petitnuage"][data-scene-refined]{--r-bg:#eef3ef;--r-panel:#fffdf7;--r-ink:#243940;--r-muted:#4b6269;--r-accent:#216d72;--r-alt:#866334;--r-g1:#b9e0db;--r-g2:#f4d6aa;--r-radius:16px;--r-pattern:repeating-radial-gradient(ellipse at 82% 100%,transparent 0 30px,currentColor 31px 32px,transparent 33px 60px);}
+main[data-universe="sixvape"][data-scene-refined]{--r-bg:#111c31;--r-panel:#24223b;--r-ink:#fff4ed;--r-muted:#ded5e5;--r-accent:#ffa9b9;--r-alt:#7ce5dc;--r-g1:#de6574;--r-g2:#197b99;--r-radius:6px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 35px,currentColor 36px 37px,transparent 38px 72px),repeating-linear-gradient(0deg,transparent 0 54px,currentColor 55px 56px,transparent 57px 110px);}
+main[data-universe="fighterfuel"][data-scene-refined]{--r-bg:#191316;--r-panel:#302020;--r-ink:#fff3df;--r-muted:#e0cfc8;--r-accent:#f4c078;--r-alt:#f09282;--r-g1:#a4442b;--r-g2:#655030;--r-radius:3px;--r-pattern:repeating-linear-gradient(45deg,transparent 0 55px,currentColor 56px 58px,transparent 59px 110px);}
+main[data-universe="prestige"][data-scene-refined]{--r-bg:#eaf5ef;--r-panel:#fffefa;--r-ink:#263e37;--r-muted:#50685e;--r-accent:#216953;--r-alt:#816531;--r-g1:#c5e8dd;--r-g2:#e5e9be;--r-radius:12px;--r-pattern:repeating-radial-gradient(ellipse at 100% 0,transparent 0 40px,currentColor 41px 42px,transparent 43px 80px);}
+main[data-universe="liquideo"][data-scene-refined]{--r-bg:#f4eff9;--r-panel:#fff;--r-ink:#352640;--r-muted:#65576f;--r-accent:#69399d;--r-alt:#77529e;--r-g1:#d6c1ed;--r-g2:#e8d8f6;--r-radius:10px;--r-pattern:repeating-radial-gradient(circle at 85% 50%,transparent 0 35px,currentColor 36px 37px,transparent 38px 70px);}
+main[data-universe="shojo"][data-scene-refined]{--r-bg:#141121;--r-panel:#24152c;--r-ink:#fff2fd;--r-muted:#e3d2e8;--r-accent:#ff9fdb;--r-alt:#a7b9ff;--r-g1:#952371;--r-g2:#253b98;--r-radius:5px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 41px,currentColor 42px 43px,transparent 44px 85px),repeating-linear-gradient(0deg,transparent 0 41px,currentColor 42px 43px,transparent 44px 85px);}
+main[data-universe="cebueno"][data-scene-refined]{--r-bg:#21140e;--r-panel:#36251b;--r-ink:#fff0d6;--r-muted:#e5d1bd;--r-accent:#f0c17f;--r-alt:#d9aa87;--r-g1:#9f5d28;--r-g2:#694421;--r-radius:5px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 5px,currentColor 6px,transparent 7px 12px),repeating-linear-gradient(0deg,transparent 0 5px,currentColor 6px,transparent 7px 12px);}
+main[data-universe="fruityfuel"][data-scene-refined]{--r-bg:#fff5e9;--r-panel:#fffdf9;--r-ink:#352c2b;--r-muted:#6a5850;--r-accent:#a84938;--r-alt:#537043;--r-g1:#f9d1a2;--r-g2:#f3bdc0;--r-radius:10px;--r-pattern:repeating-radial-gradient(ellipse at 82% 100%,transparent 0 30px,currentColor 31px 32px,transparent 33px 60px);}
+main[data-universe="catvengers"][data-scene-refined]{--r-bg:#111a2b;--r-panel:#202b40;--r-ink:#f5f6fa;--r-muted:#ced8e5;--r-accent:#ffd27c;--r-alt:#91cdf6;--r-g1:#204b92;--r-g2:#9e3a40;--r-radius:5px;--r-pattern:radial-gradient(circle,currentColor 1.2px,transparent 1.8px);}
+body main[data-universe][data-scene-refined]{
+ --u-bg:var(--r-bg);--u-panel:var(--r-panel);--u-accent:var(--r-accent);--u-secondary:var(--r-alt);
+ --u-muted:var(--r-muted);--cyan:var(--r-accent);--blue:var(--r-alt);--muted:var(--r-muted);
+ --scene-line:color-mix(in srgb,var(--r-accent) 32%,transparent);
+ --u-line:var(--scene-line);--line:var(--scene-line);--scene-radius:var(--r-radius);
+ color:var(--r-ink);
+ background:radial-gradient(ellipse at 0% 40%,color-mix(in srgb,var(--r-g1) 18%,transparent),transparent 40%),radial-gradient(ellipse at 100% 70%,color-mix(in srgb,var(--r-g2) 20%,transparent),transparent 42%),var(--r-bg);
+}
+body main[data-universe][data-scene-refined] .brand-hero{
+ padding:clamp(36px,5vw,70px) 0;
+ background:radial-gradient(ellipse at 95% 32%,color-mix(in srgb,var(--r-g2) 62%,transparent),transparent 58%),radial-gradient(ellipse at 15% 2%,color-mix(in srgb,var(--r-g1) 55%,transparent),transparent 60%),var(--r-bg);
+}
+body main[data-universe][data-scene-refined] .brand-hero::before{
+ background:linear-gradient(90deg,color-mix(in srgb,var(--r-bg) 85%,transparent),transparent 67%);z-index:0;
+}
+body main[data-universe][data-scene-refined] .brand-hero::after{
+ color:var(--r-accent);background-image:var(--r-pattern);opacity:.12;mask-image:linear-gradient(90deg,transparent 8%,#000 85%);z-index:0;
+}
+body main[data-universe="catvengers"][data-scene-refined] .brand-hero::after{background-size:13px 13px;opacity:.24;mask-image:linear-gradient(120deg,transparent 30%,#000 100%)}
+body main[data-universe="leperfectmatch"][data-scene-refined] .brand-hero{background:radial-gradient(ellipse at 12% 60%,#174b8d99,transparent 52%),radial-gradient(ellipse at 92% 38%,#a326777d,transparent 55%),#111326}
+body main[data-universe="sixvape"][data-scene-refined] .brand-hero{background:linear-gradient(120deg,#13263b 12%,#25314d 40%,#683d60 80%,#a95966)}
+body main[data-universe="tornadoliq"][data-scene-refined] .brand-hero::after{opacity:.23;mask-image:linear-gradient(90deg,transparent 25%,#000)}
+body main[data-universe][data-scene-refined] .brand-hero-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,5vw,64px)}
+body main[data-universe][data-scene-refined] .brand-copy h1,body main[data-universe][data-scene-refined] .section-heading h2{color:var(--r-ink)!important}
+body main[data-universe][data-scene-refined] .brand-copy h1>span{color:var(--r-accent)!important}
+body main[data-universe][data-scene-refined] .brand-copy p,body main[data-universe][data-scene-refined] .section-heading p{color:var(--r-muted)}
+body main[data-universe][data-scene-refined] .brand-copy p strong,body main[data-universe][data-scene-refined] .eyebrow{color:var(--r-accent)}
+body main[data-universe][data-scene-refined] .brand-visual.stoom-immersive{
+ border:1px solid var(--scene-line);border-radius:var(--r-radius);min-height:0;height:auto;max-height:none;overflow:hidden;
+ box-shadow:0 0 0 5px color-mix(in srgb,var(--r-accent) 11%,transparent),0 0 0 6px var(--scene-line),0 20px 46px #0a071b33;
+}
+body main[data-universe][data-scene-refined] .brand-visual.stoom-immersive>img{
+ display:block;width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:auto;margin:0;
+}
+body main[data-universe][data-scene-refined] .brand-visual.stoom-immersive::before{content:none!important;display:none!important}
+body main[data-universe][data-scene-refined] .brand-visual.stoom-immersive::after{inset:0;box-shadow:inset 0 0 0 1px var(--scene-line)}
+/* Les bandeaux très larges restent intégralement visibles dans une scène décorative, sans duplication. */
+body main:is([data-universe="sixvape"],[data-universe="prestige"],[data-universe="liquideo"],[data-universe="shojo"],[data-universe="fighterfuel"])[data-scene-refined] .brand-visual.stoom-immersive{
+ padding:clamp(20px,3vw,42px) 0;
+ background:radial-gradient(ellipse at 12% 0%,color-mix(in srgb,var(--r-g1) 64%,transparent),transparent 65%),radial-gradient(ellipse at 90% 100%,color-mix(in srgb,var(--r-g2) 66%,transparent),transparent 65%),var(--r-panel);
+}
+body main[data-universe][data-scene-refined] .local-strip{padding:0!important;background:transparent;box-shadow:none;border:0}
+body main[data-universe][data-scene-refined] .local-strip-inner{min-height:0;padding-top:12px;padding-bottom:12px;border-top:1px solid var(--scene-line);border-bottom:1px solid var(--scene-line)}
+body main[data-universe][data-scene-refined] .local-strip-item{border-color:var(--scene-line)}
+body main[data-universe][data-scene-refined] .local-strip-item :is(strong,a){color:var(--r-ink)}
+body main[data-universe][data-scene-refined] .scene-divider{margin-top:20px;gap:14px}
+body main[data-universe][data-scene-refined] .scene-divider span{width:128px;height:60px}
+body main[data-universe][data-scene-refined] .catalog-toolbar,body main[data-universe][data-scene-refined] :is(.catalog-intro,.brand-local-copy,.brand-local-info,.faq-item,.final-card){
+ background:var(--r-panel);border-color:var(--scene-line);border-radius:var(--r-radius);
+}
+body main[data-universe][data-scene-refined] :is(.catalog-intro,.brand-local-copy,.faq-item,.final-card) p,
+body main[data-universe][data-scene-refined] .brand-local-info span{color:var(--r-muted)}
+body main[data-universe][data-scene-refined] :is(.catalog-intro strong,.brand-local-copy h2,.final-card h2,.faq-item h3,.product-count){color:var(--r-ink)!important}
+body main[data-universe][data-scene-refined] :is(.filter-select,.sort-select){background:var(--r-panel);color:var(--r-ink);border-color:var(--scene-line);appearance:auto;-webkit-appearance:menulist}
+body main[data-universe][data-scene-refined] select option{background:var(--r-panel);color:var(--r-ink)}
+body main[data-universe][data-scene-refined] :is(.brand-actions,.final-actions) .btn{
+ color:var(--r-accent);background:var(--r-panel);border:1px solid var(--scene-line);box-shadow:none;
+}
+body main[data-universe][data-scene-refined] .product-card{background:var(--r-panel);border-color:var(--scene-line);border-radius:var(--r-radius);box-shadow:0 5px 16px #0a071b12}
+body main[data-universe][data-scene-refined] .product-content{background:var(--r-panel)}
+body main[data-universe][data-scene-refined] .product-content h2{color:var(--r-ink);border-color:var(--scene-line)}
+body main[data-universe][data-scene-refined] :is(.product-flavour,.product-description,.available){color:var(--r-muted)}
+body main[data-universe][data-scene-refined] .tag-mini{background:color-mix(in srgb,var(--r-accent) 8%,var(--r-panel));color:var(--r-ink);border-color:var(--scene-line)}
+/* Packshots : cadre carré, blanc uniforme, produit entier, sans marges internes imposées. */
+body main:is([data-universe="biggybear"],[data-universe="fighterfuel"],[data-universe="prestige"],[data-universe="liquideo"],[data-universe="cebueno"],[data-universe="fruityfuel"],[data-universe="catvengers"])[data-scene-refined] .product-image-wrap{
+ position:relative;display:block;width:100%;aspect-ratio:1/1;height:auto;min-height:0;max-height:none;padding:0;overflow:hidden;background:#fff;
+}
+body main:is([data-universe="biggybear"],[data-universe="fighterfuel"],[data-universe="prestige"],[data-universe="liquideo"],[data-universe="cebueno"],[data-universe="fruityfuel"],[data-universe="catvengers"])[data-scene-refined] .product-image-wrap .product-image{
+ position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;background:#fff;display:block;
+}
+@media(max-width:980px){
+ body main[data-universe][data-scene-refined] .brand-hero-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ body main[data-universe][data-scene-refined] .brand-hero{padding:30px 0}
+ body main[data-universe][data-scene-refined] .local-strip-inner{padding-top:6px;padding-bottom:6px}
+ body main[data-universe][data-scene-refined] .scene-divider span{width:90px;height:45px}
+}
