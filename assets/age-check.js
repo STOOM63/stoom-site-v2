@@ -67,6 +67,21 @@ loadAssistant();
     @media(max-width:480px){.age-overlay{padding:clamp(100px,17svh,155px) 20px clamp(32px,5svh,52px)}.age-box{padding:26px 19px 23px;border-radius:24px}.age-overlay .age-box h2{font-size:clamp(1.95rem,7.8vw,2.65rem)!important}.age-overlay .age-logo.stoom-new-logo{margin-bottom:20px!important}.age-warning{padding:11px;gap:10px;font-size:.82rem}.age-warning>span:last-child{padding-left:10px}.age-eighteen{flex-basis:42px;height:42px}.age-small{font-size:.67rem;gap:5px}.age-small::before,.age-small::after{width:12px}}
     @media(max-height:650px){.age-overlay{padding-top:65px;padding-bottom:24px}.age-box{padding:20px 18px}.age-overlay .age-logo.stoom-new-logo{margin-bottom:12px!important}.age-box p{margin-bottom:14px}.age-warning{margin-bottom:14px}.age-small{margin-top:14px}.age-btn{min-height:48px}}
     @media(prefers-reduced-motion:reduce){.age-box::after,.age-title-shine,.age-btn-ok::after,.age-electric-glint{animation:none!important}}
+  
+    /* Halo optique : lumière chaude, diffusion douce et reflet mobile. */
+    .age-box{border-color:#ffe3ab;box-shadow:0 20px 60px #000b,0 0 7px #ffe2a8b3,0 0 25px #e9b65a55,0 0 54px #d8a35925,inset 0 0 25px #ffdca51c}
+    .age-box::before{background:radial-gradient(ellipse 75% 7% at 50% 0%,#ffe4b799,transparent 90%),radial-gradient(ellipse 70% 8% at 50% 100%,#ffce7e9e,transparent 100%),linear-gradient(125deg,#b5e5f31a 0%,transparent 20%,transparent 80%,#e8c79818)}
+    .age-box::after{padding:2px;opacity:1;background:linear-gradient(115deg,transparent 14%,#f1c47b 31%,#fff4d5 39%,#fffdf2 42%,#e4ad55 48%,transparent 56%,transparent 67%,#ffdc9b 78%,transparent 87%);background-size:260% 100%;animation:stoomAgeSweep 5.5s linear infinite;filter:drop-shadow(0 0 5px #ffd58a)}
+    .age-title-shine{filter:drop-shadow(0 0 5px #ffd18b80) drop-shadow(0 0 15px #e9ad544f)}
+    .age-title-electric{z-index:1;filter:drop-shadow(0 0 3px #fff3c8) drop-shadow(0 0 9px #ffbd52) drop-shadow(0 0 16px #f4a73988)}
+    .age-title-electric .age-electric-glint{stroke-width:3.2;stroke-dasharray:18 82;animation-duration:4.5s}
+    .age-warning{border-color:#e8c590;box-shadow:0 0 8px #f1c57b45,0 0 21px #f1c57b24,inset 0 0 14px #f1c57b15}
+    .age-eighteen{box-shadow:0 0 7px #ffd79580,0 0 17px #e8ba5b40}
+    .age-btn-ok{box-shadow:0 0 8px #ffe6b48c,0 0 24px #e9b65a66,0 0 40px #d9a24b24,inset 0 0 16px #fff2cc9c}
+    .age-btn-ok::after{background:linear-gradient(150deg,transparent 34%,#fff1c833 40%,#fff9e0aa 46%,#fffefaee 49%,#fff1c866 54%,transparent 64%);background-size:250% 130%;animation-duration:4.8s}
+    @keyframes stoomAgeHalo{0%,100%{opacity:.55}50%{opacity:.9}}
+    .age-box::before{animation:stoomAgeHalo 6s ease-in-out infinite}
+    @media(prefers-reduced-motion:reduce){.age-box::before{animation:none!important;opacity:.8}}
   `;
   document.head.appendChild(style);
 
