@@ -3739,6 +3739,14 @@ body[data-page="home"] main #stoom-stock-neon{
 #stoom-stock-neon .stock-neon-label{display:block;margin:16px auto 0;font-size:clamp(1.05rem,3.3vw,2.5rem);font-weight:750;line-height:1.23;color:#f0fbff;text-shadow:0 0 8px #8eeaff70,0 0 22px #55d4ff40;letter-spacing:.015em}
 #stoom-stock-neon .stock-word{display:inline-block;white-space:nowrap}
 #stoom-stock-neon .stock-letter{display:inline-block;animation:stockNeonIgnite .85s ease-out var(--delay,0s) 1 both}
+/* Le compteur reste lisible : onde lumineuse continue, décalée caractère par caractère. */
+#stoom-stock-neon .stock-neon-number .stock-letter{animation:stockNeonContinuous 3.6s ease-in-out var(--delay,0s) infinite both}
+@keyframes stockNeonContinuous{
+  0%,100%{color:#92bbc8;text-shadow:0 0 3px #55d4ff55}
+  18%,36%{color:#f4ffff;text-shadow:0 0 8px #c5ffff,0 0 24px #55d4ffbb,0 0 45px #55d4ff66}
+  65%{color:#c4eaf3;text-shadow:0 0 5px #8eeaff77,0 0 15px #55d4ff44}
+}
+
 #stoom-stock-neon .stock-neon-line{height:3px;width:min(78%,540px);margin:24px auto 19px;border-radius:20px;background:linear-gradient(90deg,#55d4ff22,#70dfff,#ccfff4,#6dffb7,#6dffb722);box-shadow:0 0 9px #8eeaffcc,0 0 22px #55d4ff88;animation:stockNeonLine 1.8s ease-in-out 2 both}
 #stoom-stock-neon .stock-neon-detail{font-size:clamp(.84rem,1.6vw,1.08rem);color:#e1eaf0;font-weight:550;line-height:1.5;margin:0}
 #stoom-stock-neon .stock-neon-detail span{color:#8eeaff;margin:0 6px}
