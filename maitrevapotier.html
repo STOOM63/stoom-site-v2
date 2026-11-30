@@ -23,7 +23,7 @@
   <meta property="og:title" content="Maître Vapotier à Clermont-Ferrand | STOOM">
   <meta property="og:description" content="Retrouvez les e-liquides Maître Vapotier aux profils fruités, frais, gourmands et classiques chez STOOM Clermont-Ferrand.">
   <meta property="og:url" content="https://stoom.fr/maitrevapotier.html">
-  <meta property="og:image" content="https://stoom.fr/uploads/headmaitrevapotier.webp">
+  <meta property="og:image" content="https://stoom.fr/uploads/maitrevapotierfinal.webp">
   <meta property="og:image:alt" content="E-liquides Maître Vapotier disponibles chez STOOM Clermont-Ferrand">
 
   <!-- X / Twitter -->
@@ -32,7 +32,7 @@
   <meta name="twitter:description" content="Des e-liquides français aux profils fruités, frais, gourmands et classiques, à découvrir chez STOOM Clermont-Ferrand.">
   <meta name="twitter:image" content="https://stoom.fr/uploads/maitrevapotierfinal.webp">
 <link rel="stylesheet" href="assets/style.css">
-  <link rel="preload" as="image" href="uploads/headmaitrevapotier.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="uploads/maitrevapotierfinal.webp" fetchpriority="high">
 
   <!-- Données structurées : page de marque et boutique locale -->
   <script type="application/ld+json">
@@ -1490,13 +1490,9 @@
           </div>
         </div>
 
-        <aside class="brand-visual" aria-label="Univers Maître Vapotier">
-          <img src="uploads/headmaitrevapotier.webp" alt="Univers des e-liquides Maître Vapotier chez STOOM Clermont-Ferrand" fetchpriority="high" decoding="async">
-          <div class="brand-visual-content">
-            <span>Fruité · Frais · Gourmand · Classique</span>
-            <strong>Un univers français élégant, coloré et gourmand.</strong>
-            <p>Des recettes pensées autour des fruits, de la fraîcheur, des classiques et des notes gourmandes, à découvrir directement en boutique.</p>
-          </div>
+        <aside class="brand-visual stoom-immersive" aria-label="Univers Maître Vapotier">
+          <img class="stoom-immersive-bg" src="uploads/maitrevapotierfinal.webp" alt="" aria-hidden="true" decoding="async" fetchpriority="low">
+          <img src="uploads/maitrevapotierfinal.webp" alt="Univers des e-liquides Maître Vapotier chez STOOM Clermont-Ferrand" fetchpriority="high" decoding="async">
         </aside>
       </div>
     </section>
@@ -1702,7 +1698,7 @@
     }
 
     grid.innerHTML = products.map(function(item){
-      const image = item.image || "uploads/headmaitrevapotier.webp";
+      const image = item.image || "uploads/maitrevapotierfinal.webp";
       const format = item.format || "50 ml";
       const nicotine = item.nicotine || "";
 
