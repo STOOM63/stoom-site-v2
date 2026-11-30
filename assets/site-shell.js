@@ -656,6 +656,29 @@
         padding:0 !important;
       }
 
+
+      /* Confidentialité : même finition verre et champagne que la fenêtre de majorité. */
+      .stoom-cookie-panel{position:relative!important;isolation:isolate;box-sizing:border-box!important;border:1px solid rgba(188,218,230,.30)!important;border-radius:22px!important;background:radial-gradient(ellipse at 98% 95%,rgba(42,104,124,.19),transparent 58%),linear-gradient(150deg,#102a37,#071925 48%,#071923 83%,#15313e)!important;box-shadow:0 20px 60px #0009,inset 0 0 24px #8bd1e210!important;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px)}
+      .stoom-cookie-panel .stoom-cookie-main,.stoom-cookie-panel .stoom-cookie-preferences{position:relative;z-index:1}
+      .stoom-cookie-panel .stoom-cookie-kicker{color:#e6c797!important;letter-spacing:.13em!important}
+      .stoom-cookie-panel h2{color:#f3d9ac!important;font-family:Montserrat,Arial,sans-serif!important;font-weight:750!important;letter-spacing:-.035em!important;line-height:1.13!important}
+      .stoom-cookie-panel p{color:#d7e4ea!important;font-weight:500!important}
+      .stoom-cookie-panel a{color:#e8c99a!important}
+      .stoom-cookie-panel .stoom-cookie-main-actions{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+      .stoom-cookie-layer.is-customising .stoom-cookie-main-actions{display:none!important}
+      .stoom-cookie-panel .stoom-cookie-btn{min-height:48px!important;border-radius:10px!important;letter-spacing:.01em!important;text-transform:none!important;font-size:.82rem!important}
+      .stoom-cookie-panel [data-cookie-action="accept"],.stoom-cookie-panel [data-cookie-action="reject"]{border:1px solid #e8c99a!important;background:linear-gradient(115deg,#c5a06d,#f2dcb7 48%,#c9aa7e)!important;color:#091923!important;box-shadow:inset 0 0 9px #fff2cc33!important;font-weight:750!important}
+      .stoom-cookie-panel [data-cookie-action="customise"],.stoom-cookie-panel [data-cookie-action="back"]{background:#071722!important;border:1px solid #a9c5d160!important;color:#edf4f7!important;font-weight:650!important}
+      .stoom-cookie-panel [data-cookie-action="save"]{border:1px solid #e8c99a!important;background:linear-gradient(115deg,#c5a06d,#f2dcb7 48%,#c9aa7e)!important;color:#091923!important}
+      .stoom-cookie-panel .stoom-cookie-btn:hover{filter:brightness(1.05)}
+      .stoom-cookie-panel .stoom-cookie-btn:focus-visible,.stoom-cookie-panel a:focus-visible,.stoom-cookie-panel input:focus-visible + i{outline:2px solid #fff3d4!important;outline-offset:3px!important}
+      .stoom-cookie-panel .stoom-cookie-switch input:checked + i{background:#e1c396!important;border-color:#e1c396!important}
+      .stoom-cookie-panel .stoom-cookie-switch input:checked + i::after{background:#071923!important}
+      .stoom-cookie-glass{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:2}
+      @media(max-width:640px){.stoom-cookie-panel{border-radius:19px!important;max-height:calc(100dvh - 20px);padding:19px!important}.stoom-cookie-panel .stoom-cookie-main-actions{grid-template-columns:1fr!important}.stoom-cookie-panel .stoom-cookie-btn{min-height:46px!important}}
+      @media(max-height:500px){.stoom-cookie-panel{overflow-y:auto!important}.stoom-cookie-glass{display:none!important}}
+      @media(prefers-reduced-motion:reduce){.stoom-cookie-glass{display:none!important}}
+
       .stoom-map-consent{
         min-height:inherit !important;
         height:100% !important;
@@ -987,6 +1010,65 @@
     loadTagManager();
   }
 
+
+  function stoomCookieGlass(layer) {
+    const svg=layer.querySelector(".stoom-cookie-glass");
+    const panel=layer.querySelector(".stoom-cookie-panel");
+    const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
+    if(!svg||!panel||reduced.matches)return;
+    const ns="http://www.w3.org/2000/svg";
+    const make=(tag,attrs,parent)=>{const e=document.createElementNS(ns,tag);Object.keys(attrs||{}).forEach(k=>e.setAttribute(k,attrs[k]));parent.appendChild(e);return e;};
+    const defs=make("defs",{},svg);
+    const gradient=make("radialGradient",{id:"stoom-cookie-halo"},defs);
+    [[0,"#fff9e7",.76],[.12,"#ffe3a2",.47],[.35,"#ffc46a",.19],[.68,"#efab52",.045],[1,"#e8a64d",0]].forEach(v=>make("stop",{offset:v[0],"stop-color":v[1],"stop-opacity":v[2]},gradient));
+    const guide=make("path",{fill:"none",stroke:"none"},svg);
+    const lights=[.13,.63].map((phase,j)=>{
+      const group=make("g",{},svg);
+      const tail=Array.from({length:12},(_,k)=>{
+        const strength=Math.pow((k+1)/12,2.1);
+        return make("path",{fill:"none","stroke-linecap":"round",stroke:k>8?"#fff0c9":"#efbd76","stroke-width":(.32+.45*strength).toFixed(2),opacity:(.045+.78*strength).toFixed(3)},group);
+      });
+      const head=make("g",{},group);
+      make("ellipse",{rx:"13",ry:"8",fill:"url(#stoom-cookie-halo)"},head);
+      make("ellipse",{rx:"2.3",ry:".65",fill:"#fffef2",opacity:".98"},head);
+      return {phase,group,tail,head,scale:j===0?1:.76};
+    });
+    let w=0,h=0,length=0,raf=0,start=null,last=0;
+    function geometry(){
+      const W=svg.clientWidth,H=svg.clientHeight;
+      if(W<2||H<2)return false;
+      if(W===w&&H===h&&length)return true;
+      w=W;h=H;svg.setAttribute("viewBox","0 0 "+w+" "+h);
+      const x=.35,y=.35,X=w-.35,Y=h-.35,R=Math.min(parseFloat(getComputedStyle(panel).borderTopLeftRadius)||19,(w-1)/2,(h-1)/2);
+      guide.setAttribute("d","M"+(x+R)+" "+y+" H"+(X-R)+" A"+R+" "+R+" 0 0 1 "+X+" "+(y+R)+" V"+(Y-R)+" A"+R+" "+R+" 0 0 1 "+(X-R)+" "+Y+" H"+(x+R)+" A"+R+" "+R+" 0 0 1 "+x+" "+(Y-R)+" V"+(y+R)+" A"+R+" "+R+" 0 0 1 "+(x+R)+" "+y+" Z");
+      length=guide.getTotalLength();return length>0;
+    }
+    const point=d=>guide.getPointAtLength(((d%length)+length)%length);
+    function frame(now){
+      raf=0;if(!layer.isConnected||layer.hidden||reduced.matches||document.hidden){start=null;return;}
+      if(start===null)start=now;
+      if(now-last>=25&&geometry()){
+        last=now;const t=(now-start)/1000;
+        lights.forEach(light=>{
+          const pos=((t/16.5+light.phase)%1)*length,trail=28*light.scale;
+          light.group.setAttribute("opacity",String(light.scale));
+          light.tail.forEach((seg,k)=>{const a=pos-trail+trail*k/12,b=a+trail/12;const pts=[point(a),point((a+b)/2),point(b)];seg.setAttribute("d","M"+pts.map(v=>v.x.toFixed(2)+" "+v.y.toFixed(2)).join(" L"));});
+          const p=point(pos),b=point(pos-.65),a=point(pos+.65);
+          light.head.setAttribute("transform","translate("+p.x.toFixed(2)+" "+p.y.toFixed(2)+") rotate("+Math.atan2(a.y-b.y,a.x-b.x)*180/Math.PI+") scale("+light.scale+")");
+        });
+      }
+      raf=requestAnimationFrame(frame);
+    }
+    function sync(){
+      if(layer.hidden||document.hidden||reduced.matches){if(raf)cancelAnimationFrame(raf);raf=0;start=null;return;}
+      if(!raf)raf=requestAnimationFrame(frame);
+    }
+    new MutationObserver(sync).observe(layer,{attributes:true,attributeFilter:["hidden"]});
+    document.addEventListener("visibilitychange",sync);
+    if(reduced.addEventListener)reduced.addEventListener("change",sync);
+    sync();
+  }
+
   function buildCookieLayer() {
     const previous = document.getElementById("stoomCookieLayer");
     if (previous) return previous;
@@ -998,6 +1080,7 @@
 
     layer.innerHTML = `
       <div class="stoom-cookie-panel" role="dialog" aria-modal="true" aria-labelledby="stoomCookieTitle">
+        <svg class="stoom-cookie-glass" aria-hidden="true" focusable="false"></svg>
         <div class="stoom-cookie-main">
           <span class="stoom-cookie-kicker">Votre confidentialité</span>
           <h2 id="stoomCookieTitle">Vos choix, simplement.</h2>
@@ -1056,6 +1139,7 @@
     `;
 
     document.body.appendChild(layer);
+    stoomCookieGlass(layer);
 
     layer.querySelector('[data-cookie-action="accept"]').addEventListener("click", function () {
       preferences = { analytics: true, maps: true };
