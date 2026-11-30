@@ -90,3 +90,39 @@ body main:is([data-universe="biggybear"],[data-universe="fighterfuel"],[data-uni
  body main[data-universe][data-scene-refined] .local-strip-inner{padding-top:6px;padding-bottom:6px}
  body main[data-universe][data-scene-refined] .scene-divider span{width:90px;height:45px}
 }
+
+/* Finitions des neuf gammes restantes. */
+main[data-universe="origins"][data-scene-refined]{--r-bg:#1d1814;--r-panel:#33271e;--r-ink:#fff1d9;--r-muted:#e1cfb5;--r-accent:#e4bd7d;--r-alt:#c5a18a;--r-g1:#77502e;--r-g2:#4d3021;--r-radius:5px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 49px,currentColor 50px 51px,transparent 52px 100px);}
+main[data-universe="flavourpower"][data-scene-refined]{--r-bg:#eef3e9;--r-panel:#fffef8;--r-ink:#25392d;--r-muted:#526456;--r-accent:#396249;--r-alt:#79623d;--r-g1:#c4ddba;--r-g2:#e9dec0;--r-radius:12px;--r-pattern:repeating-radial-gradient(ellipse at 92% 10%,transparent 0 45px,currentColor 46px 47px,transparent 48px 92px);}
+main[data-universe="jnr"][data-scene-refined]{--r-bg:#101c30;--r-panel:#1b2c45;--r-ink:#f1f7ff;--r-muted:#cbd9ed;--r-accent:#9ee6ff;--r-alt:#b8bdfb;--r-g1:#26558f;--r-g2:#263b70;--r-radius:5px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 34px,currentColor 35px 36px,transparent 37px 70px),repeating-linear-gradient(0deg,transparent 0 34px,currentColor 35px 36px,transparent 37px 70px);}
+main[data-universe="vapecity"][data-scene-refined]{--r-bg:#131123;--r-panel:#261a36;--r-ink:#fff3f9;--r-muted:#e2d1e5;--r-accent:#ffabd9;--r-alt:#f6bb81;--r-g1:#c54f24;--r-g2:#8731a6;--r-radius:6px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 60px,currentColor 61px 62px,transparent 63px 122px),repeating-linear-gradient(0deg,transparent 0 50px,currentColor 51px 52px,transparent 53px 102px);}
+main[data-universe="powerjuice"][data-scene-refined]{--r-bg:#0d1122;--r-panel:#1d1834;--r-ink:#f6f4ff;--r-muted:#d5d3e8;--r-accent:#b8e4ff;--r-alt:#eea7fa;--r-g1:#234fa1;--r-g2:#8b2587;--r-radius:4px;--r-pattern:repeating-linear-gradient(122deg,transparent 0 44px,currentColor 45px 47px,transparent 48px 96px),repeating-linear-gradient(58deg,transparent 0 90px,currentColor 91px 92px,transparent 93px 180px);}
+main[data-universe="peps"][data-scene-refined]{--r-bg:#f3e8d7;--r-panel:#fffaf0;--r-ink:#402d2b;--r-muted:#69534b;--r-accent:#963b42;--r-alt:#32646b;--r-g1:#e6bf98;--r-g2:#dcb7a2;--r-radius:9px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 20px,currentColor 21px 22px,transparent 23px 42px);}
+main[data-universe="vapeoflegend"][data-scene-refined]{--r-bg:#131127;--r-panel:#241a38;--r-ink:#fff4df;--r-muted:#dcd0e9;--r-accent:#e6c68b;--r-alt:#bda5fa;--r-g1:#353b98;--r-g2:#7d326e;--r-radius:6px;--r-pattern:repeating-linear-gradient(45deg,transparent 0 35px,currentColor 36px 37px,transparent 38px 72px),repeating-linear-gradient(-45deg,transparent 0 35px,currentColor 36px 37px,transparent 38px 72px);}
+main[data-universe="mexicancartel"][data-scene-refined]{--r-bg:#211516;--r-panel:#382323;--r-ink:#fff0db;--r-muted:#e5cfc4;--r-accent:#f3c48e;--r-alt:#e8a4a9;--r-g1:#853c31;--r-g2:#9b612d;--r-radius:4px;--r-pattern:repeating-linear-gradient(0deg,transparent 0 43px,currentColor 44px 45px,transparent 46px 88px),repeating-linear-gradient(90deg,transparent 0 85px,currentColor 86px 87px,transparent 88px 172px);}
+main[data-universe="lafabriquefrancaise"][data-scene-refined]{--r-bg:#faf1e3;--r-panel:#fffdfa;--r-ink:#473128;--r-muted:#715c50;--r-accent:#934d3c;--r-alt:#89692c;--r-g1:#efcfab;--r-g2:#f3d9d6;--r-radius:7px;--r-pattern:repeating-linear-gradient(90deg,transparent 0 8px,currentColor 9px,transparent 10px 18px),repeating-linear-gradient(0deg,transparent 0 8px,currentColor 9px,transparent 10px 18px);}
+body main[data-universe="powerjuice"][data-scene-refined] .brand-hero{
+ background:radial-gradient(ellipse at 83% 30%,#672a8799,transparent 55%),radial-gradient(ellipse at 20% 62%,#21548c77,transparent 58%),#0d1122;
+}
+body main[data-universe="powerjuice"][data-scene-refined] .brand-hero::after{opacity:.2}
+body main[data-universe="vapecity"][data-scene-refined] .brand-hero{
+ background:radial-gradient(ellipse at 88% 30%,#a74936a0,transparent 45%),radial-gradient(ellipse at 55% 78%,#642c9680,transparent 58%),#131123;
+}
+body main[data-universe="mexicancartel"][data-scene-refined] .brand-hero{
+ background:radial-gradient(ellipse at 90% 30%,#a05a32a0,transparent 58%),radial-gradient(ellipse at 16% 58%,#68262e80,transparent 45%),#211516;
+}
+body main[data-universe="vapeoflegend"][data-scene-refined] .brand-hero{
+ background:radial-gradient(ellipse at 86% 45%,#623c9f99,transparent 50%),radial-gradient(ellipse at 57% 75%,#273c9a70,transparent 53%),#131127;
+}
+body main[data-universe="vapeoflegend"][data-scene-refined] .brand-visual.stoom-immersive{border-color:#d6b77c99;box-shadow:0 0 0 4px #d6b77c18,0 0 0 6px #d6b77c55,0 24px 60px #08051099}
+body main[data-universe="lafabriquefrancaise"][data-scene-refined] .brand-visual.stoom-immersive{
+ padding:clamp(16px,3vw,34px) 0;background:linear-gradient(145deg,#fffdfa,#f1d8be,#fff7ed);
+}
+body main[data-universe="peps"][data-scene-refined] .brand-visual.stoom-immersive{border-color:#963b4277;box-shadow:0 0 0 4px #963b4218,0 0 0 6px #963b4255,0 14px 35px #402d2b22}
+body main:is([data-universe="origins"],[data-universe="jnr"])[data-scene-refined] .product-image-wrap{
+ position:relative;display:block;width:100%;aspect-ratio:1/1;height:auto;min-height:0;max-height:none;padding:0;overflow:hidden;background:#fff;
+}
+body main:is([data-universe="origins"],[data-universe="jnr"])[data-scene-refined] .product-image-wrap .product-image{
+ position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;background:#fff;display:block;
+}
+body main[data-universe="lafabriquefrancaise"][data-scene-refined] .product-image-wrap{background:#fff}
