@@ -82,6 +82,32 @@ loadAssistant();
     @keyframes stoomAgeHalo{0%,100%{opacity:.55}50%{opacity:.9}}
     .age-box::before{animation:stoomAgeHalo 6s ease-in-out infinite}
     @media(prefers-reduced-motion:reduce){.age-box::before{animation:none!important;opacity:.8}}
+  
+    /* Une tête lumineuse se déplace avec sa propre traînée, comme une étoile filante. */
+    .age-box{overflow:visible;border-color:#e8c59080;box-shadow:0 20px 60px #000b,0 0 12px #d4ae7625,inset 0 0 24px #8bd1e21c}
+    .age-box::before{animation:none;opacity:.65}
+    .age-box::after{display:none}
+    .age-title-shine{animation:none;filter:none;background:linear-gradient(180deg,#fff1ce,#d9af72);background-clip:text;-webkit-background-clip:text}
+    .age-title-electric{z-index:1;filter:none;overflow:visible}
+    .age-title-electric .age-electric-glint{display:none}
+    .age-title-electric .age-comet-track{opacity:.34}
+    .age-comet-title{filter:drop-shadow(0 0 4px #fff3bd) drop-shadow(0 0 9px #ffb13a);animation:stoomCometFade 5.2s linear infinite}
+    .age-comet-orbit{position:absolute;left:0;top:0;width:5px;height:5px;border-radius:50%;background:#fffaf0;box-shadow:0 0 5px 2px #fff6cf,0 0 13px 5px #ffca65,0 0 28px 8px #f4a73980;pointer-events:none;z-index:5;offset-path:inset(0 round 26px);offset-anchor:center;offset-rotate:auto;animation:stoomCometOrbit 9s linear infinite}
+    .age-comet-orbit::before{content:"";position:absolute;right:2px;top:50%;width:92px;height:5px;transform:translateY(-50%);border-radius:100% 2px 2px 100%;background:linear-gradient(90deg,transparent,#e9a23c33 20%,#ffc76d 78%,#fff5cd);filter:drop-shadow(0 0 5px #f8b344)}
+    .age-comet-orbit::after{content:"";position:absolute;inset:-19px;border-radius:50%;background:radial-gradient(circle,#fff6cb70 0%,#ffb84c30 28%,transparent 68%)}
+    .age-warning{box-shadow:0 0 8px #f1c57b15,inset 0 0 14px #f1c57b0b}
+    .age-eighteen{box-shadow:0 0 8px #ffd79530}
+    .age-btn-ok{box-shadow:0 4px 16px #d7ad6a30,inset 0 0 12px #fff2cc75}
+    .age-btn-ok::after{display:none}
+    .age-btn-ok>.age-button-comet{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}
+    .age-button-comet::before{content:"";position:absolute;width:95px;height:5px;left:-100px;top:75%;border-radius:100% 2px 2px 100%;background:linear-gradient(90deg,transparent,#fff0b590 65%,#fffefa);box-shadow:0 0 9px #fff2c7;transform:rotate(-18deg);animation:stoomCometButton 6s linear infinite}
+    .age-button-comet::after{content:"";position:absolute;left:-30px;top:75%;width:32px;height:32px;border-radius:50%;background:radial-gradient(circle,#fffefa 0%,#fff2c7bb 18%,#ffcf7455 40%,transparent 72%);transform:translate(-50%,-50%);animation:stoomCometButtonHead 6s linear infinite}
+    @keyframes stoomCometOrbit{to{offset-distance:100%}}
+    @keyframes stoomCometFade{0%,100%{opacity:0}9%,91%{opacity:1}}
+    @keyframes stoomCometButton{0%{left:-100px;top:85%;opacity:0}12%{opacity:1}86%{opacity:1}100%{left:100%;top:12%;opacity:0}}
+    @keyframes stoomCometButtonHead{0%{left:-5px;top:85%;opacity:0}12%{opacity:1}86%{opacity:1}100%{left:calc(100% + 95px);top:12%;opacity:0}}
+    @supports not (offset-path:inset(0 round 26px)){.age-comet-orbit{display:none}}
+    @media(prefers-reduced-motion:reduce){.age-comet-orbit,.age-comet-title,.age-button-comet{display:none!important}.age-title-shine{animation:none!important}}
   `;
   document.head.appendChild(style);
 
@@ -89,12 +115,13 @@ loadAssistant();
   overlay.className = "age-overlay";
   overlay.innerHTML = `
     <div class="age-box" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDescription">
+      <span class="age-comet-orbit" aria-hidden="true"></span>
       <div class="age-logo stoom-new-logo"><img class="stoom-brand-image" src="/uploads/stoom-logo-header.webp" alt="STOOM Clermont-Ferrand" width="320" height="75"></div>
-      <h2 id="ageTitle"><span class="age-title-shine">Bienvenue<br>chez STOOM</span><svg class="age-title-electric" viewBox="0 0 400 72" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="ageElectricGold"><stop stop-color="#df9c48" stop-opacity="0"/><stop offset=".2" stop-color="#efbd72" stop-opacity=".7"/><stop offset=".63" stop-color="#ffe4ae"/><stop offset="1" stop-color="#e6b56c" stop-opacity="0"/></linearGradient></defs><path d="M0 42C75 5 140 5 200 39S329 73 400 26" fill="none" stroke="url(#ageElectricGold)" stroke-width="1.7"/><path class="age-electric-glint" pathLength="100" d="M0 42C75 5 140 5 200 39S329 73 400 26" fill="none" stroke="#fff2cb" stroke-width="2.6" stroke-linecap="round"/></svg></h2>
+      <h2 id="ageTitle"><span class="age-title-shine">Bienvenue<br>chez STOOM</span><svg class="age-title-electric" viewBox="0 0 400 72" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="ageElectricGold"><stop stop-color="#df9c48" stop-opacity="0"/><stop offset=".2" stop-color="#efbd72" stop-opacity=".7"/><stop offset=".63" stop-color="#ffe4ae"/><stop offset="1" stop-color="#e6b56c" stop-opacity="0"/></linearGradient><linearGradient id="ageCometTail" gradientUnits="userSpaceOnUse" x1="-104" x2="0" y1="0" y2="0"><stop stop-color="#f8a63f" stop-opacity="0"/><stop offset=".35" stop-color="#eaa23e" stop-opacity=".16"/><stop offset=".78" stop-color="#ffd18a" stop-opacity=".75"/><stop offset="1" stop-color="#fff8d7"/></linearGradient><radialGradient id="ageCometAura"><stop stop-color="#fff4c9" stop-opacity=".9"/><stop offset=".25" stop-color="#ffc15a" stop-opacity=".5"/><stop offset="1" stop-color="#f6ad39" stop-opacity="0"/></radialGradient></defs><path class="age-comet-track" d="M0 42C75 5 140 5 200 39S329 73 400 26" fill="none" stroke="url(#ageElectricGold)" stroke-width="1.7"/><g class="age-comet-title"><path d="M-104 0Q-53 -5 -12 -2L0 0L-12 2Q-53 5 -104 0Z" fill="url(#ageCometTail)"/><circle r="13" fill="url(#ageCometAura)"/><circle r="3.1" fill="#fffdf3"/><animateMotion dur="5.2s" repeatCount="indefinite" rotate="auto" path="M0 42C75 5 140 5 200 39S329 73 400 26"/></g></svg></h2>
       <p id="ageDescription">Ce site présente des produits de vapotage réservés aux personnes majeures. Aucun achat en ligne n’est proposé.</p>
       <div class="age-warning"><span class="age-eighteen" aria-hidden="true">18+</span><span>Pour continuer, confirmez que vous avez 18 ans ou plus.</span></div>
       <div class="age-actions">
-        <button type="button" class="age-btn age-btn-ok" id="ageOk"><span>J’ai 18 ans ou plus</span></button>
+        <button type="button" class="age-btn age-btn-ok" id="ageOk"><span class="age-button-comet" aria-hidden="true"></span><span>J’ai 18 ans ou plus</span></button>
         <button type="button" class="age-btn age-btn-exit" id="ageExit">Quitter</button>
       </div>
       <div class="age-small">Catalogue vitrine · Vente uniquement en boutique</div>
