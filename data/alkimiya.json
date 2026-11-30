@@ -1,0 +1,87 @@
+[
+  {
+    "nom": "TRESSA",
+    "saveurs": "Violette, lotus, hibiscus",
+    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "image": "uploads/alkimiya-tressa.webp",
+    "profil": [
+      "floral"
+    ],
+    "format": "50 ml",
+    "nicotine": "0 mg",
+    "marque": "Al-Kimiya",
+    "gamme": "Fantasia",
+    "ratio": "35/65"
+  },
+  {
+    "nom": "IVORY",
+    "saveurs": "Cassis, réglisse, baie de maqui",
+    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "image": "uploads/alkimiya-ivory.webp",
+    "profil": [
+      "fruité"
+    ],
+    "format": "50 ml",
+    "nicotine": "0 mg",
+    "marque": "Al-Kimiya",
+    "gamme": "Fantasia",
+    "ratio": "35/65"
+  },
+  {
+    "nom": "MIRAGE",
+    "saveurs": "Pistache, amande, noix de coco",
+    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "image": "uploads/alkimiya-mirage.webp",
+    "profil": [
+      "gourmand"
+    ],
+    "format": "50 ml",
+    "nicotine": "0 mg",
+    "marque": "Al-Kimiya",
+    "gamme": "Fantasia",
+    "ratio": "35/65"
+  },
+  {
+    "nom": "GREEDY",
+    "saveurs": "Pain d’épices, crème au beurre, miel",
+    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "image": "uploads/alkimiya-greedy.webp",
+    "profil": [
+      "gourmand"
+    ],
+    "format": "50 ml",
+    "nicotine": "0 mg",
+    "marque": "Al-Kimiya",
+    "gamme": "Fantasia",
+    "ratio": "35/65"
+  },
+  {
+    "nom": "HOOD",
+    "saveurs": "Gourmet d’hiver, recette mystère",
+    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "image": "uploads/alkimiya-hood.webp",
+    "profil": [
+      "gourmand"
+    ],
+    "format": "50 ml",
+    "nicotine": "0 mg",
+    "marque": "Al-Kimiya",
+    "gamme": "Fantasia",
+    "ratio": "35/65"
+  },
+  {
+    "nom": "BEAST",
+    "saveurs": "Sucette, fraise, crème",
+    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "image": "uploads/alkimiya-beast.webp",
+    "profil": [
+      "fruité",
+      "gourmand"
+    ],
+    "format": "50 ml",
+    "nicotine": "0 mg",
+    "marque": "Al-Kimiya",
+    "gamme": "Fantasia",
+    "ratio": "35/65"
+  }
+]
