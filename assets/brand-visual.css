@@ -1,42 +1,29 @@
-/* STOOM — Vitrines de gamme : visuel original sans texte superposé.
-   Le même visuel flouté remplit uniquement les espaces laissés par son ratio. */
+/* STOOM — une seule image HTML, fond décoratif CSS. */
 body .brand-visual.stoom-immersive {
-  position: relative; isolation: isolate;
-  display: grid; align-items: center; justify-items: center;
-  width: 100%; min-width: 0;
-  min-height: clamp(155px, 17vw, 260px);
-  height: auto; max-height: none;
-  padding: 0; overflow: hidden;
-  border: 1px solid rgba(142,234,255,.24);
-  border-radius: 12px;
-  background: #071720;
-  box-shadow: 0 16px 38px rgba(0,0,0,.22);
+  position:relative; isolation:isolate; display:grid;
+  align-items:center; justify-items:center; align-self:center;
+  width:100%; min-width:0; min-height:clamp(155px,17vw,260px);
+  height:auto; max-height:none; padding:0; overflow:hidden;
+  border:1px solid rgba(142,234,255,.24); border-radius:12px;
+  background:#071720; box-shadow:0 16px 38px rgba(0,0,0,.22);
 }
-body .brand-visual.stoom-immersive::before,
+body .brand-visual.stoom-immersive::before {
+  content:"" !important; display:block !important; position:absolute;
+  inset:0; z-index:0; background-image:var(--stoom-visual-bg);
+  background-repeat:no-repeat; background-size:cover; background-position:center;
+  filter:blur(24px) brightness(.46) saturate(.92);
+  transform:scale(1.13); opacity:.8; pointer-events:none;
+}
 body .brand-visual.stoom-immersive::after {
-  content: none !important; display: none !important;
+  content:none !important; display:none !important;
 }
-body .brand-visual.stoom-immersive > img.stoom-immersive-bg {
-  position: absolute; inset: 0; z-index: 0;
-  width: 100%; height: 100%; max-height: none;
-  object-fit: cover; object-position: center;
-  filter: blur(24px) brightness(.46) saturate(.92);
-  transform: scale(1.13);
-  opacity: .8; pointer-events: none;
+body .brand-visual.stoom-immersive > img {
+  position:relative; z-index:1; display:block; width:100%;
+  height:auto; max-height:430px; max-width:100%;
+  object-fit:contain; object-position:center; filter:none; transform:none;
+  margin:0; align-self:center;
 }
-body .brand-visual.stoom-immersive > img:not(.stoom-immersive-bg) {
-  position: relative; z-index: 1; display: block;
-  width: 100%; height: auto; max-height: 430px;
-  max-width: 100%; object-fit: contain; object-position: center;
-  filter: none; transform: none; margin: 0;
-  align-self: center;
-}
-@media (max-width: 640px) {
-  body .brand-visual.stoom-immersive {
-    min-height: clamp(115px, 37vw, 200px);
-    border-radius: 10px;
-  }
-  body .brand-visual.stoom-immersive > img:not(.stoom-immersive-bg) {
-    max-height: 340px;
-  }
+@media(max-width:640px) {
+  body .brand-visual.stoom-immersive {min-height:clamp(115px,37vw,200px); border-radius:10px;}
+  body .brand-visual.stoom-immersive > img {max-height:340px;}
 }
