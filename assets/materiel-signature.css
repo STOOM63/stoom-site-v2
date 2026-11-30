@@ -1,0 +1,117 @@
+/* STOOM : catalogue matériel. Présentation uniquement. */
+body main.material-signature{
+ --m-base:#0b1520;--m-panel:#172632;--m-text:#f2f5f7;--m-muted:#bfccd5;
+ --m-accent:#a8dce9;--m-gold:#d9c7a6;--m-line:rgba(182,214,225,.21);
+ color:var(--m-text);--cyan:var(--m-accent);--blue:var(--m-accent);
+ background:radial-gradient(ellipse at 92% 10%,#21435552,transparent 35%),linear-gradient(180deg,#0b1520,#111e29 55%,#0b1520);
+}
+body main.material-signature .container{width:min(1240px,calc(100% - 64px))}
+body main.material-signature .hero{
+ padding:clamp(38px,5.5vw,76px) 0;border:0;isolation:isolate;
+ background:radial-gradient(ellipse at 80% 34%,#26516b75,transparent 55%),radial-gradient(ellipse at 95% 85%,#392d5a48,transparent 48%),linear-gradient(120deg,#0b1520,#132633);
+}
+body main.material-signature .hero::before{
+ inset:0;width:auto;height:auto;border:0;border-radius:0;box-shadow:none;
+ background:repeating-linear-gradient(90deg,transparent 0 57px,#a8dce912 58px,transparent 59px 116px),repeating-linear-gradient(0deg,transparent 0 57px,#a8dce912 58px,transparent 59px 116px);
+ mask-image:radial-gradient(ellipse at 85% 50%,#000,transparent 75%);
+}
+body main.material-signature .hero .container{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,5vw,68px)}
+body main.material-signature .hero-copy{min-width:0}
+body main.material-signature .hero .badge{border:0;border-radius:0;border-bottom:1px solid var(--m-line);background:transparent;padding:0 0 10px;color:var(--m-gold);letter-spacing:.13em}
+body main.material-signature .hero h1{font-size:clamp(2.2rem,4.35vw,4.6rem)!important;margin:20px 0 18px;line-height:1.04!important;color:var(--m-text)}
+body main.material-signature .hero h1 span{color:var(--m-accent)}
+body main.material-signature .hero p{color:var(--m-muted);font-weight:500;line-height:1.72}
+body main.material-signature .hero-btn{border-radius:5px;text-transform:none;font-weight:700;font-size:.85rem}
+body main.material-signature .hero-btn.primary{background:var(--m-gold);color:#152028;box-shadow:none;border:1px solid var(--m-gold)}
+body main.material-signature .hero-btn.soft{background:transparent;border:1px solid var(--m-line)}
+body main.material-signature .hero-visual{min-height:0;padding:0;background:transparent;border:0;border-radius:6px;box-shadow:none;overflow:hidden}
+body main.material-signature .hero-visual::before,body main.material-signature .hero-visual::after{display:none;content:none}
+body main.material-signature .hero-visual img{width:100%;height:auto;max-width:none;max-height:none;object-fit:contain;filter:none;display:block}
+/* Les filtres restent exactement les mêmes, y compris les interactions mobiles. */
+body main.material-signature .filters-zone{
+ position:relative;top:auto;z-index:2;padding:0;background:#111e29;border-top:1px solid var(--m-line);border-bottom:1px solid var(--m-line);box-shadow:none;backdrop-filter:none;
+ scroll-margin-top:82px;
+}
+body main.material-signature .filters-inner{padding:24px 0 20px}
+body main.material-signature .search-line{gap:10px;margin-bottom:15px}
+body main.material-signature :is(.search-line input,.reset-btn,.select-wrap select,.filter-toggle){border-radius:6px;border-color:var(--m-line);background-color:#192b37;box-shadow:none;color:var(--m-text)}
+body main.material-signature .search-line input{font-size:.92rem;font-weight:500}
+body main.material-signature .search-line input::placeholder{color:#a7bac8}
+body main.material-signature .category-strip{gap:6px;padding-bottom:15px}
+body main.material-signature .category-pill{border-radius:4px;background:none;border-color:var(--m-line);color:var(--m-muted);font-weight:650;font-size:.68rem}
+body main.material-signature .category-pill.active,body main.material-signature .filter-toggle.open{background:var(--m-accent);border-color:var(--m-accent);color:#10202a}
+body main.material-signature .select-wrap label{color:var(--m-gold);font-size:.65rem}
+body main.material-signature .select-wrap select{font-weight:650;appearance:auto;-webkit-appearance:menulist;background-image:none;padding-right:10px}
+body main.material-signature .results-row{border-top:1px solid var(--m-line);padding-top:12px;margin-top:15px;color:var(--m-muted)}
+body main.material-signature .active-filters span{background:transparent;border-color:var(--m-line);border-radius:4px}
+body main.material-signature .catalog{padding:32px 0 72px}
+body main.material-signature .catalog::before{display:none}
+body main.material-signature .material-grid{gap:24px 18px}
+body main.material-signature .material-card,body main.material-signature .material-card:hover{
+ border:0;border-bottom:1px solid var(--m-line);border-radius:0;background:transparent;box-shadow:none;transform:none;min-width:0;overflow:visible;
+}
+body main.material-signature .material-img{
+ display:block;width:100%;height:auto;aspect-ratio:4/3;min-height:0;padding:0;overflow:hidden;
+ background:#fff;border-radius:5px;
+}
+body main.material-signature .material-img img,body main.material-signature .material-card:hover .material-img img{
+ width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;background:#fff;transform:none;
+}
+body main.material-signature .floating-badge{
+ left:9px;top:9px;padding:5px 7px;border-radius:4px;font-size:.55rem;color:#d9e7ed;background:#13212deb;border:0;
+}
+body main.material-signature .material-content{background:none;padding:17px 2px 20px;min-width:0}
+body main.material-signature .material-top{gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+body main.material-signature .material-brand{color:var(--m-gold);font-weight:700;font-size:.68rem;letter-spacing:.09em}
+body main.material-signature .stock-dot{font-size:.58rem;letter-spacing:0;font-weight:700}
+body main.material-signature .stock-dot::before{box-shadow:none}
+body main.material-signature .material-card .material-content h2{
+ font-size:clamp(1.05rem,1.35vw,1.3rem)!important;line-height:1.22!important;font-weight:700!important;letter-spacing:-.02em!important;color:var(--m-text);margin:0 0 9px;
+}
+body main.material-signature .material-content p{color:var(--m-muted);font-size:.85rem;font-weight:500;line-height:1.6}
+body main.material-signature .material-tags{gap:5px}
+body main.material-signature .material-tags span{background:transparent;border-radius:4px;border-color:var(--m-line);color:#cbd9df;font-size:.55rem;font-weight:600}
+body main.material-signature .card-cta span{color:var(--m-accent);border-bottom-color:var(--m-line);font-weight:650}
+body main.material-signature .material-guide{
+ margin-top:45px;padding:32px 0 0;gap:clamp(24px,4vw,48px);border-color:var(--m-line)
+}
+body main.material-signature .guide-copy,body main.material-signature .guide-info{background:transparent;border:0;border-radius:0;box-shadow:none}
+body main.material-signature .guide-copy{padding:14px 0}
+body main.material-signature .guide-copy h2{color:var(--m-text);font-size:clamp(1.5rem,2.4vw,2.4rem)}
+body main.material-signature .guide-copy p,body main.material-signature .guide-info span{color:var(--m-muted);font-weight:500}
+body main.material-signature .guide-info{border-left:1px solid var(--m-line)}
+body main.material-signature .guide-info div{padding:14px 20px}
+body main.material-signature .guide-info div+div{border-color:var(--m-line)}
+body main.material-signature .guide-info strong{color:var(--m-gold)}
+body main.material-signature :is(a,button,input,select):focus-visible{outline:2px solid var(--m-accent);outline-offset:3px}
+@media(max-width:980px){
+ body main.material-signature .container{width:calc(100% - 40px)}
+ body main.material-signature .hero .container{grid-template-columns:1fr;gap:26px}
+ body main.material-signature .hero-visual{max-width:760px;margin:0 auto}
+ body main.material-signature .guide-info{border-left:0;border-top:1px solid var(--m-line)}
+}
+@media(max-width:700px){
+ body main.material-signature .container{width:calc(100% - 34px)}
+ body main.material-signature .hero{padding:28px 0 35px}
+ body main.material-signature .hero h1{font-size:clamp(2rem,8vw,3rem)!important}
+ body main.material-signature .hero p{font-size:.88rem}
+ body main.material-signature .filters-zone{position:relative;top:auto}
+ body main.material-signature .filters-inner{padding:14px 0}
+ body main.material-signature .search-line{grid-template-columns:minmax(0,1fr) auto;gap:6px}
+ body main.material-signature .search-line input{font-size:.8rem;min-height:45px}
+ body main.material-signature .reset-btn{padding:0 9px;font-size:.62rem;min-height:45px}
+ body main.material-signature .category-strip{padding-bottom:10px}
+ body main.material-signature .category-pill{font-size:.62rem}
+ body main.material-signature .material-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+ body main.material-signature .material-img{aspect-ratio:1/1}
+ body main.material-signature .material-content{padding:12px 1px 15px}
+ body main.material-signature .material-card .material-content h2{font-size:1rem!important;overflow-wrap:anywhere}
+ body main.material-signature .material-content p{font-size:.76rem}
+ body main.material-signature .material-brand{font-size:.58rem}
+ body main.material-signature .stock-dot{font-size:.53rem;white-space:normal}
+ body main.material-signature .material-tags span{font-size:.48rem;padding:4px 5px}
+ body main.material-signature .floating-badge{font-size:.48rem;left:5px;top:5px}
+ body main.material-signature .guide-info div{padding:14px 0}
+ body main.material-signature .catalog{padding:20px 0 96px}
+}
+@media(max-width:360px){body main.material-signature .material-grid{grid-template-columns:1fr}}
