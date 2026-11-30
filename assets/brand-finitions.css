@@ -141,3 +141,18 @@ body main[data-universe="maitrevapotier"][data-scene-refined] .brand-visual.stoo
 body main[data-universe="maitrevapotier"][data-scene-refined] .product-card{border-color:#d5b98c44}
 body main[data-universe="maitrevapotier"][data-scene-refined] .product-content{background:linear-gradient(155deg,#233143,#1a2534)}
 body main[data-universe="maitrevapotier"][data-scene-refined] .product-content h2{color:#f8f2e7}
+
+/* Power Juice : touches vert électrique issues des visuels, sans modifier la palette générale. */
+body main[data-universe="powerjuice"][data-scene-refined]{--power-neon:#d2ff73;}
+body main[data-universe="powerjuice"][data-scene-refined] .brand-copy h1>span{color:var(--power-neon)!important;}
+body main[data-universe="powerjuice"][data-scene-refined] .brand-copy p>strong,
+body main[data-universe="powerjuice"][data-scene-refined] .section-heading h2 span,
+body main[data-universe="powerjuice"][data-scene-refined] .field label,
+body main[data-universe="powerjuice"][data-scene-refined] .product-count b,
+body main[data-universe="powerjuice"][data-scene-refined] .product-flavour strong{color:var(--power-neon);}
+body main[data-universe="powerjuice"][data-scene-refined] .scene-divider{color:var(--power-neon);}
+body main[data-universe="powerjuice"][data-scene-refined] .scene-divider span{background:var(--power-neon);}
+body main[data-universe="powerjuice"][data-scene-refined] .scene-divider::before,
+body main[data-universe="powerjuice"][data-scene-refined] .scene-divider::after{background:linear-gradient(90deg,transparent,rgba(210,255,115,.38));}
+body main[data-universe="powerjuice"][data-scene-refined] .brand-copy h1>span,
+body main[data-universe="powerjuice"][data-scene-refined] .section-heading h2 span{text-shadow:0 0 16px rgba(210,255,115,.13);}
