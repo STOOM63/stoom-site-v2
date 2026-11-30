@@ -83,5 +83,18 @@ def patch(page: Path) -> bool:
     page.write_text(updated, encoding="utf-8")
     return True
 
+
+# Actualiser le cache de la fenêtre de majorité, y compris les pages légales.
+for page in ROOT.glob("*.html"):
+    original = page.read_text(encoding="utf-8")
+    updated = re.sub(
+        r"""(<script\b[^>]*\bsrc=["']assets/age-check\.js)(?:\?[^"']*)?(["'])""",
+        r"\g<1>?v=gold20261130\g<2>",
+        original,
+        flags=re.IGNORECASE,
+    )
+    if updated != original:
+        page.write_text(updated, encoding="utf-8")
+
 changed = [page.name for page in PAGES if patch(page)]
 print("Pages mises à jour :", ", ".join(changed) if changed else "aucune")
