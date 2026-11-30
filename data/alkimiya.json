@@ -2,7 +2,7 @@
   {
     "nom": "TRESSA",
     "saveurs": "Violette, lotus, hibiscus",
-    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "description": "Profil floral associant violette, lotus et hibiscus.",
     "image": "uploads/eliquide-tressa-50ml.webp",
     "profil": [
       "floral"
@@ -16,7 +16,7 @@
   {
     "nom": "IVORY",
     "saveurs": "Cassis, réglisse, baie de maqui",
-    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "description": "Profil fruité associant cassis et baie de maqui à la réglisse.",
     "image": "uploads/eliquide-ivory-50ml.webp",
     "profil": [
       "fruité"
@@ -30,7 +30,7 @@
   {
     "nom": "MIRAGE",
     "saveurs": "Pistache, amande, noix de coco",
-    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "description": "Profil gourmand à base de notes de pistache, d’amande et de noix de coco.",
     "image": "uploads/eliquide-mirage-50ml-al-kimiya.webp",
     "profil": [
       "gourmand"
@@ -44,7 +44,7 @@
   {
     "nom": "GREEDY",
     "saveurs": "Pain d’épices, crème au beurre, miel",
-    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "description": "Profil gourmand aux notes de pain d’épices, de crème au beurre et de miel.",
     "image": "uploads/eliquide-greedy-50ml-al-kimiya.webp",
     "profil": [
       "gourmand"
@@ -58,7 +58,7 @@
   {
     "nom": "HOOD",
     "saveurs": "Gourmet d’hiver, recette mystère",
-    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "description": "Profil gourmand d’hiver. Le détail de la recette reste non précisé.",
     "image": "uploads/e-liquide-hood-fantasia-al-kimiya-50ml.webp",
     "profil": [
       "gourmand"
@@ -72,7 +72,7 @@
   {
     "nom": "BEAST",
     "saveurs": "Sucette, fraise, crème",
-    "description": "Recette indiquée par le fabricant. Base PG/VG 35/65.",
+    "description": "Profil fruité et gourmand aux notes de sucette, de fraise et de crème.",
     "image": "uploads/eliquide-beast-fantasia-50ml.webp",
     "profil": [
       "fruité",
