@@ -1,0 +1,83 @@
+/* STOOM - Typographie commune des titres.
+   Inter Display est auto-hebergee (SIL Open Font License 1.1).
+   Les textes, les liens, les donnees et les dimensions des images sont inchanges. */
+@font-face {
+  font-family: "Inter Display";
+  src: url("fonts/InterDisplay-SemiBold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter Display";
+  src: url("fonts/InterDisplay-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --stoom-heading: "Inter Display", Arial, Helvetica, sans-serif;
+  --serif: var(--stoom-heading) !important;
+}
+/* Priorite volontaire sur les anciens styles integres a chaque page. */
+body h1, body h2, body h3, body h4 {
+  font-family: var(--stoom-heading) !important;
+  font-style: normal !important;
+  letter-spacing: -.025em !important;
+  overflow-wrap: break-word;
+}
+body h1 {
+  font-weight: 700 !important;
+  line-height: 1.08 !important;
+}
+body h2 {
+  font-weight: 600 !important;
+  line-height: 1.16 !important;
+}
+body h3, body h4 {
+  line-height: 1.25 !important;
+}
+body h1 > span, body h2 > span, body h1 > em, body h2 > em {
+  font-style: normal !important;
+}
+body .hero h1, body .legal-hero h1 {
+  font-size: clamp(2.15rem, 4vw, 4.15rem) !important;
+  letter-spacing: -.035em !important;
+}
+body .brand-copy h1 {
+  font-size: clamp(2rem, 4.15vw, 4.3rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.09 !important;
+  letter-spacing: -.04em !important;
+  text-transform: none !important;
+  color: #fff !important;
+}
+body .brand-copy h1 > span {
+  display: block !important;
+  margin-top: .42em;
+  font-size: .53em !important;
+  line-height: 1.2 !important;
+  letter-spacing: -.015em !important;
+  font-weight: 600 !important;
+  color: var(--cyan, #8eeaff) !important;
+  font-style: normal !important;
+}
+body .brand-copy h1 > br:has(+ span) { display: none; }
+body .section-heading h2, body .section-title h2,
+body .section-head h2, body .material-content h2,
+body .home-panel h2, body .brand-local-copy h2,
+body .final-card h2 {
+  font-size: clamp(1.65rem, 2.8vw, 2.85rem) !important;
+  letter-spacing: -.035em !important;
+}
+@media (max-width: 640px) {
+  body .hero h1, body .legal-hero h1 {
+    font-size: clamp(1.95rem, 8.5vw, 2.85rem) !important;
+  }
+  body .brand-copy h1 {
+    font-size: clamp(2rem, 8.5vw, 2.8rem) !important;
+  }
+  body .brand-copy h1 > span {
+    font-size: .55em !important;
+  }
+}
