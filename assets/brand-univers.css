@@ -79,11 +79,11 @@ body main[data-universe] :is(a,button,select):focus-visible{outline:2px solid va
 
 /* Correction des cadres photo. Les illustrations carrées occupent toute la largeur,
    sans marges artificielles. Les packshots restent sur leur fond d'origine. */
-body main:is([data-universe="maitrevapotier"],[data-universe="tornadoliq"],[data-universe="catvengers"],[data-universe="alkimiya"],[data-universe="vapecity"],[data-universe="leperfectmatch"],[data-universe="petitnuage"],[data-universe="powerjuice"],[data-universe="sixvape"],[data-universe="peps"],[data-universe="vapeoflegend"],[data-universe="prestige"],[data-universe="mexicancartel"],[data-universe="shojo"]) .product-image-wrap{
+body main:is([data-universe="maitrevapotier"],[data-universe="tornadoliq"],[data-universe="catvengers"],[data-universe="alkimiya"],[data-universe="vapecity"],[data-universe="leperfectmatch"],[data-universe="petitnuage"],[data-universe="powerjuice"],[data-universe="sixvape"],[data-universe="peps"],[data-universe="vapeoflegend"],[data-universe="prestige"],[data-universe="mexicancartel"],[data-universe="shojo"],[data-universe="lafabriquefrancaise"]) .product-image-wrap{
   display:block;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:1/1;
   padding:0;overflow:hidden;background:var(--u-panel);
 }
-body main:is([data-universe="maitrevapotier"],[data-universe="tornadoliq"],[data-universe="catvengers"],[data-universe="alkimiya"],[data-universe="vapecity"],[data-universe="leperfectmatch"],[data-universe="petitnuage"],[data-universe="powerjuice"],[data-universe="sixvape"],[data-universe="peps"],[data-universe="vapeoflegend"],[data-universe="prestige"],[data-universe="mexicancartel"],[data-universe="shojo"]) .product-image-wrap .product-image{
+body main:is([data-universe="maitrevapotier"],[data-universe="tornadoliq"],[data-universe="catvengers"],[data-universe="alkimiya"],[data-universe="vapecity"],[data-universe="leperfectmatch"],[data-universe="petitnuage"],[data-universe="powerjuice"],[data-universe="sixvape"],[data-universe="peps"],[data-universe="vapeoflegend"],[data-universe="prestige"],[data-universe="mexicancartel"],[data-universe="shojo"],[data-universe="lafabriquefrancaise"]) .product-image-wrap .product-image{
   display:block;width:100%;height:100%;max-width:100%;max-height:100%;
   object-fit:cover;object-position:center;background:transparent;
 }
