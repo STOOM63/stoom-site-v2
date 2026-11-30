@@ -74,6 +74,50 @@
     const style = document.createElement("style");
     style.id = "stoom-site-shell-style";
     style.textContent = `
+
+      /* STOOM : le même logo sur tous les en-têtes et le footer. */
+      body a.logo.stoom-new-logo,
+      body a.legal-logo.stoom-new-logo,
+      body a.stoom-footer-logo.stoom-new-logo{
+        display:inline-flex !important;
+        align-items:center !important;
+        flex-shrink:0;
+        gap:0 !important;
+        min-width:0 !important;
+      }
+      body .stoom-new-logo > img.stoom-brand-image{
+        display:block !important;
+        width:208px !important;
+        height:auto !important;
+        max-width:100% !important;
+        max-height:none !important;
+        object-fit:contain !important;
+        border:0 !important;
+        border-radius:3px !important;
+        margin:0 !important;
+        padding:0 !important;
+        box-shadow:none !important;
+      }
+      body a.stoom-footer-logo.stoom-new-logo > img.stoom-brand-image{
+        width:190px !important;
+      }
+      body .age-logo.stoom-new-logo{
+        width:min(220px,100%) !important;
+        height:auto !important;
+        margin:0 auto 18px !important;
+        background:none !important;
+        box-shadow:none !important;
+        border-radius:0 !important;
+      }
+      body .age-logo.stoom-new-logo > img.stoom-brand-image{
+        width:100% !important;
+      }
+      @media(max-width:980px){
+        body a.logo.stoom-new-logo > img.stoom-brand-image,
+        body a.legal-logo.stoom-new-logo > img.stoom-brand-image{
+          width:clamp(132px,40vw,185px) !important;
+        }
+      }
       .stoom-site-footer{
         position:relative !important;
         margin:0 !important;
@@ -797,6 +841,23 @@
     });
   }
 
+  function applyBrandLogo() {
+    // Le logo actuel reste disponible si la nouvelle image ne peut pas être chargée.
+    const picture = new Image();
+    picture.alt = "STOOM Clermont-Ferrand";
+    picture.width = 320;
+    picture.height = 75;
+    picture.className = "stoom-brand-image";
+    picture.onload = function () {
+      document.querySelectorAll("a.logo, a.legal-logo, a.stoom-footer-logo, .age-logo").forEach(function (element) {
+        if (element.classList.contains("stoom-new-logo")) return;
+        element.replaceChildren(picture.cloneNode(false));
+        element.classList.add("stoom-new-logo");
+      });
+    };
+    picture.src = "/uploads/stoom-logo-header.webp";
+  }
+
   function loadTagManager() {
     if (!preferences.analytics) return;
     if (document.querySelector('script[data-stoom-gtm="true"]')) return;
@@ -1019,6 +1080,7 @@
     injectStyles();
     injectFooter();
     repairLegalHeaderLogo();
+    applyBrandLogo();
     bindCookieButtons();
     buildCookieLayer();
     applyPreferences();
