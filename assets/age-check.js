@@ -69,34 +69,23 @@ loadAssistant();
     @media(prefers-reduced-motion:reduce){.age-box::after,.age-title-shine,.age-btn-ok::after,.age-electric-glint{animation:none!important}}
   
     
-    /* Reflets optiques localisés : contour fin, lumière exclusivement mobile. */
-    .age-box{overflow:visible;border:1px solid rgba(187,218,228,.32);box-shadow:0 20px 60px #0009,inset 0 0 24px #8bd1e210}
+    
+    /* Reflets de verre : intensité concentrée sur une très petite tête mobile. */
+    .age-box{overflow:visible;border:1px solid rgba(188,218,230,.30);box-shadow:0 20px 60px #0009,inset 0 0 24px #8bd1e210}
     .age-box::before{animation:none;opacity:.5;background:linear-gradient(125deg,#b5e5f31a 0%,transparent 20%,transparent 80%,#e8c7980d)}
     .age-box::after{display:none}
     .age-title-shine{animation:none;filter:none;background:linear-gradient(180deg,#fff1ce,#d9af72);background-clip:text;-webkit-background-clip:text}
-    .age-title-electric{z-index:1;filter:none;overflow:visible}
-    .age-title-electric .age-comet-track{opacity:.22;stroke-width:.75}
+    .age-title-electric{position:absolute;inset:auto -3% -5px;width:106%;height:65%;z-index:1;filter:none;overflow:visible;pointer-events:none}
     .age-lens-frame{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:5}
-    .age-lens-frame rect{fill:none;rx:27px;ry:27px}
-    .age-lens-frame .age-lens-line{animation-duration:12s}
-    .age-lens-line{fill:none;stroke-linecap:round;stroke-dasharray:var(--tail) calc(1000px - var(--tail));stroke-dashoffset:calc(var(--tail) - var(--phase,0px));animation:stoomLensTravel 6s linear infinite}
-    .age-lens-aura{stroke:#ffb13b;stroke-width:18;filter:blur(9px);opacity:.73}
-    .age-lens-soft{stroke:#ffc15c;stroke-width:7;filter:blur(3px);opacity:.86}
-    .age-lens-gold{stroke:#ffcb78;stroke-width:2.6;filter:drop-shadow(0 0 4px #ffad37)}
-    .age-lens-core{stroke:#fff9e4;stroke-width:1.55;filter:drop-shadow(0 0 2px #fff0b7)}
-    .age-title-electric .age-lens-line{animation-name:stoomLensSweep;animation-duration:5.6s}
     .age-warning{border:1px solid #e8c59080;box-shadow:none}
     .age-eighteen{box-shadow:none}
     .age-btn-ok{box-shadow:0 4px 16px #d7ad6a30,inset 0 0 12px #fff2cc55}
     .age-btn-ok::after{display:none}
     .age-btn-ok>.age-button-lens{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}
-    .age-button-lens .age-lens-line{animation-name:stoomLensSweep;animation-duration:6.8s}
-    .age-button-lens .age-lens-aura{stroke:#fff0a6;opacity:.65}
-    .age-button-lens .age-lens-core{stroke:#fffdf1}
-    @keyframes stoomLensTravel{from{stroke-dashoffset:calc(var(--tail) - var(--phase,0px))}to{stroke-dashoffset:calc(var(--tail) - var(--phase,0px) - 1000px)}}
-    @keyframes stoomLensSweep{from{stroke-dashoffset:var(--tail)}to{stroke-dashoffset:-1000px}}
-    @media(max-width:480px){.age-lens-frame rect{rx:23px;ry:23px}}
-    @media(prefers-reduced-motion:reduce){.age-lens-frame,.age-title-electric .age-lens-line,.age-button-lens{display:none!important}.age-title-shine{animation:none!important}}
+    .age-btn-ok>span{position:relative;z-index:1}
+    .age-glass-motion .age-fine-guide{fill:none;stroke:#e7c68b;stroke-width:.55;opacity:.16}
+    .age-glass-motion .age-fine-tail{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    @media(prefers-reduced-motion:reduce){.age-glass-motion{display:none!important}.age-title-shine{animation:none!important}}
   `;
   document.head.appendChild(style);
 
@@ -104,13 +93,13 @@ loadAssistant();
   overlay.className = "age-overlay";
   overlay.innerHTML = `
     <div class="age-box" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDescription">
-      <svg class="age-lens-frame" aria-hidden="true" focusable="false"><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-aura" style="--tail:88px;--phase:20px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-soft" style="--tail:67px;--phase:20px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-gold" style="--tail:40px;--phase:20px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-core" style="--tail:19px;--phase:20px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-aura" style="--tail:69px;--phase:520px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-soft" style="--tail:52px;--phase:520px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-gold" style="--tail:31px;--phase:520px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-core" style="--tail:15px;--phase:520px"/></svg>
+      <svg class="age-lens-frame age-glass-motion" aria-hidden="true" focusable="false"></svg>
       <div class="age-logo stoom-new-logo"><img class="stoom-brand-image" src="/uploads/stoom-logo-header.webp" alt="STOOM Clermont-Ferrand" width="320" height="75"></div>
-      <h2 id="ageTitle"><span class="age-title-shine">Bienvenue<br>chez STOOM</span><svg class="age-title-electric" viewBox="0 0 400 72" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="age-comet-track" d="M0 42C75 5 140 5 200 39S329 73 400 26" fill="none" stroke="#e9b875"/><path d="M0 42C75 5 140 5 200 39S329 73 400 26" pathLength="1000" class="age-lens-line age-lens-aura" style="--tail:211px;--phase:0px"/><path d="M0 42C75 5 140 5 200 39S329 73 400 26" pathLength="1000" class="age-lens-line age-lens-soft" style="--tail:161px;--phase:0px"/><path d="M0 42C75 5 140 5 200 39S329 73 400 26" pathLength="1000" class="age-lens-line age-lens-gold" style="--tail:96px;--phase:0px"/><path d="M0 42C75 5 140 5 200 39S329 73 400 26" pathLength="1000" class="age-lens-line age-lens-core" style="--tail:46px;--phase:0px"/></svg></h2>
+      <h2 id="ageTitle"><span class="age-title-shine">Bienvenue<br>chez STOOM</span><svg class="age-title-electric age-glass-motion" aria-hidden="true" focusable="false"></svg></h2>
       <p id="ageDescription">Ce site présente des produits de vapotage réservés aux personnes majeures. Aucun achat en ligne n’est proposé.</p>
       <div class="age-warning"><span class="age-eighteen" aria-hidden="true">18+</span><span>Pour continuer, confirmez que vous avez 18 ans ou plus.</span></div>
       <div class="age-actions">
-        <button type="button" class="age-btn age-btn-ok" id="ageOk"><svg class="age-button-lens" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M-12 63 Q130 41 240 25 T412 -5" pathLength="1000" class="age-lens-line age-lens-aura" style="--tail:220px;--phase:0px"/><path d="M-12 63 Q130 41 240 25 T412 -5" pathLength="1000" class="age-lens-line age-lens-soft" style="--tail:168px;--phase:0px"/><path d="M-12 63 Q130 41 240 25 T412 -5" pathLength="1000" class="age-lens-line age-lens-gold" style="--tail:100px;--phase:0px"/><path d="M-12 63 Q130 41 240 25 T412 -5" pathLength="1000" class="age-lens-line age-lens-core" style="--tail:48px;--phase:0px"/></svg><span>J’ai 18 ans ou plus</span></button>
+        <button type="button" class="age-btn age-btn-ok" id="ageOk"><svg class="age-button-lens age-glass-motion" aria-hidden="true" focusable="false"></svg><span>J’ai 18 ans ou plus</span></button>
         <button type="button" class="age-btn age-btn-exit" id="ageExit">Quitter</button>
       </div>
       <div class="age-small">Catalogue vitrine · Vente uniquement en boutique</div>
@@ -118,6 +107,106 @@ loadAssistant();
   `;
 
   document.body.appendChild(overlay);
+
+  // Mesures en pixels CSS réels : même finesse sur ordinateur et smartphone.
+  // Chaque reflet est un petit point optique, et non une portion de bordure illuminée.
+  function stoomFineReflections() {
+    const ns = "http://www.w3.org/2000/svg";
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reduced.matches) return;
+    const make = (name, attrs, parent) => {
+      const node = document.createElementNS(ns, name);
+      Object.keys(attrs || {}).forEach(key => node.setAttribute(key, attrs[key]));
+      if (parent) parent.appendChild(node);
+      return node;
+    };
+    const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
+    const scenes = [
+      {svg:overlay.querySelector(".age-lens-frame"), kind:"frame", period:16.5, trail:28, phases:[.13,.63]},
+      {svg:overlay.querySelector(".age-title-electric"), kind:"title", period:6.4, trail:26, phases:[.35]},
+      {svg:overlay.querySelector(".age-button-lens"), kind:"button", period:7.8, trail:30, phases:[.68]}
+    ].filter(s => s.svg);
+    scenes.forEach((s, si) => {
+      const defs = make("defs", {}, s.svg);
+      const id = "stoom-fine-halo-" + si;
+      const gradient = make("radialGradient",{id},defs);
+      [[0,"#fff9e7",.76],[.12,"#ffe3a2",.47],[.35,"#ffc46a",.19],[.68,"#efab52",.045],[1,"#e8a64d",0]].forEach(v=>make("stop",{offset:v[0],"stop-color":v[1],"stop-opacity":v[2]},gradient));
+      const innerId = id+"-inner";
+      const inner = make("radialGradient",{id:innerId},defs);
+      [[0,"#fffefa",1],[.18,"#fff1c8",.86],[.48,"#ffda92",.33],[1,"#ffcd79",0]].forEach(v=>make("stop",{offset:v[0],"stop-color":v[1],"stop-opacity":v[2]},inner));
+      s.guide = make("path",{fill:"none",stroke:"none"},s.svg);
+      if(s.kind==="title")s.guide.setAttribute("class","age-fine-guide");
+      s.lights=s.phases.map((phase,j)=>{
+        const group=make("g",{},s.svg);
+        const tail=Array.from({length:12},(_,k)=>{
+          const strength=Math.pow((k+1)/12,2.1);
+          return make("path",{class:"age-fine-tail",stroke:k>8?"#fff0c9":"#efbd76","stroke-width":(.32+.45*strength).toFixed(2),opacity:(.045+.78*strength).toFixed(3)},group);
+        });
+        const head=make("g",{},group);
+        make("ellipse",{rx:"13",ry:"8",fill:"url(#"+id+")"},head);
+        make("ellipse",{rx:"6.2",ry:"2.5",fill:"url(#"+innerId+")"},head);
+        make("ellipse",{rx:"2.3",ry:".65",fill:"#fffef2",opacity:".98"},head);
+        return {phase,group,tail,head,scale:j===0?1:.76};
+      });
+    });
+    function geometry(s) {
+      const w=s.svg.clientWidth,h=s.svg.clientHeight;
+      if(w<2||h<2)return false;
+      if(w===s.w&&h===s.h&&s.length)return true;
+      s.w=w;s.h=h;
+      s.svg.setAttribute("viewBox","0 0 "+w+" "+h);
+      s.svg.setAttribute("preserveAspectRatio","none");
+      let d;
+      if(s.kind==="frame"){
+        const x=.35,y=.35,X=w-.35,Y=h-.35;
+        const rad=Math.min(parseFloat(getComputedStyle(overlay.querySelector(".age-box")).borderTopLeftRadius)||24,(w-1)/2,(h-1)/2);
+        d="M"+(x+rad)+" "+y+" H"+(X-rad)+" A"+rad+" "+rad+" 0 0 1 "+X+" "+(y+rad)+" V"+(Y-rad)+" A"+rad+" "+rad+" 0 0 1 "+(X-rad)+" "+Y+" H"+(x+rad)+" A"+rad+" "+rad+" 0 0 1 "+x+" "+(Y-rad)+" V"+(y+rad)+" A"+rad+" "+rad+" 0 0 1 "+(x+rad)+" "+y+" Z";
+      }else if(s.kind==="title"){
+        d="M0 "+(.57*h)+" C"+(.19*w)+" "+(.08*h)+" "+(.35*w)+" "+(.08*h)+" "+(.5*w)+" "+(.54*h)+" S"+(.82*w)+" "+(1.01*h)+" "+w+" "+(.36*h);
+      }else{
+        d="M-12 "+(h+3)+" Q"+(.33*w)+" "+(.68*h)+" "+(.60*w)+" "+(.42*h)+" T"+(w+12)+" -5";
+      }
+      s.guide.setAttribute("d",d);
+      s.length=s.guide.getTotalLength();
+      return s.length>0;
+    }
+    function point(s,dist){
+      const len=s.length;
+      const v=s.kind==="frame"?((dist%len)+len)%len:clamp(dist,0,len);
+      return s.guide.getPointAtLength(v);
+    }
+    function draw(s,light,t){
+      const phase=(t/s.period+light.phase)%1;
+      const len=s.length;
+      const pos=phase*len;
+      const tailLength=s.trail*light.scale;
+      const fade=s.kind==="frame"?1:Math.min(1,phase/.085,(1-phase)/.085);
+      light.group.setAttribute("opacity",(fade*light.scale).toFixed(3));
+      light.tail.forEach((segment,k)=>{
+        const a=pos-tailLength+tailLength*k/12,b=pos-tailLength+tailLength*(k+1)/12;
+        if(s.kind!=="frame"&&b<=0){segment.setAttribute("d","");return;}
+        const pts=[point(s,a),point(s,(a+b)/2),point(s,b)];
+        segment.setAttribute("d","M"+pts.map(v=>v.x.toFixed(2)+" "+v.y.toFixed(2)).join(" L"));
+      });
+      const p=point(s,pos),before=point(s,pos-.65),after=point(s,pos+.65);
+      const angle=Math.atan2(after.y-before.y,after.x-before.x)*180/Math.PI;
+      light.head.setAttribute("transform","translate("+p.x.toFixed(2)+" "+p.y.toFixed(2)+") rotate("+angle.toFixed(2)+") scale("+light.scale+")");
+    }
+    let startTime=null, last=0;
+    function frame(now){
+      if(!overlay.isConnected||reduced.matches)return;
+      if(startTime===null)startTime=now;
+      if(!document.hidden&&now-last>=25){
+        last=now;
+        const t=(now-startTime)/1000;
+        scenes.forEach(s=>{if(geometry(s))s.lights.forEach(l=>draw(s,l,t));});
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+  stoomFineReflections();
+
 
   document.getElementById("ageOk").addEventListener("click", function(){
     try{ localStorage.setItem("stoom-age-ok", "yes"); }catch(error){}
