@@ -335,6 +335,57 @@
         outline:none !important;
       }
 
+      .stoom-site-footer .stoom-footer-signature{
+        display:flex !important;
+        justify-content:center !important;
+        align-items:center !important;
+        width:100% !important;
+        padding:21px 16px calc(21px + env(safe-area-inset-bottom)) !important;
+        margin:0 !important;
+        border-top:1px solid rgba(255,255,255,.13) !important;
+        background:transparent !important;
+      }
+      .stoom-site-footer .stoom-footer-signature a{
+        display:inline-flex !important;
+        align-items:center !important;
+        justify-content:center !important;
+        gap:13px !important;
+        max-width:100% !important;
+        color:#dcebf1 !important;
+        text-decoration:none !important;
+        font-family:inherit !important;
+        font-size:clamp(.72rem,1.4vw,.88rem) !important;
+        font-weight:550 !important;
+        line-height:1.55 !important;
+        text-align:center !important;
+      }
+      .stoom-site-footer .stoom-footer-signature svg{
+        display:block !important;
+        width:60px !important;
+        height:31px !important;
+        flex:0 0 60px !important;
+        color:#dcebf1 !important;
+      }
+      .stoom-site-footer .stoom-footer-signature strong{
+        color:inherit !important;
+        font-weight:800 !important;
+        text-decoration:underline !important;
+        text-underline-offset:4px !important;
+      }
+      .stoom-site-footer .stoom-footer-signature a:hover,
+      .stoom-site-footer .stoom-footer-signature a:focus-visible{
+        color:#8eeaff !important;
+      }
+      .stoom-site-footer .stoom-footer-signature a:focus-visible{
+        outline:2px solid #8eeaff !important;
+        outline-offset:5px !important;
+      }
+      @media(max-width:640px){
+        .stoom-site-footer .stoom-footer-signature{padding:18px 12px calc(18px + env(safe-area-inset-bottom)) !important}
+        .stoom-site-footer .stoom-footer-signature a{gap:9px !important;font-size:.73rem !important}
+        .stoom-site-footer .stoom-footer-signature svg{width:46px !important;height:25px !important;flex-basis:46px !important}
+      }
+
       .stoom-footer-basalt{
         margin:18px 0 0 !important;
         padding:15px 0 0 !important;
@@ -789,7 +840,6 @@
               <li><a href="https://www.google.com/search?q=STOOM+Cigarettes+%C3%A9lectronique+Clermont-Ferrand+avis" target="_blank" rel="noopener noreferrer">Avis Google</a></li>
               <li><a href="contact.html">Itinéraire &amp; horaires</a></li>
             </ul>
-            <p class="stoom-footer-basalt">Site créé avec <b>BASALTE-WEB</b></p>
           </div>
 
         </div>
@@ -804,6 +854,15 @@
             <a href="reglement-concours.html">Règlement concours</a>
             <button type="button" data-open-cookie-settings>Gérer mes cookies</button>
           </div>
+        </div>
+        <div class="stoom-footer-signature">
+          <a href="https://www.basalte-web.fr/" target="_blank" rel="noopener noreferrer" aria-label="Fait avec amour en Auvergne par basalte-web — découvrir le site">
+            <svg viewBox="0 0 96 48" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M3 42h90L78 25c-5-6-10-15-17-15-8 0-15 13-22 20l-5 5-9-6c-4-3-7-2-11 2L3 42Z"/>
+              <path d="M61 10V2"/>
+            </svg>
+            <span>Fait avec <span class="stoom-footer-heart">❤️</span> en Auvergne par <strong>basalte-web</strong></span>
+          </a>
         </div>
       </footer>
     `;
