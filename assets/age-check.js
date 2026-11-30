@@ -68,46 +68,35 @@ loadAssistant();
     @media(max-height:650px){.age-overlay{padding-top:65px;padding-bottom:24px}.age-box{padding:20px 18px}.age-overlay .age-logo.stoom-new-logo{margin-bottom:12px!important}.age-box p{margin-bottom:14px}.age-warning{margin-bottom:14px}.age-small{margin-top:14px}.age-btn{min-height:48px}}
     @media(prefers-reduced-motion:reduce){.age-box::after,.age-title-shine,.age-btn-ok::after,.age-electric-glint{animation:none!important}}
   
-    /* Halo optique : lumière chaude, diffusion douce et reflet mobile. */
-    .age-box{border-color:#ffe3ab;box-shadow:0 20px 60px #000b,0 0 7px #ffe2a8b3,0 0 25px #e9b65a55,0 0 54px #d8a35925,inset 0 0 25px #ffdca51c}
-    .age-box::before{background:radial-gradient(ellipse 75% 7% at 50% 0%,#ffe4b799,transparent 90%),radial-gradient(ellipse 70% 8% at 50% 100%,#ffce7e9e,transparent 100%),linear-gradient(125deg,#b5e5f31a 0%,transparent 20%,transparent 80%,#e8c79818)}
-    .age-box::after{padding:2px;opacity:1;background:linear-gradient(115deg,transparent 14%,#f1c47b 31%,#fff4d5 39%,#fffdf2 42%,#e4ad55 48%,transparent 56%,transparent 67%,#ffdc9b 78%,transparent 87%);background-size:260% 100%;animation:stoomAgeSweep 5.5s linear infinite;filter:drop-shadow(0 0 5px #ffd58a)}
-    .age-title-shine{filter:drop-shadow(0 0 5px #ffd18b80) drop-shadow(0 0 15px #e9ad544f)}
-    .age-title-electric{z-index:1;filter:drop-shadow(0 0 3px #fff3c8) drop-shadow(0 0 9px #ffbd52) drop-shadow(0 0 16px #f4a73988)}
-    .age-title-electric .age-electric-glint{stroke-width:3.2;stroke-dasharray:18 82;animation-duration:4.5s}
-    .age-warning{border-color:#e8c590;box-shadow:0 0 8px #f1c57b45,0 0 21px #f1c57b24,inset 0 0 14px #f1c57b15}
-    .age-eighteen{box-shadow:0 0 7px #ffd79580,0 0 17px #e8ba5b40}
-    .age-btn-ok{box-shadow:0 0 8px #ffe6b48c,0 0 24px #e9b65a66,0 0 40px #d9a24b24,inset 0 0 16px #fff2cc9c}
-    .age-btn-ok::after{background:linear-gradient(150deg,transparent 34%,#fff1c833 40%,#fff9e0aa 46%,#fffefaee 49%,#fff1c866 54%,transparent 64%);background-size:250% 130%;animation-duration:4.8s}
-    @keyframes stoomAgeHalo{0%,100%{opacity:.55}50%{opacity:.9}}
-    .age-box::before{animation:stoomAgeHalo 6s ease-in-out infinite}
-    @media(prefers-reduced-motion:reduce){.age-box::before{animation:none!important;opacity:.8}}
-  
-    /* Une tête lumineuse se déplace avec sa propre traînée, comme une étoile filante. */
-    .age-box{overflow:visible;border-color:#e8c59080;box-shadow:0 20px 60px #000b,0 0 12px #d4ae7625,inset 0 0 24px #8bd1e21c}
-    .age-box::before{animation:none;opacity:.65}
+    
+    /* Reflets optiques localisés : contour fin, lumière exclusivement mobile. */
+    .age-box{overflow:visible;border:1px solid rgba(187,218,228,.32);box-shadow:0 20px 60px #0009,inset 0 0 24px #8bd1e210}
+    .age-box::before{animation:none;opacity:.5;background:linear-gradient(125deg,#b5e5f31a 0%,transparent 20%,transparent 80%,#e8c7980d)}
     .age-box::after{display:none}
     .age-title-shine{animation:none;filter:none;background:linear-gradient(180deg,#fff1ce,#d9af72);background-clip:text;-webkit-background-clip:text}
     .age-title-electric{z-index:1;filter:none;overflow:visible}
-    .age-title-electric .age-electric-glint{display:none}
-    .age-title-electric .age-comet-track{opacity:.34}
-    .age-comet-title{filter:drop-shadow(0 0 4px #fff3bd) drop-shadow(0 0 9px #ffb13a);animation:stoomCometFade 5.2s linear infinite}
-    .age-comet-orbit{position:absolute;left:0;top:0;width:5px;height:5px;border-radius:50%;background:#fffaf0;box-shadow:0 0 5px 2px #fff6cf,0 0 13px 5px #ffca65,0 0 28px 8px #f4a73980;pointer-events:none;z-index:5;offset-path:inset(0 round 26px);offset-anchor:center;offset-rotate:auto;animation:stoomCometOrbit 9s linear infinite}
-    .age-comet-orbit::before{content:"";position:absolute;right:2px;top:50%;width:92px;height:5px;transform:translateY(-50%);border-radius:100% 2px 2px 100%;background:linear-gradient(90deg,transparent,#e9a23c33 20%,#ffc76d 78%,#fff5cd);filter:drop-shadow(0 0 5px #f8b344)}
-    .age-comet-orbit::after{content:"";position:absolute;inset:-19px;border-radius:50%;background:radial-gradient(circle,#fff6cb70 0%,#ffb84c30 28%,transparent 68%)}
-    .age-warning{box-shadow:0 0 8px #f1c57b15,inset 0 0 14px #f1c57b0b}
-    .age-eighteen{box-shadow:0 0 8px #ffd79530}
-    .age-btn-ok{box-shadow:0 4px 16px #d7ad6a30,inset 0 0 12px #fff2cc75}
+    .age-title-electric .age-comet-track{opacity:.22;stroke-width:.75}
+    .age-lens-frame{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:5}
+    .age-lens-frame rect{fill:none;rx:27px;ry:27px}
+    .age-lens-frame .age-lens-line{animation-duration:12s}
+    .age-lens-line{fill:none;stroke-linecap:round;stroke-dasharray:var(--tail) calc(1000px - var(--tail));stroke-dashoffset:calc(var(--tail) - var(--phase,0px));animation:stoomLensTravel 6s linear infinite}
+    .age-lens-aura{stroke:#ffb13b;stroke-width:18;filter:blur(9px);opacity:.73}
+    .age-lens-soft{stroke:#ffc15c;stroke-width:7;filter:blur(3px);opacity:.86}
+    .age-lens-gold{stroke:#ffcb78;stroke-width:2.6;filter:drop-shadow(0 0 4px #ffad37)}
+    .age-lens-core{stroke:#fff9e4;stroke-width:1.55;filter:drop-shadow(0 0 2px #fff0b7)}
+    .age-title-electric .age-lens-line{animation-name:stoomLensSweep;animation-duration:5.6s}
+    .age-warning{border:1px solid #e8c59080;box-shadow:none}
+    .age-eighteen{box-shadow:none}
+    .age-btn-ok{box-shadow:0 4px 16px #d7ad6a30,inset 0 0 12px #fff2cc55}
     .age-btn-ok::after{display:none}
-    .age-btn-ok>.age-button-comet{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}
-    .age-button-comet::before{content:"";position:absolute;width:95px;height:5px;left:-100px;top:75%;border-radius:100% 2px 2px 100%;background:linear-gradient(90deg,transparent,#fff0b590 65%,#fffefa);box-shadow:0 0 9px #fff2c7;transform:rotate(-18deg);animation:stoomCometButton 6s linear infinite}
-    .age-button-comet::after{content:"";position:absolute;left:-30px;top:75%;width:32px;height:32px;border-radius:50%;background:radial-gradient(circle,#fffefa 0%,#fff2c7bb 18%,#ffcf7455 40%,transparent 72%);transform:translate(-50%,-50%);animation:stoomCometButtonHead 6s linear infinite}
-    @keyframes stoomCometOrbit{to{offset-distance:100%}}
-    @keyframes stoomCometFade{0%,100%{opacity:0}9%,91%{opacity:1}}
-    @keyframes stoomCometButton{0%{left:-100px;top:85%;opacity:0}12%{opacity:1}86%{opacity:1}100%{left:100%;top:12%;opacity:0}}
-    @keyframes stoomCometButtonHead{0%{left:-5px;top:85%;opacity:0}12%{opacity:1}86%{opacity:1}100%{left:calc(100% + 95px);top:12%;opacity:0}}
-    @supports not (offset-path:inset(0 round 26px)){.age-comet-orbit{display:none}}
-    @media(prefers-reduced-motion:reduce){.age-comet-orbit,.age-comet-title,.age-button-comet{display:none!important}.age-title-shine{animation:none!important}}
+    .age-btn-ok>.age-button-lens{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}
+    .age-button-lens .age-lens-line{animation-name:stoomLensSweep;animation-duration:6.8s}
+    .age-button-lens .age-lens-aura{stroke:#fff0a6;opacity:.65}
+    .age-button-lens .age-lens-core{stroke:#fffdf1}
+    @keyframes stoomLensTravel{from{stroke-dashoffset:calc(var(--tail) - var(--phase,0px))}to{stroke-dashoffset:calc(var(--tail) - var(--phase,0px) - 1000px)}}
+    @keyframes stoomLensSweep{from{stroke-dashoffset:var(--tail)}to{stroke-dashoffset:-1000px}}
+    @media(max-width:480px){.age-lens-frame rect{rx:23px;ry:23px}}
+    @media(prefers-reduced-motion:reduce){.age-lens-frame,.age-title-electric .age-lens-line,.age-button-lens{display:none!important}.age-title-shine{animation:none!important}}
   `;
   document.head.appendChild(style);
 
@@ -115,13 +104,13 @@ loadAssistant();
   overlay.className = "age-overlay";
   overlay.innerHTML = `
     <div class="age-box" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDescription">
-      <span class="age-comet-orbit" aria-hidden="true"></span>
+      <svg class="age-lens-frame" aria-hidden="true" focusable="false"><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-aura" style="--tail:88px;--phase:20px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-soft" style="--tail:67px;--phase:20px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-gold" style="--tail:40px;--phase:20px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-core" style="--tail:19px;--phase:20px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-aura" style="--tail:69px;--phase:520px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-soft" style="--tail:52px;--phase:520px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-gold" style="--tail:31px;--phase:520px"/><rect x="0" y="0" width="100%" height="100%" rx="27" ry="27" pathLength="1000" class="age-lens-line age-lens-core" style="--tail:15px;--phase:520px"/></svg>
       <div class="age-logo stoom-new-logo"><img class="stoom-brand-image" src="/uploads/stoom-logo-header.webp" alt="STOOM Clermont-Ferrand" width="320" height="75"></div>
-      <h2 id="ageTitle"><span class="age-title-shine">Bienvenue<br>chez STOOM</span><svg class="age-title-electric" viewBox="0 0 400 72" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="ageElectricGold"><stop stop-color="#df9c48" stop-opacity="0"/><stop offset=".2" stop-color="#efbd72" stop-opacity=".7"/><stop offset=".63" stop-color="#ffe4ae"/><stop offset="1" stop-color="#e6b56c" stop-opacity="0"/></linearGradient><linearGradient id="ageCometTail" gradientUnits="userSpaceOnUse" x1="-104" x2="0" y1="0" y2="0"><stop stop-color="#f8a63f" stop-opacity="0"/><stop offset=".35" stop-color="#eaa23e" stop-opacity=".16"/><stop offset=".78" stop-color="#ffd18a" stop-opacity=".75"/><stop offset="1" stop-color="#fff8d7"/></linearGradient><radialGradient id="ageCometAura"><stop stop-color="#fff4c9" stop-opacity=".9"/><stop offset=".25" stop-color="#ffc15a" stop-opacity=".5"/><stop offset="1" stop-color="#f6ad39" stop-opacity="0"/></radialGradient></defs><path class="age-comet-track" d="M0 42C75 5 140 5 200 39S329 73 400 26" fill="none" stroke="url(#ageElectricGold)" stroke-width="1.7"/><g class="age-comet-title"><path d="M-104 0Q-53 -5 -12 -2L0 0L-12 2Q-53 5 -104 0Z" fill="url(#ageCometTail)"/><circle r="13" fill="url(#ageCometAura)"/><circle r="3.1" fill="#fffdf3"/><animateMotion dur="5.2s" repeatCount="indefinite" rotate="auto" path="M0 42C75 5 140 5 200 39S329 73 400 26"/></g></svg></h2>
+      <h2 id="ageTitle"><span class="age-title-shine">Bienvenue<br>chez STOOM</span><svg class="age-title-electric" viewBox="0 0 400 72" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="age-comet-track" d="M0 42C75 5 140 5 200 39S329 73 400 26" fill="none" stroke="#e9b875"/><path d="M0 42C75 5 140 5 200 39S329 73 400 26" pathLength="1000" class="age-lens-line age-lens-aura" style="--tail:211px;--phase:0px"/><path d="M0 42C75 5 140 5 200 39S329 73 400 26" pathLength="1000" class="age-lens-line age-lens-soft" style="--tail:161px;--phase:0px"/><path d="M0 42C75 5 140 5 200 39S329 73 400 26" pathLength="1000" class="age-lens-line age-lens-gold" style="--tail:96px;--phase:0px"/><path d="M0 42C75 5 140 5 200 39S329 73 400 26" pathLength="1000" class="age-lens-line age-lens-core" style="--tail:46px;--phase:0px"/></svg></h2>
       <p id="ageDescription">Ce site présente des produits de vapotage réservés aux personnes majeures. Aucun achat en ligne n’est proposé.</p>
       <div class="age-warning"><span class="age-eighteen" aria-hidden="true">18+</span><span>Pour continuer, confirmez que vous avez 18 ans ou plus.</span></div>
       <div class="age-actions">
-        <button type="button" class="age-btn age-btn-ok" id="ageOk"><span class="age-button-comet" aria-hidden="true"></span><span>J’ai 18 ans ou plus</span></button>
+        <button type="button" class="age-btn age-btn-ok" id="ageOk"><svg class="age-button-lens" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M-12 63 Q130 41 240 25 T412 -5" pathLength="1000" class="age-lens-line age-lens-aura" style="--tail:220px;--phase:0px"/><path d="M-12 63 Q130 41 240 25 T412 -5" pathLength="1000" class="age-lens-line age-lens-soft" style="--tail:168px;--phase:0px"/><path d="M-12 63 Q130 41 240 25 T412 -5" pathLength="1000" class="age-lens-line age-lens-gold" style="--tail:100px;--phase:0px"/><path d="M-12 63 Q130 41 240 25 T412 -5" pathLength="1000" class="age-lens-line age-lens-core" style="--tail:48px;--phase:0px"/></svg><span>J’ai 18 ans ou plus</span></button>
         <button type="button" class="age-btn age-btn-exit" id="ageExit">Quitter</button>
       </div>
       <div class="age-small">Catalogue vitrine · Vente uniquement en boutique</div>
