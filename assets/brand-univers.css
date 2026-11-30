@@ -61,7 +61,8 @@ body main[data-universe] select option{background:var(--u-panel);color:#f8f2ff}
 body main[data-universe] .product-count{color:#ded9e4}
 body main[data-universe] .product-card{border:1px solid var(--u-line);border-radius:8px;background:var(--u-panel);box-shadow:none}
 body main[data-universe] .product-card:hover{transform:none;box-shadow:none;border-color:color-mix(in srgb,var(--u-accent) 52%,transparent)}
-body main[data-universe] .product-image{object-fit:contain;filter:none;transform:none}
+/* Respecter le cadrage d'origine propre à chaque gamme : cover ou contain. */
+body main[data-universe] .product-image{filter:none;transform:none}
 body main[data-universe] .product-card:hover .product-image{transform:none;opacity:1}
 body main[data-universe="alkimiya"] .product-image-wrap,body main[data-universe="alkimiya"] .product-image{background:#fff}
 body main[data-universe] .product-content{background:linear-gradient(180deg,var(--u-panel),color-mix(in srgb,var(--u-panel) 45%,var(--u-bg)))}
