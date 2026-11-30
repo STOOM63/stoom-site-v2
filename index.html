@@ -3723,6 +3723,7 @@ body.stoom-chat-open .stoom-chat-launcher{
 </script>
 
 <link rel="stylesheet" href="assets/home-signature.css?v=2">
+<link rel="stylesheet" href="assets/news-spotlight.css?v=1">
 </head>
 
 <body data-page="home">
@@ -3818,22 +3819,45 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
   </div>
 </section>
 
-<section class="home-section">
+<section class="home-section news-spotlight" id="nouveautes" aria-labelledby="newsSectionTitle">
   <div class="container">
-    <div class="section-title">
-      <h2>Nouveautés et arrivages du moment</h2>
-      <p>Les arrivages et gammes à découvrir actuellement chez STOOM Clermont-Ferrand.</p>
-    </div>
-
-    <div class="news-carousel">
-      <div class="card-grid" id="homeNewsGrid" role="region" aria-label="Nouveautés e-liquides STOOM" tabindex="0"></div>
-
-      <div class="news-carousel-controls" id="homeNewsControls" aria-label="Navigation des nouveautés" hidden>
-        <button class="news-carousel-button" id="homeNewsPrev" type="button" aria-label="Voir la nouveauté précédente">←</button>
-        <span class="news-carousel-progress" id="homeNewsProgress" aria-live="polite"></span>
-        <button class="news-carousel-button" id="homeNewsNext" type="button" aria-label="Voir la nouveauté suivante">→</button>
+    <div class="news-heading">
+      <div>
+        <p class="news-eyebrow">Nouveautés &amp; arrivages</p>
+        <h2 id="newsSectionTitle">Du nouveau.<br><span>Du caractère.</span></h2>
+      </div>
+      <div class="news-intro">
+        <p>Les derniers arrivages et les gammes à découvrir chez STOOM Clermont-Ferrand.</p>
+        <small id="homeNewsCount">La sélection du moment</small>
       </div>
     </div>
+    <div class="stoom-news" role="region" aria-roledescription="carrousel" aria-label="Nouveautés STOOM">
+      <div class="stoom-news-stage" id="homeNewsStage">
+        <p class="stoom-news-loading">Les nouveautés arrivent…</p>
+      </div>
+      <div class="stoom-news-toolbar" id="homeNewsToolbar" hidden>
+        <div class="stoom-news-counter" aria-hidden="true">
+          <strong id="homeNewsCurrent">01</strong><span>/</span><span id="homeNewsTotal">01</span>
+          <span class="stoom-news-counter-label">Dans la sélection</span>
+        </div>
+        <div class="stoom-news-meter" id="homeNewsMeter" aria-hidden="true"><i></i></div>
+        <div class="stoom-news-controls" aria-label="Navigation des nouveautés">
+          <button class="stoom-news-control stoom-news-control--pause" id="homeNewsPause" type="button" aria-label="Mettre le défilement en pause" aria-pressed="false">
+            <svg class="news-pause-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+            <svg class="news-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg>
+          </button>
+          <button class="stoom-news-control" id="homeNewsPrev" type="button" aria-label="Voir la nouveauté précédente">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+          </button>
+          <button class="stoom-news-control" id="homeNewsNext" type="button" aria-label="Voir la nouveauté suivante">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="stoom-news-previews" id="homeNewsPreviews" role="group" aria-label="Choisir une nouveauté" hidden></div>
+      <p class="stoom-news-sr" id="homeNewsStatus" aria-live="polite" aria-atomic="true"></p>
+    </div>
+    <noscript><p>Découvrez toutes nos gammes <a href="#gammes">dans le catalogue STOOM</a>.</p></noscript>
   </div>
 </section>
 
@@ -3998,6 +4022,7 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
   </div>
 </footer>
 
+<script src="assets/news-spotlight.js?v=1"></script>
 <script>
 function escapeHtml(str){
   return String(str ?? '').replace(/[&<>"']/g,function(m){
@@ -4095,219 +4120,11 @@ const fallbackRanges = [
 ];
 
 
-function initNewsCarousel(){
-  const track = document.getElementById('homeNewsGrid');
-  const controls = document.getElementById('homeNewsControls');
-  const previous = document.getElementById('homeNewsPrev');
-  const next = document.getElementById('homeNewsNext');
-  const progress = document.getElementById('homeNewsProgress');
-
-  if(!track || !controls || !previous || !next || !progress) return;
-
-  const cards = Array.from(track.querySelectorAll('.catalog-card'));
-  if(cards.length === 0) return;
-
-  const desktopMedia = window.matchMedia('(min-width:981px)');
-  const reducedMotionMedia = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-  let currentIndex = 0;
-  let desktopIndex = 0;
-  let ticking = false;
-  let rotationTimer = null;
-  let leavingTimer = null;
-
-  const getClosestCardIndex = function(){
-    let closestIndex = 0;
-    let smallestDistance = Number.POSITIVE_INFINITY;
-
-    cards.forEach(function(card, index){
-      const distance = Math.abs(card.offsetLeft - track.scrollLeft);
-
-      if(distance < smallestDistance){
-        smallestDistance = distance;
-        closestIndex = index;
-      }
-    });
-
-    return closestIndex;
-  };
-
-  const updateMobileControls = function(){
-    if(desktopMedia.matches || cards.length < 2) return;
-
-    currentIndex = getClosestCardIndex();
-    progress.textContent = (currentIndex + 1) + ' / ' + cards.length;
-    previous.disabled = currentIndex === 0;
-    next.disabled = currentIndex === cards.length - 1;
-  };
-
-  const scrollToCard = function(index){
-    if(desktopMedia.matches) return;
-
-    const targetIndex = Math.max(0, Math.min(cards.length - 1, index));
-
-    track.scrollTo({
-      left:cards[targetIndex].offsetLeft,
-      behavior:'smooth'
-    });
-  };
-
-  const showDesktopCard = function(index){
-    desktopIndex = (index + cards.length) % cards.length;
-
-    track.classList.remove('is-advancing');
-    void track.offsetWidth;
-    track.classList.add('is-advancing');
-
-    cards.forEach(function(card, cardIndex){
-      const isTarget = cardIndex === desktopIndex;
-      const wasActive = card.classList.contains('is-active');
-
-      card.classList.remove('is-leaving');
-
-      if(isTarget){
-        card.classList.add('is-active');
-      }else{
-        card.classList.remove('is-active');
-
-        if(wasActive){
-          card.classList.add('is-leaving');
-        }
-      }
-    });
-
-    window.clearTimeout(leavingTimer);
-    leavingTimer = window.setTimeout(function(){
-      cards.forEach(function(card){
-        if(!card.classList.contains('is-active')){
-          card.classList.remove('is-leaving');
-        }
-      });
-    },520);
-  };
-
-  const stopDesktopRotation = function(){
-    window.clearInterval(rotationTimer);
-    rotationTimer = null;
-  };
-
-  const startDesktopRotation = function(){
-    stopDesktopRotation();
-
-    if(!desktopMedia.matches || reducedMotionMedia.matches || cards.length < 2) return;
-
-    rotationTimer = window.setInterval(function(){
-      showDesktopCard(desktopIndex + 1);
-    },3200);
-  };
-
-  const syncCarouselMode = function(){
-    stopDesktopRotation();
-
-    if(desktopMedia.matches){
-      controls.hidden = true;
-      showDesktopCard(desktopIndex);
-      startDesktopRotation();
-      return;
-    }
-
-    cards.forEach(function(card){
-      card.classList.remove('is-active','is-leaving');
-    });
-
-    controls.hidden = cards.length < 2;
-    updateMobileControls();
-  };
-
-  previous.addEventListener('click', function(){
-    scrollToCard(currentIndex - 1);
-  });
-
-  next.addEventListener('click', function(){
-    scrollToCard(currentIndex + 1);
-  });
-
-  track.addEventListener('scroll', function(){
-    if(desktopMedia.matches || ticking) return;
-
-    ticking = true;
-
-    window.requestAnimationFrame(function(){
-      updateMobileControls();
-      ticking = false;
-    });
-  },{passive:true});
-
-  track.addEventListener('keydown', function(event){
-    if(desktopMedia.matches) return;
-
-    if(event.key === 'ArrowLeft'){
-      event.preventDefault();
-      scrollToCard(currentIndex - 1);
-    }
-
-    if(event.key === 'ArrowRight'){
-      event.preventDefault();
-      scrollToCard(currentIndex + 1);
-    }
-  });
-
-  track.addEventListener('mouseenter', function(){
-    track.classList.add('is-paused');
-    stopDesktopRotation();
-  });
-  track.addEventListener('mouseleave', function(){
-    track.classList.remove('is-paused');
-    startDesktopRotation();
-  });
-  track.addEventListener('focusin', function(){
-    track.classList.add('is-paused');
-    stopDesktopRotation();
-  });
-  track.addEventListener('focusout', function(){
-    window.setTimeout(function(){
-      if(!track.contains(document.activeElement)){
-        track.classList.remove('is-paused');
-        startDesktopRotation();
-      }
-    },0);
-  });
-
-  document.addEventListener('visibilitychange', function(){
-    if(document.hidden){
-      track.classList.add('is-paused');
-      stopDesktopRotation();
-    }else{
-      track.classList.remove('is-paused');
-      startDesktopRotation();
-    }
-  });
-
-  window.addEventListener('resize', function(){
-    if(!desktopMedia.matches){
-      updateMobileControls();
-    }
-  },{passive:true});
-
-  const watchMedia = function(mediaQuery, handler){
-    if(typeof mediaQuery.addEventListener === 'function'){
-      mediaQuery.addEventListener('change', handler);
-    }else if(typeof mediaQuery.addListener === 'function'){
-      mediaQuery.addListener(handler);
-    }
-  };
-
-  watchMedia(desktopMedia, syncCarouselMode);
-  watchMedia(reducedMotionMedia, syncCarouselMode);
-  syncCarouselMode();
-}
-
 async function initHome(){
   const news = await loadJson('data/home/nouveautes.json?v=120', fallbackNews);
   const ranges = await loadJson('data/home/gammes.json?v=120', fallbackRanges);
 
-  renderCards('homeNewsGrid', news);
-  initNewsCarousel();
+  window.STOOMNews.mount(news);
   renderCards('homeRangesGrid', ranges);
 }
 
@@ -4737,3 +4554,4 @@ initHome();
 
 </body>
 </html>
+
