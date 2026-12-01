@@ -1415,6 +1415,55 @@ body main[data-universe="kungfruits"] .product-card{box-shadow:none;border-radiu
 body main[data-universe="kungfruits"] :is(.product-content,.catalog-toolbar){background:#192a30}
 body main[data-universe="kungfruits"] :is(.product-content h2,.field label,.product-count b){color:#e8cabb}
 @media(max-width:640px){body main[data-universe="kungfruits"] .container{width:calc(100% - 34px)}}
+
+/* Kung Fruits : décor japonais indépendant, derrière le catalogue réel. */
+body main[data-universe="kungfruits"][data-scene-refined]{
+ --r-bg:#081d27;--r-panel:#102b35;--r-ink:#fff5ee;--r-muted:#dae7e8;--r-accent:#ffb1ba;--r-alt:#a5d6d5;
+ --r-g1:#104654;--r-g2:#763348;--r-radius:10px;--scene-line:rgba(255,154,180,.32);
+ --scene-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 64' fill='none' stroke='white' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M28 12Q60 20 92 12M32 19H88M34 30H86M42 20L40 54M78 20L80 54M60 19V30M34 54H47M73 54H86' stroke-width='3'/%3E%3Cpath d='M6 48Q16 32 26 48M10 48Q16 39 22 48M94 48Q104 32 114 48M98 48Q104 39 110 48' stroke-width='1.2'/%3E%3C/svg%3E");
+ --r-pattern:none;
+ background-color:#081d27;
+ background-image:linear-gradient(180deg,rgba(4,22,32,.08) 0%,rgba(4,22,32,.04) 48%,#081d27 100%),url("uploads/kungfruits-landscape.svg");
+ background-size:100% 1500px,max(100%,1440px) auto;
+ background-position:top center,top center;
+ background-repeat:no-repeat;
+}
+body main[data-universe="kungfruits"][data-scene-refined] .brand-hero{
+ background:linear-gradient(90deg,rgba(3,18,26,.22),rgba(4,23,31,.64) 22%,rgba(4,23,31,.48) 66%,rgba(3,18,26,.06));
+ border:0;padding:clamp(42px,5.5vw,84px) 0;
+}
+body main[data-universe="kungfruits"][data-scene-refined] .brand-hero::before,body main[data-universe="kungfruits"][data-scene-refined] .brand-hero::after{display:none!important}
+body main[data-universe="kungfruits"][data-scene-refined] .brand-copy h1{color:#fff7ed!important;text-shadow:0 3px 14px #06141f99}
+body main[data-universe="kungfruits"][data-scene-refined] .brand-copy h1>span{color:#ffb4bc!important}
+body main[data-universe="kungfruits"][data-scene-refined] .brand-copy p{color:#f0f3f2; border-left:1px solid #f598b7; padding-left:16px;text-shadow:0 1px 5px #06141f}
+body main[data-universe="kungfruits"][data-scene-refined] .brand-copy p strong,body main[data-universe="kungfruits"][data-scene-refined] .eyebrow{color:#ffc7c8}
+body main[data-universe="kungfruits"][data-scene-refined] .brand-actions .btn{border-color:#f8a0b685;background:rgba(8,29,39,.84);color:#fff5ee;box-shadow:0 0 14px #f67d9f19}
+body main[data-universe="kungfruits"][data-scene-refined] .brand-visual.stoom-immersive{border:1px solid #f0a3b87d!important;border-radius:12px;box-shadow:0 0 24px #e879ad21,0 24px 54px #020f1799!important}
+body main[data-universe="kungfruits"][data-scene-refined] .local-strip-inner{background:rgba(5,24,33,.66);border-color:#ef9bb84f}
+body main[data-universe="kungfruits"][data-scene-refined] .scene-divider{margin-top:22px;color:#ff9daf}
+body main[data-universe="kungfruits"][data-scene-refined] .scene-divider span{width:142px;height:68px;background-color:#ffb0bf;filter:drop-shadow(0 0 7px #ff8eaf72)}
+body main[data-universe="kungfruits"][data-scene-refined] .scene-divider::before,body main[data-universe="kungfruits"][data-scene-refined] .scene-divider::after{background:linear-gradient(90deg,transparent,#f3a3b870,transparent)}
+body main[data-universe="kungfruits"][data-scene-refined] #catalogue{background:linear-gradient(180deg,rgba(6,23,31,.22),rgba(6,23,31,.06) 480px,transparent 900px);padding-top:20px}
+body main[data-universe="kungfruits"][data-scene-refined] .section-heading h2 span{color:#ffb5bb}
+body main[data-universe="kungfruits"][data-scene-refined] .section-heading p{color:#e4eeee;text-shadow:0 1px 4px #071820}
+body main[data-universe="kungfruits"][data-scene-refined] .catalog-toolbar{background:rgba(9,32,43,.93);border:1px solid #f1a1b76e;box-shadow:0 0 17px #e999b515;border-radius:10px}
+body main[data-universe="kungfruits"][data-scene-refined] :is(.filter-select,.sort-select){background:#102e39;color:#fff4ec;border-color:#bb8f9b66}
+body main[data-universe="kungfruits"][data-scene-refined] :is(.product-content h2,.field label,.product-count b){color:#ffc5c9}
+body main[data-universe="kungfruits"][data-scene-refined] .product-card{background:#102b35;border:1px solid #f5a6bc49;border-radius:11px;box-shadow:0 9px 24px #030e1666;overflow:hidden}
+body main[data-universe="kungfruits"][data-scene-refined] .product-content{background:linear-gradient(145deg,#143440,#0b2530)}
+body main[data-universe="kungfruits"][data-scene-refined] .product-card .product-image-wrap{border-bottom:1px solid #f7a5bc3d}
+body main[data-universe="kungfruits"][data-scene-refined] :is(.brand-local-copy,.brand-local-info){background:#102b35;border-color:#eaa3b64a}
+body main[data-universe="kungfruits"][data-scene-refined] .soft-surface{background:transparent}
+@media(max-width:980px){
+ body main[data-universe="kungfruits"][data-scene-refined]{background-size:100% 1200px,auto 1200px;background-position:top center,top 0 right 28%}
+ body main[data-universe="kungfruits"][data-scene-refined] .brand-hero{background:linear-gradient(180deg,#06192350,#061923ad 48%,#06192355);padding:36px 0}
+}
+@media(max-width:640px){
+ body main[data-universe="kungfruits"][data-scene-refined]{background-size:100% 1050px,auto 1050px}
+ body main[data-universe="kungfruits"][data-scene-refined] .brand-copy p{padding-left:12px}
+ body main[data-universe="kungfruits"][data-scene-refined] .scene-divider span{width:100px;height:48px}
+ body main[data-universe="kungfruits"][data-scene-refined] #catalogue{padding-top:12px}
+}
 </style>
 </head>
 
