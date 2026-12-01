@@ -1,0 +1,152 @@
+[
+  {
+    "nom": "Akaimi",
+    "saveurs": "Framboise",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "50 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/akaimi%2050ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Akaimi",
+    "saveurs": "Framboise",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/e-liquide-akaimi-kung-fruits-100-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Aroe",
+    "saveurs": "Aloe vera, agrumes",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/e-liquide-aroe-kung-fruits-100-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Burumi",
+    "saveurs": "Framboise bleue",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "50 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/burumi-kung-fruits-50-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Ishigo",
+    "saveurs": "Fraise",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "50 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/e-liquide-ishigo-kung-fruits-50-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Ishigo",
+    "saveurs": "Fraise",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/ishigo%20100ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Kashi",
+    "saveurs": "Cassis",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/kashy%20100ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Kuberi",
+    "saveurs": "Mûre",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "50 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/e-liquide-kuberi-kung-fruits-50-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Kuberi",
+    "saveurs": "Mûre",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/e-liquide-kuberi-kung-fruits-100-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Mango",
+    "saveurs": "Mangue",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/e-liquide-mango-kung-fruits-100-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Pitaya",
+    "saveurs": "Fruit du dragon",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/pitaya%20100ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Reishi",
+    "saveurs": "Litchi",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/e-liquide-reishi-kung-fruits-100-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Sakuran",
+    "saveurs": "Cerise",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "50 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/sakuran%2050ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Sakuran",
+    "saveurs": "Cerise",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/e-liquide-sakuran-kung-fruits-100-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  },
+  {
+    "nom": "Suika",
+    "saveurs": "Pastèque",
+    "description": "Ratio PG/VG : 50/50.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/suika%20100ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Kung Fruits"
+  }
+]

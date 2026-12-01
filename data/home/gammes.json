@@ -16,13 +16,13 @@
     "bouton": "Je fonce découvrir"
   },
   {
-  "titre": "Maître Vapotier",
-  "categorie": "E-liquides français",
-  "description": "Des recettes fruitées et gourmandes aux associations originales, élaborées dans un univers élégant et coloré.",
-  "image": "uploads/maitrevapotierfinal.webp",
-  "lien": "maitrevapotier.html",
-  "bouton": "Je fonce découvrir"
-},
+    "titre": "Maître Vapotier",
+    "categorie": "E-liquides français",
+    "description": "Des recettes fruitées et gourmandes aux associations originales, élaborées dans un univers élégant et coloré.",
+    "image": "uploads/maitrevapotierfinal.webp",
+    "lien": "maitrevapotier.html",
+    "bouton": "Je fonce découvrir"
+  },
   {
     "titre": "JNR",
     "categorie": "Puffs rechargeables",
@@ -32,21 +32,21 @@
     "bouton": "Je fonce découvrir"
   },
   {
-  "titre": "TORNADOLIQ",
-  "categorie": "E-liquides Fruités Frais",
-  "description": "Des e-liquides français en 50 ml, intensément fruités, sucrés et frais, dans un univers Monster explosif.",
-  "image": "uploads/headtornadoliq.webp",
-  "lien": "tornadoliq.html",
-  "bouton": "Je fonce découvrir"
-},
+    "titre": "TORNADOLIQ",
+    "categorie": "E-liquides Fruités Frais",
+    "description": "Des e-liquides français en 50 ml, intensément fruités, sucrés et frais, dans un univers Monster explosif.",
+    "image": "uploads/headtornadoliq.webp",
+    "lien": "tornadoliq.html",
+    "bouton": "Je fonce découvrir"
+  },
   {
-   "titre": "CATVENGERS",
-  "categorie": "Nouveauté liquide",
-  "description": "Découvrez les e-liquides CATVENGERS en 100 ml, une gamme aux recettes intensément fruitées, fraîches et gourmandes, disponible en boutique.",
-  "image": "uploads/catvengersfinal.webp",
-  "lien": "catvengers.html",
-  "bouton": "Découvrir"
-    },
+    "titre": "CATVENGERS",
+    "categorie": "Nouveauté liquide",
+    "description": "Découvrez les e-liquides CATVENGERS en 100 ml, une gamme aux recettes intensément fruitées, fraîches et gourmandes, disponible en boutique.",
+    "image": "uploads/catvengersfinal.webp",
+    "lien": "catvengers.html",
+    "bouton": "Découvrir"
+  },
   {
     "titre": "Al-Kimiya – Fantasia",
     "categorie": "E-liquides 50 ml",
@@ -182,6 +182,14 @@
     "image": "uploads/lafabriquefrancaise.webp",
     "lien": "lafabriquefrancaise.html",
     "bouton": "Je fonce découvrir"
+  },
+  {
+    "titre": "Kung Fruits",
+    "categorie": "E-liquides 50 et 100 ml",
+    "description": "Catalogue des références Kung Fruits, formats 50 ml et 100 ml.",
+    "image": "uploads/kungfruits-header.webp",
+    "lien": "kungfruits.html",
+    "bouton": "Voir les références"
   },
   {
     "titre": "DIY STOOM",
