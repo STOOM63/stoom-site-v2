@@ -1273,30 +1273,32 @@
     const ns="http://www.w3.org/2000/svg";
     function make(tag,attrs,parent){const n=document.createElementNS(ns,tag);Object.entries(attrs||{}).forEach(([k,v])=>n.setAttribute(k,String(v)));if(parent)parent.appendChild(n);return n;}
     const scenes=targets.filter(t=>!t.el.querySelector(".stoom-brand-reflection")).map((t,index)=>{
-      const [color,core]=palette[t.key];
       if(getComputedStyle(t.el).position==="static")t.el.style.position="relative";
       t.el.classList.add("stoom-header-glass");
       const svg=make("svg",{class:"stoom-brand-reflection","aria-hidden":"true",focusable:"false"},t.el);
       const defs=make("defs",{},svg);
-      const id="stoom-brand-halo-"+index;
-      const grad=make("radialGradient",{id},defs);
-      [[0,core,1],[.13,color,.9],[.32,color,.53],[.58,color,.19],[.82,color,.045],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},grad));
-      const inner=make("radialGradient",{id:id+"-inner"},defs);
-      [[0,"#fffef7",1],[.25,core,1],[.58,color,.65],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},inner));
       const guide=make("path",{fill:"none",stroke:"none"},svg);
+      const isNeon=t.key==="neonlabs";
+      const neonColors=[["#ff008e","#ffd6f1"],["#efff00","#fbffb0"],["#ffffff","#ffffff"]];
       const lights=[.12,.48,.81].map((phase,j)=>{
+        const [color,core]=isNeon?neonColors[j]:palette[t.key];
+        const id="stoom-brand-halo-"+index+"-"+j;
+        const grad=make("radialGradient",{id},defs);
+        [[0,core,1],[.13,color,.9],[.32,color,.53],[.58,color,.19],[.82,color,.045],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},grad));
+        const inner=make("radialGradient",{id:id+"-inner"},defs);
+        [[0,"#fffef7",1],[.25,core,1],[.58,color,.65],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},inner));
         const group=make("g",{},svg);
         // Rémanence : la trace s'éteint progressivement après le passage du reflet.
-        const wake=make("g",{style:"color:"+color+";filter:drop-shadow(0 0 2px currentColor)"},group);
+        const wake=make("g",{style:"color:"+color+";filter:drop-shadow(0 0 "+(isNeon?3.5:2)+"px currentColor)"},group);
         const tail=Array.from({length:36},(_,k)=>{
           const strength=(k+1)/36;
-          return make("path",{fill:"none",stroke:k>32?core:color,"stroke-width":(.30+.92*Math.pow(strength,.8)).toFixed(2),"stroke-linecap":"round","stroke-linejoin":"round",opacity:0},wake);
+          return make("path",{fill:"none",stroke:k>32?core:color,"stroke-width":(.30+(isNeon?1.35:.92)*Math.pow(strength,.8)).toFixed(2),"stroke-linecap":"round","stroke-linejoin":"round",opacity:0},wake);
         });
         const head=make("g",{},group);
-        make("ellipse",{rx:24,ry:14,fill:"url(#"+id+")"},head);
+        make("ellipse",{rx:isNeon?30:24,ry:isNeon?17:14,fill:"url(#"+id+")"},head);
         make("ellipse",{rx:12,ry:4.2,fill:"url(#"+id+"-inner)"},head);
         make("ellipse",{rx:4.1,ry:1.05,fill:"#fffef2",opacity:1},head);
-        return {phase,group,tail,head,scale:j===0?1:j===1?.90:.78};
+        return {phase,group,tail,head,scale:isNeon?1:j===0?1:j===1?.90:.78};
       });
       return {...t,svg,guide,lights,w:0,h:0,length:0,visible:true};
     });
