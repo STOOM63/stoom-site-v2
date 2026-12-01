@@ -89,7 +89,7 @@ for page in ROOT.glob("*.html"):
     original = page.read_text(encoding="utf-8")
     updated = re.sub(
         r"""(<script\b[^>]*\bsrc=["']assets/age-check\.js)(?:\?[^"']*)?(["'])""",
-        r"\g<1>?v=brandremanence20261201\g<2>",
+        r"\g<1>?v=neonlabs20261201\g<2>",
         original,
         flags=re.IGNORECASE,
     )
