@@ -32,7 +32,7 @@ body main[data-universe][data-world-art]{
   background-image:linear-gradient(180deg,transparent 58%,color-mix(in srgb,var(--world-bg) 22%,transparent) 80%,var(--world-bg) 100%),linear-gradient(90deg,transparent 3%,color-mix(in srgb,var(--world-bg) 36%,transparent) 22%,color-mix(in srgb,var(--world-bg) 34%,transparent) 78%,transparent 97%),var(--world-image)!important;
   background-repeat:no-repeat!important;
   background-position:top center!important;
-  background-size:100% var(--world-height),100% var(--world-height),max(100%,calc(var(--world-height) * 1.5)) auto!important;
+  background-size:100% var(--world-height),100% var(--world-height),max(100%,calc(var(--world-height) * var(--world-aspect, 1.7778))) auto!important;
 }
 body main[data-universe][data-world-art] .brand-hero{
  background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--world-bg) 50%,transparent) 23%,color-mix(in srgb,var(--world-bg) 30%,transparent) 72%,transparent)!important;
@@ -77,3 +77,16 @@ body main[data-universe][data-world-art]:is([data-universe="petitnuage"],[data-u
  body main[data-universe][data-world-art] .brand-copy p{padding-left:12px}
 }
 @media(prefers-reduced-motion:reduce){body main[data-universe][data-world-art]{background-attachment:scroll!important}}
+
+/* Adaptation du decor au ratio original et aux univers clairs. */
+body main[data-universe][data-world-art]{--world-veil:36%;color-scheme:dark}
+body main[data-world-art]:is([data-universe="petitnuage"],[data-universe="fruityfuel"],[data-universe="lafabriquefrancaise"]){color-scheme:light}
+body main[data-world-art]:is([data-universe="petitnuage"],[data-universe="fruityfuel"],[data-universe="lafabriquefrancaise"]) .brand-hero{background:linear-gradient(90deg,transparent 4%,color-mix(in srgb,var(--world-bg) 85%,transparent) 24%,color-mix(in srgb,var(--world-bg) 73%,transparent) 64%,transparent 100%)!important}
+body main[data-world-art] .brand-visual.stoom-immersive{max-width:100%}
+body main[data-world-art] .product-card :is(h2,h3){color:var(--world-ink)}
+body main[data-world-art] .local-strip-item :is(strong,a),body main[data-world-art] .product-count{color:var(--world-ink)!important}
+body main[data-world-art] select option{background:var(--world-panel);color:var(--world-ink)}
+body main[data-world-art] .catalog-toolbar select{max-width:100%}
+@media(max-width:980px){
+ body main[data-world-art]:is([data-universe="petitnuage"],[data-universe="fruityfuel"],[data-universe="lafabriquefrancaise"]) .brand-hero{background:linear-gradient(180deg,color-mix(in srgb,var(--world-bg) 92%,transparent),color-mix(in srgb,var(--world-bg) 73%,transparent))!important}
+}
