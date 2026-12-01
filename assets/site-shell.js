@@ -1286,9 +1286,9 @@
       const guide=make("path",{fill:"none",stroke:"none"},svg);
       const lights=[.12,.48,.81].map((phase,j)=>{
         const group=make("g",{},svg);
-        const tail=Array.from({length:10},(_,k)=>{
-          const strength=Math.pow((k+1)/10,2.1);
-          return make("path",{fill:"none",stroke:k>7?core:color,"stroke-width":(.42+.75*strength).toFixed(2),"stroke-linecap":"round",opacity:(.055+.94*strength).toFixed(3)},group);
+        const tail=Array.from({length:24},(_,k)=>{
+          const strength=Math.pow((k+1)/24,1.45);
+          return make("path",{fill:"none",stroke:k>20?core:color,"stroke-width":(.42+.75*strength).toFixed(2),"stroke-linecap":"round",opacity:(.02+.97*strength).toFixed(3)},group);
         });
         const head=make("g",{},group);
         make("ellipse",{rx:24,ry:14,fill:"url(#"+id+")"},head);
@@ -1309,11 +1309,11 @@
       s.length=s.guide.getTotalLength();return s.length>0;
     }
     function draw(s,light,t){
-      const len=s.length,pos=(t*82+light.phase*len)%len,trail=43*light.scale;
+      const len=s.length,pos=(t*82+light.phase*len)%len,trail=Math.min(122,Math.max(78,s.w*.24),len*.19)*light.scale;
       const point=d=>s.guide.getPointAtLength(((d%len)+len)%len);
       light.group.setAttribute("opacity",String(light.scale));
       light.tail.forEach((seg,k)=>{
-        const a=pos-trail+trail*k/10,b=a+trail/10;
+        const a=pos-trail+trail*k/light.tail.length,b=a+trail/light.tail.length;
         seg.setAttribute("d","M"+[point(a),point((a+b)/2),point(b)].map(v=>v.x.toFixed(2)+" "+v.y.toFixed(2)).join(" L"));
       });
       const p=point(pos),b=point(pos-.7),a=point(pos+.7);
