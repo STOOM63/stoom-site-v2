@@ -3,7 +3,7 @@
     if(document.querySelector('script[data-stoom-site-shell="true"]')) return;
 
     const script = document.createElement("script");
-    script.src = "assets/site-shell.js?v=cookieglass20261130";
+    script.src = "assets/site-shell.js?v=brandglass20261201";
     script.defer = true;
     script.dataset.stoomSiteShell = "true";
     document.head.appendChild(script);

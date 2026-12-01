@@ -679,6 +679,21 @@
       @media(max-height:500px){.stoom-cookie-panel{overflow-y:auto!important}.stoom-cookie-glass{display:none!important}}
       @media(prefers-reduced-motion:reduce){.stoom-cookie-glass{display:none!important}}
 
+
+      /* STOOM : micro-reflets localisés sur les visuels de gamme uniquement. */
+      body main .brand-visual.stoom-immersive.stoom-header-glass{
+        border:1px solid rgba(187,218,228,.32)!important;
+        box-shadow:0 16px 42px rgba(0,0,0,.25)!important;
+      }
+      body main .brand-visual.stoom-immersive.stoom-header-glass::after{box-shadow:none!important}
+      body main .stoom-header-glass{isolation:isolate}
+      body main .stoom-header-glass > .stoom-brand-reflection{
+        display:block!important;position:absolute!important;inset:0!important;
+        width:100%!important;height:100%!important;max-width:none!important;
+        overflow:visible;pointer-events:none!important;z-index:5!important;
+      }
+      @media(prefers-reduced-motion:reduce){body main .stoom-brand-reflection{display:none!important}}
+
       .stoom-map-consent{
         min-height:inherit !important;
         height:100% !important;
@@ -1219,8 +1234,109 @@
     });
   }
 
+
+  function initBrandReflections() {
+    const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
+    if(reduced.matches)return;
+    const palette={
+      origins:["#dba35d","#fff1d2"],flavourpower:["#79d7a2","#e9fff0"],
+      maitrevapotier:["#d9b677","#fff2da"],jnr:["#47c8ff","#e8faff"],
+      tornadoliq:["#b5ff18","#f2ffd0"],catvengers:["#ffc35e","#fff1c8"],
+      alkimiya:["#b18aff","#fff0d9"],biggybear:["#f881bf","#fff0f8"],
+      vapecity:["#ff51c5","#ffe5b6"],leperfectmatch:["#83b7ff","#ffe4f9"],
+      petitnuage:["#8dddf4","#f1fbff"],powerjuice:["#b8ff47","#efffd2"],
+      sixvape:["#65e7db","#e9fffb"],fighterfuel:["#ff9b46","#fff2cb"],
+      peps:["#eb6d57","#ffe5cf"],vapeoflegend:["#b49aff","#fff1c9"],
+      prestige:["#70d6b1","#e5fff2"],liquideo:["#ac8bf7","#f5eaff"],
+      mexicancartel:["#f6a64e","#fff1cf"],shojo:["#ff78d0","#fff0fa"],
+      cebueno:["#e5af6d","#fff1d6"],fruityfuel:["#ff9c6a","#fff0d4"],
+      lafabriquefrancaise:["#d7a06e","#fff1de"],kungfruits:["#ff4f9f","#fff0f8"],
+      "fp-addict":["#e96dff","#f9eaff"],"fp-fruites":["#ff8b67","#fff0cf"],
+      "fp-frais":["#56dcce","#e6fffa"],"fp-classiques":["#cda56c","#fff1d6"],
+      "fp-energy":["#b4ef3f","#efffcf"],"fp-gourmands":["#e9b579","#fff1d8"],
+      "fp-ivresse":["#c888f4","#f9ebff"]
+    };
+    const targets=[];
+    document.querySelectorAll("main[data-universe] .brand-hero .brand-visual.stoom-immersive").forEach(el=>{
+      const key=el.closest("main[data-universe]").dataset.universe;
+      if(palette[key])targets.push({el,key});
+    });
+    Object.keys(palette).filter(k=>k.startsWith("fp-")).forEach(key=>{
+      document.querySelectorAll("main ."+key+"-hero").forEach(el=>targets.push({el,key,full:true}));
+    });
+    if(!targets.length)return;
+    const ns="http://www.w3.org/2000/svg";
+    function make(tag,attrs,parent){const n=document.createElementNS(ns,tag);Object.entries(attrs||{}).forEach(([k,v])=>n.setAttribute(k,String(v)));if(parent)parent.appendChild(n);return n;}
+    const scenes=targets.filter(t=>!t.el.querySelector(".stoom-brand-reflection")).map((t,index)=>{
+      const [color,core]=palette[t.key];
+      if(getComputedStyle(t.el).position==="static")t.el.style.position="relative";
+      t.el.classList.add("stoom-header-glass");
+      const svg=make("svg",{class:"stoom-brand-reflection","aria-hidden":"true",focusable:"false"},t.el);
+      const defs=make("defs",{},svg);
+      const id="stoom-brand-halo-"+index;
+      const grad=make("radialGradient",{id},defs);
+      [[0,core,.8],[.16,color,.48],[.38,color,.20],[.68,color,.045],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},grad));
+      const inner=make("radialGradient",{id:id+"-inner"},defs);
+      [[0,"#fffef7",1],[.25,core,.85],[.62,color,.28],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},inner));
+      const guide=make("path",{fill:"none",stroke:"none"},svg);
+      const lights=[.12,.64].map((phase,j)=>{
+        const group=make("g",{},svg);
+        const tail=Array.from({length:10},(_,k)=>{
+          const strength=Math.pow((k+1)/10,2.1);
+          return make("path",{fill:"none",stroke:k>7?core:color,"stroke-width":(.28+.45*strength).toFixed(2),"stroke-linecap":"round",opacity:(.035+.75*strength).toFixed(3)},group);
+        });
+        const head=make("g",{},group);
+        make("ellipse",{rx:13,ry:8,fill:"url(#"+id+")"},head);
+        make("ellipse",{rx:6.2,ry:2.5,fill:"url(#"+id+"-inner)"},head);
+        make("ellipse",{rx:2.2,ry:.65,fill:"#fffef2",opacity:.98},head);
+        return {phase,group,tail,head,scale:j===0?1:.72};
+      });
+      return {...t,svg,guide,lights,w:0,h:0,length:0,visible:true};
+    });
+    function geometry(s){
+      const w=s.svg.clientWidth,h=s.svg.clientHeight;
+      if(w<4||h<4)return false;
+      if(w===s.w&&h===s.h&&s.length)return true;
+      s.w=w;s.h=h;s.svg.setAttribute("viewBox","0 0 "+w+" "+h);
+      const x=1.5,y=1.5,X=w-1.5,Y=h-1.5;
+      const rad=Math.max(.1,Math.min(parseFloat(getComputedStyle(s.el).borderTopLeftRadius)||.1,(w-3)/2,(h-3)/2));
+      s.guide.setAttribute("d","M"+(x+rad)+" "+y+" H"+(X-rad)+" A"+rad+" "+rad+" 0 0 1 "+X+" "+(y+rad)+" V"+(Y-rad)+" A"+rad+" "+rad+" 0 0 1 "+(X-rad)+" "+Y+" H"+(x+rad)+" A"+rad+" "+rad+" 0 0 1 "+x+" "+(Y-rad)+" V"+(y+rad)+" A"+rad+" "+rad+" 0 0 1 "+(x+rad)+" "+y+" Z");
+      s.length=s.guide.getTotalLength();return s.length>0;
+    }
+    function draw(s,light,t){
+      const len=s.length,pos=(t*95+light.phase*len)%len,trail=28*light.scale;
+      const point=d=>s.guide.getPointAtLength(((d%len)+len)%len);
+      light.group.setAttribute("opacity",String(light.scale));
+      light.tail.forEach((seg,k)=>{
+        const a=pos-trail+trail*k/10,b=a+trail/10;
+        seg.setAttribute("d","M"+[point(a),point((a+b)/2),point(b)].map(v=>v.x.toFixed(2)+" "+v.y.toFixed(2)).join(" L"));
+      });
+      const p=point(pos),b=point(pos-.7),a=point(pos+.7);
+      light.head.setAttribute("transform","translate("+p.x.toFixed(2)+" "+p.y.toFixed(2)+") rotate("+Math.atan2(a.y-b.y,a.x-b.x)*180/Math.PI+") scale("+light.scale+")");
+    }
+    let raf=0,last=0;
+    function frame(now){
+      raf=0;
+      if(document.hidden||reduced.matches||!scenes.some(s=>s.visible&&s.el.isConnected))return;
+      if(now-last>=33){last=now;scenes.forEach(s=>{if(s.visible&&s.el.isConnected&&geometry(s))s.lights.forEach(l=>draw(s,l,now/1000));});}
+      raf=requestAnimationFrame(frame);
+    }
+    function sync(){
+      if(document.hidden||reduced.matches||!scenes.some(s=>s.visible&&s.el.isConnected)){if(raf)cancelAnimationFrame(raf);raf=0;return;}
+      if(!raf)raf=requestAnimationFrame(frame);
+    }
+    if("IntersectionObserver" in window){
+      const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{const s=scenes.find(v=>v.el===e.target);if(s)s.visible=e.isIntersecting;});sync();},{rootMargin:"30px"});
+      scenes.forEach(s=>observer.observe(s.el));
+    }
+    document.addEventListener("visibilitychange",sync);
+    if(reduced.addEventListener)reduced.addEventListener("change",sync);
+    sync();
+  }
+
   function boot() {
     injectStyles();
+    initBrandReflections();
     injectFooter();
     repairLegalHeaderLogo();
     applyBrandLogo();
