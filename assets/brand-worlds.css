@@ -1,0 +1,79 @@
+/* STOOM - decors panoramiques. Le theme ne s'applique qu'apres chargement reussi de son image. */
+main[data-universe="origins"][data-world-art]{--world-bg:#1a120e;--world-panel:#2e2119;--world-ink:#f5e5c7;--world-muted:#e0cba9;--world-accent:#e9bc81;--world-alt:#a46b43;}
+main[data-universe="flavourpower"][data-world-art]{--world-bg:#10271e;--world-panel:#173b2b;--world-ink:#f4fff4;--world-muted:#d4ead9;--world-accent:#b2edc2;--world-alt:#84c8a9;}
+main[data-universe="maitrevapotier"][data-world-art]{--world-bg:#111a27;--world-panel:#243141;--world-ink:#fff5e5;--world-muted:#dedbd5;--world-accent:#f2cc90;--world-alt:#abbcd8;}
+main[data-universe="jnr"][data-world-art]{--world-bg:#081222;--world-panel:#14253c;--world-ink:#eefaff;--world-muted:#cbdfee;--world-accent:#8de8ff;--world-alt:#899ef4;}
+main[data-universe="tornadoliq"][data-world-art]{--world-bg:#0c1022;--world-panel:#1d1930;--world-ink:#fff7ff;--world-muted:#dbd9ee;--world-accent:#dfff79;--world-alt:#a7a5ff;}
+main[data-universe="catvengers"][data-world-art]{--world-bg:#111d2a;--world-panel:#203044;--world-ink:#fff6e8;--world-muted:#d9e4ed;--world-accent:#ffd27c;--world-alt:#91cdf6;}
+main[data-universe="alkimiya"][data-world-art]{--world-bg:#120e23;--world-panel:#251d39;--world-ink:#fff4df;--world-muted:#e8ddf5;--world-accent:#e9c88c;--world-alt:#cbb0ff;}
+main[data-universe="biggybear"][data-world-art]{--world-bg:#19251f;--world-panel:#253b2d;--world-ink:#fff6ed;--world-muted:#e0e9df;--world-accent:#f0b5c8;--world-alt:#b8dc98;}
+main[data-universe="vapecity"][data-world-art]{--world-bg:#0c1428;--world-panel:#1b2339;--world-ink:#fff5ff;--world-muted:#e1dbea;--world-accent:#ff9cdb;--world-alt:#69ddff;}
+main[data-universe="leperfectmatch"][data-world-art]{--world-bg:#16162b;--world-panel:#2c2340;--world-ink:#fff3fb;--world-muted:#e8dbed;--world-accent:#ffa8dc;--world-alt:#87caff;}
+main[data-universe="petitnuage"][data-world-art]{--world-bg:#e5e9f1;--world-panel:#f5f4f1;--world-ink:#223d55;--world-muted:#435a6b;--world-accent:#466f90;--world-alt:#96719d;}
+main[data-universe="powerjuice"][data-world-art]{--world-bg:#071724;--world-panel:#122934;--world-ink:#efffff;--world-muted:#d0e7eb;--world-accent:#c9fa89;--world-alt:#65dbff;}
+main[data-universe="sixvape"][data-world-art]{--world-bg:#152137;--world-panel:#243147;--world-ink:#fff4ed;--world-muted:#e2e2f1;--world-accent:#ffaece;--world-alt:#85edda;}
+main[data-universe="fighterfuel"][data-world-art]{--world-bg:#211717;--world-panel:#372621;--world-ink:#fff4e1;--world-muted:#eee0cf;--world-accent:#f5bf7c;--world-alt:#ec998b;}
+main[data-universe="peps"][data-world-art]{--world-bg:#251819;--world-panel:#432e2b;--world-ink:#fff3df;--world-muted:#f0dbcd;--world-accent:#ffbc93;--world-alt:#80d5d4;}
+main[data-universe="vapeoflegend"][data-world-art]{--world-bg:#141328;--world-panel:#27263d;--world-ink:#fff1de;--world-muted:#e0dbef;--world-accent:#ebc58b;--world-alt:#b1a5ff;}
+main[data-universe="prestige"][data-world-art]{--world-bg:#10271f;--world-panel:#1b392d;--world-ink:#f0fff2;--world-muted:#d7eadc;--world-accent:#9ce7be;--world-alt:#e5d6a1;}
+main[data-universe="liquideo"][data-world-art]{--world-bg:#211c33;--world-panel:#372b49;--world-ink:#fff7ff;--world-muted:#e6dcf2;--world-accent:#d7baff;--world-alt:#c0c5ff;}
+main[data-universe="mexicancartel"][data-world-art]{--world-bg:#2a1816;--world-panel:#41291f;--world-ink:#fff0d9;--world-muted:#f1dec9;--world-accent:#ffbd77;--world-alt:#e99b87;}
+main[data-universe="shojo"][data-world-art]{--world-bg:#161326;--world-panel:#2c1e3c;--world-ink:#fff3fb;--world-muted:#eadcf2;--world-accent:#ffa0df;--world-alt:#a8bbff;}
+main[data-universe="cebueno"][data-world-art]{--world-bg:#261811;--world-panel:#422b1f;--world-ink:#fff0d6;--world-muted:#eddbbf;--world-accent:#eec389;--world-alt:#d5a77b;}
+main[data-universe="fruityfuel"][data-world-art]{--world-bg:#e9eee4;--world-panel:#fffaf0;--world-ink:#293c31;--world-muted:#526152;--world-accent:#9b4b37;--world-alt:#4e7754;}
+main[data-universe="lafabriquefrancaise"][data-world-art]{--world-bg:#eee4d6;--world-panel:#fff7eb;--world-ink:#493329;--world-muted:#715c4e;--world-accent:#a16b3f;--world-alt:#916d4b;}
+main[data-universe="neonlabs"][data-world-art]{--world-bg:#0a0c1c;--world-panel:#17192e;--world-ink:#fff3ff;--world-muted:#e7d8f1;--world-accent:#ff98d6;--world-alt:#ffe56d;}
+body main[data-universe][data-world-art]{
+  --world-height:clamp(920px,69vw,1500px);
+  --r-bg:var(--world-bg);--r-panel:var(--world-panel);--r-ink:var(--world-ink);--r-muted:var(--world-muted);--r-accent:var(--world-accent);--r-alt:var(--world-alt);
+  --u-bg:var(--world-bg);--u-panel:var(--world-panel);--u-accent:var(--world-accent);--u-secondary:var(--world-alt);--u-muted:var(--world-muted);
+  --scene-line:color-mix(in srgb,var(--world-accent) 52%,transparent);--u-line:var(--scene-line);--line:var(--scene-line);
+  color:var(--world-ink);background-color:var(--world-bg)!important;
+  background-image:linear-gradient(180deg,transparent 58%,color-mix(in srgb,var(--world-bg) 22%,transparent) 80%,var(--world-bg) 100%),linear-gradient(90deg,transparent 3%,color-mix(in srgb,var(--world-bg) 36%,transparent) 22%,color-mix(in srgb,var(--world-bg) 34%,transparent) 78%,transparent 97%),var(--world-image)!important;
+  background-repeat:no-repeat!important;
+  background-position:top center!important;
+  background-size:100% var(--world-height),100% var(--world-height),max(100%,calc(var(--world-height) * 1.5)) auto!important;
+}
+body main[data-universe][data-world-art] .brand-hero{
+ background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--world-bg) 50%,transparent) 23%,color-mix(in srgb,var(--world-bg) 30%,transparent) 72%,transparent)!important;
+ border:0;padding:clamp(38px,4.4vw,70px) 0;
+}
+body main[data-universe][data-world-art] .brand-hero::before,body main[data-universe][data-world-art] .brand-hero::after{display:none!important}
+body main[data-universe][data-world-art] .brand-copy h1,body main[data-universe][data-world-art] .section-heading h2{color:var(--world-ink)!important;text-shadow:0 2px 9px color-mix(in srgb,var(--world-bg) 80%,transparent)}
+body main[data-universe][data-world-art] .brand-copy h1>span:not(.neonlabs-wordmark),body main[data-universe][data-world-art] .section-heading h2 span{color:var(--world-accent)!important}
+body main[data-universe][data-world-art] .brand-copy p,body main[data-universe][data-world-art] .section-heading p{color:var(--world-muted)!important;text-shadow:0 1px 5px var(--world-bg)}
+body main[data-universe][data-world-art] .brand-copy p{border-left:1px solid var(--world-accent);padding-left:16px}
+body main[data-universe][data-world-art] .brand-copy p strong,body main[data-universe][data-world-art] .eyebrow{color:var(--world-accent)!important}
+body main[data-universe][data-world-art] .brand-visual.stoom-immersive{
+ border:1px solid var(--scene-line)!important;box-shadow:0 0 16px color-mix(in srgb,var(--world-accent) 28%,transparent),0 18px 42px #0005!important;
+}
+body main[data-universe][data-world-art] .brand-actions .btn{
+ color:var(--world-ink)!important;border-color:var(--scene-line)!important;
+ background:color-mix(in srgb,var(--world-panel) 92%,transparent)!important;box-shadow:0 0 10px color-mix(in srgb,var(--world-accent) 18%,transparent)!important;
+}
+body main[data-universe][data-world-art] .local-strip{background:transparent!important;border:0;box-shadow:none}
+body main[data-universe][data-world-art] .local-strip-inner{background:color-mix(in srgb,var(--world-panel) 78%,transparent);border-color:var(--scene-line)}
+body main[data-universe][data-world-art] .scene-divider{margin:16px auto 0;color:var(--world-accent)}
+body main[data-universe][data-world-art] .scene-divider span{background-color:var(--world-accent);filter:drop-shadow(0 0 6px color-mix(in srgb,var(--world-accent) 62%,transparent))}
+body main[data-universe][data-world-art] .scene-divider::before,body main[data-universe][data-world-art] .scene-divider::after{background:linear-gradient(90deg,transparent,var(--world-accent) 80%,transparent);box-shadow:0 0 6px color-mix(in srgb,var(--world-accent) 35%,transparent)}
+body main[data-universe][data-world-art] :is(#catalogue,.soft-surface,.section){background:transparent!important}
+body main[data-universe][data-world-art] .section-heading{border-bottom:0}
+body main[data-universe][data-world-art] .catalog-toolbar{background:color-mix(in srgb,var(--world-panel) 94%,transparent)!important;border:1px solid var(--scene-line);box-shadow:0 0 12px color-mix(in srgb,var(--world-accent) 18%,transparent)}
+body main[data-universe][data-world-art] :is(.filter-select,.sort-select){background:var(--world-panel);color:var(--world-ink);border-color:var(--scene-line)}
+body main[data-universe][data-world-art] :is(.field label,.product-count b,.product-flavour strong){color:var(--world-accent)}
+body main[data-universe][data-world-art] .product-card{background:var(--world-panel);border-color:var(--scene-line);box-shadow:0 0 8px color-mix(in srgb,var(--world-accent) 12%,transparent),0 8px 26px #0003}
+body main[data-universe][data-world-art] .product-content{background:var(--world-panel)}
+body main[data-universe][data-world-art] .product-content h2{color:var(--world-ink)}
+body main[data-universe][data-world-art] :is(.product-flavour,.product-description,.available){color:var(--world-muted)}
+body main[data-universe][data-world-art] :is(.catalog-intro,.brand-local-copy,.brand-local-info,.faq-item,.final-card){background:var(--world-panel);border-color:var(--scene-line)}
+body main[data-universe][data-world-art] :is(.brand-copy,.section-heading) a:focus-visible,body main[data-universe][data-world-art] :is(select,button,a):focus-visible{outline:2px solid var(--world-accent);outline-offset:3px}
+body main[data-universe][data-world-art]:is([data-universe="petitnuage"],[data-universe="fruityfuel"],[data-universe="lafabriquefrancaise"]){color-scheme:light}
+@media(max-width:980px){
+ body main[data-universe][data-world-art]{--world-height:1250px;background-size:100% var(--world-height),100% var(--world-height),auto var(--world-height)!important}
+ body main[data-universe][data-world-art] .brand-hero{padding:32px 0;background:linear-gradient(180deg,color-mix(in srgb,var(--world-bg) 72%,transparent),color-mix(in srgb,var(--world-bg) 45%,transparent))!important}
+}
+@media(max-width:640px){
+ body main[data-universe][data-world-art]{--world-height:1100px;background-position:top center,top center,top center!important}
+ body main[data-universe][data-world-art] .brand-copy p{padding-left:12px}
+}
+@media(prefers-reduced-motion:reduce){body main[data-universe][data-world-art]{background-attachment:scroll!important}}
