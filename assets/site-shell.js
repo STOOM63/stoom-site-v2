@@ -687,6 +687,11 @@
       }
       body main .brand-visual.stoom-immersive.stoom-header-glass::after{box-shadow:none!important}
       body main .stoom-header-glass{isolation:isolate}
+      /* Les reflets restent localisés ; le halo peut dépasser du cadre sans être rogné. */
+      body main[data-scene-refined] .brand-visual.stoom-immersive.stoom-header-glass{overflow:visible!important}
+      body main[data-scene-refined] .brand-visual.stoom-immersive.stoom-header-glass > img{border-radius:inherit}
+      body main .stoom-header-glass .stoom-brand-reflection g{mix-blend-mode:normal}
+
       body main .stoom-header-glass > .stoom-brand-reflection{
         display:block!important;position:absolute!important;inset:0!important;
         width:100%!important;height:100%!important;max-width:none!important;
@@ -1275,36 +1280,36 @@
       const defs=make("defs",{},svg);
       const id="stoom-brand-halo-"+index;
       const grad=make("radialGradient",{id},defs);
-      [[0,core,.8],[.16,color,.48],[.38,color,.20],[.68,color,.045],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},grad));
+      [[0,core,1],[.13,color,.9],[.32,color,.53],[.58,color,.19],[.82,color,.045],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},grad));
       const inner=make("radialGradient",{id:id+"-inner"},defs);
-      [[0,"#fffef7",1],[.25,core,.85],[.62,color,.28],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},inner));
+      [[0,"#fffef7",1],[.25,core,1],[.58,color,.65],[1,color,0]].forEach(([offset,c,o])=>make("stop",{offset,"stop-color":c,"stop-opacity":o},inner));
       const guide=make("path",{fill:"none",stroke:"none"},svg);
-      const lights=[.12,.64].map((phase,j)=>{
+      const lights=[.12,.48,.81].map((phase,j)=>{
         const group=make("g",{},svg);
         const tail=Array.from({length:10},(_,k)=>{
           const strength=Math.pow((k+1)/10,2.1);
-          return make("path",{fill:"none",stroke:k>7?core:color,"stroke-width":(.28+.45*strength).toFixed(2),"stroke-linecap":"round",opacity:(.035+.75*strength).toFixed(3)},group);
+          return make("path",{fill:"none",stroke:k>7?core:color,"stroke-width":(.42+.75*strength).toFixed(2),"stroke-linecap":"round",opacity:(.055+.94*strength).toFixed(3)},group);
         });
         const head=make("g",{},group);
-        make("ellipse",{rx:13,ry:8,fill:"url(#"+id+")"},head);
-        make("ellipse",{rx:6.2,ry:2.5,fill:"url(#"+id+"-inner)"},head);
-        make("ellipse",{rx:2.2,ry:.65,fill:"#fffef2",opacity:.98},head);
-        return {phase,group,tail,head,scale:j===0?1:.72};
+        make("ellipse",{rx:24,ry:14,fill:"url(#"+id+")"},head);
+        make("ellipse",{rx:12,ry:4.2,fill:"url(#"+id+"-inner)"},head);
+        make("ellipse",{rx:4.1,ry:1.05,fill:"#fffef2",opacity:1},head);
+        return {phase,group,tail,head,scale:j===0?1:j===1?.90:.78};
       });
       return {...t,svg,guide,lights,w:0,h:0,length:0,visible:true};
     });
     function geometry(s){
       const w=s.svg.clientWidth,h=s.svg.clientHeight;
-      if(w<4||h<4)return false;
+      if(w<8||h<8)return false;
       if(w===s.w&&h===s.h&&s.length)return true;
       s.w=w;s.h=h;s.svg.setAttribute("viewBox","0 0 "+w+" "+h);
-      const x=1.5,y=1.5,X=w-1.5,Y=h-1.5;
-      const rad=Math.max(.1,Math.min(parseFloat(getComputedStyle(s.el).borderTopLeftRadius)||.1,(w-3)/2,(h-3)/2));
+      const x=3,y=3,X=w-3,Y=h-3;
+      const rad=Math.max(.1,Math.min(parseFloat(getComputedStyle(s.el).borderTopLeftRadius)||.1,(w-6)/2,(h-6)/2));
       s.guide.setAttribute("d","M"+(x+rad)+" "+y+" H"+(X-rad)+" A"+rad+" "+rad+" 0 0 1 "+X+" "+(y+rad)+" V"+(Y-rad)+" A"+rad+" "+rad+" 0 0 1 "+(X-rad)+" "+Y+" H"+(x+rad)+" A"+rad+" "+rad+" 0 0 1 "+x+" "+(Y-rad)+" V"+(y+rad)+" A"+rad+" "+rad+" 0 0 1 "+(x+rad)+" "+y+" Z");
       s.length=s.guide.getTotalLength();return s.length>0;
     }
     function draw(s,light,t){
-      const len=s.length,pos=(t*95+light.phase*len)%len,trail=28*light.scale;
+      const len=s.length,pos=(t*82+light.phase*len)%len,trail=43*light.scale;
       const point=d=>s.guide.getPointAtLength(((d%len)+len)%len);
       light.group.setAttribute("opacity",String(light.scale));
       light.tail.forEach((seg,k)=>{
@@ -1318,7 +1323,7 @@
     function frame(now){
       raf=0;
       if(document.hidden||reduced.matches||!scenes.some(s=>s.visible&&s.el.isConnected))return;
-      if(now-last>=33){last=now;scenes.forEach(s=>{if(s.visible&&s.el.isConnected&&geometry(s))s.lights.forEach(l=>draw(s,l,now/1000));});}
+      if(now-last>=25){last=now;scenes.forEach(s=>{if(s.visible&&s.el.isConnected&&geometry(s))s.lights.forEach(l=>draw(s,l,now/1000));});}
       raf=requestAnimationFrame(frame);
     }
     function sync(){
