@@ -1,0 +1,32 @@
+[
+  {
+    "nom": "Acid Bloom",
+    "saveurs": "Passion, citron, cactus",
+    "description": "Ratio PG/VG : 50/50. Fabriqué en France.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/e-liquide-acid-bloom-neon-labs-100-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Neon Labs"
+  },
+  {
+    "nom": "Crystal Tropic",
+    "saveurs": "Ananas, litchi",
+    "description": "Ratio PG/VG : 50/50. Fabriqué en France.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/crystal-tropic-neon-labs-100-ml.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Neon Labs"
+  },
+  {
+    "nom": "Plasma Rush",
+    "saveurs": "Fraise, kiwi",
+    "description": "Ratio PG/VG : 50/50. Fabriqué en France.",
+    "format": "100 ml",
+    "nicotine": "0 mg/ml",
+    "image": "uploads/plasma%20rush100.webp",
+    "marque": "Cloud Vapor",
+    "gamme": "Neon Labs"
+  }
+]

@@ -1255,7 +1255,7 @@
       prestige:["#70d6b1","#e5fff2"],liquideo:["#ac8bf7","#f5eaff"],
       mexicancartel:["#f6a64e","#fff1cf"],shojo:["#ff78d0","#fff0fa"],
       cebueno:["#e5af6d","#fff1d6"],fruityfuel:["#ff9c6a","#fff0d4"],
-      lafabriquefrancaise:["#d7a06e","#fff1de"],kungfruits:["#ff4f9f","#fff0f8"],
+      lafabriquefrancaise:["#d7a06e","#fff1de"],kungfruits:["#ff4f9f","#fff0f8"],neonlabs:["#ef55b7","#fff0fa"],
       "fp-addict":["#e96dff","#f9eaff"],"fp-fruites":["#ff8b67","#fff0cf"],
       "fp-frais":["#56dcce","#e6fffa"],"fp-classiques":["#cda56c","#fff1d6"],
       "fp-energy":["#b4ef3f","#efffcf"],"fp-gourmands":["#e9b579","#fff1d8"],
