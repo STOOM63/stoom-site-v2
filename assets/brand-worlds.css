@@ -127,3 +127,44 @@ body main[data-universe][data-world-art] > :is(.brand-hero,.local-strip,#catalog
   body main[data-universe][data-world-art]{--world-center-veil:70%}
   body main[data-universe][data-world-art]:is([data-universe="petitnuage"],[data-universe="fruityfuel"],[data-universe="lafabriquefrancaise"]){--world-center-veil:85%}
 }
+
+/* Le paysage occupe la fenêtre pendant tout le défilement du catalogue. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  body main:is([data-universe][data-world-art], [data-universe="kungfruits"][data-scene-refined]) {
+    isolation: isolate;
+    clip-path: inset(0);
+    background-image: none !important;
+  }
+  body main[data-universe="kungfruits"][data-scene-refined] {
+    --world-bg: #061f2b;
+    --world-image: url("../uploads/kungfruits-background.webp"), url("../uploads/kungfruits-landscape.svg");
+    --world-center-veil: 60%;
+  }
+  body main:is([data-universe][data-world-art], [data-universe="kungfruits"][data-scene-refined])::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-color: var(--world-bg);
+    background-image:
+      radial-gradient(ellipse at center, color-mix(in srgb, var(--world-bg) var(--world-center-veil), transparent) 15%, color-mix(in srgb, var(--world-bg) 32%, transparent) 74%, color-mix(in srgb, var(--world-bg) 18%, transparent)),
+      var(--world-image);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+}
+
+/* Amener le décor à la couleur du pied de page derrière le dernier panneau. */
+@media screen {
+  body main:is([data-universe][data-world-art], [data-universe="kungfruits"][data-scene-refined])::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: clamp(64px, 10vh, 120px);
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(to bottom, transparent, #04131c);
+  }
+}
