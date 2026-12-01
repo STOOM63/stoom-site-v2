@@ -3765,6 +3765,69 @@ body[data-page="home"] main #stoom-stock-neon{
 body[data-page="home"] main .hero .hero-copy h1 .hero-conseil-group{display:inline-block!important;white-space:nowrap;color:inherit!important;background:none!important;-webkit-text-fill-color:currentColor;font:inherit;letter-spacing:inherit;vertical-align:baseline}
 body[data-page="home"] main .hero .hero-copy h1 .hero-conseil-group>span{display:inline!important;color:var(--home-gold,#d9c7a6)!important;background:none!important;-webkit-text-fill-color:currentColor;font:inherit;letter-spacing:inherit}
 </style>
+<style id="stoom-continuous-background">
+/* Un seul décor pour toute la page ; les sections ne créent plus de bandes. */
+body[data-page="home"] main{
+  --stoom-page-art:url("/uploads/home-background.webp");
+  --stoom-page-veil:rgba(6,19,29,.72);
+  position:relative;
+  isolation:isolate;
+  clip-path:inset(0);
+  background:#0b1720!important;
+}
+body[data-page="home"] main::before{
+  content:""!important;
+  display:block!important;
+  position:fixed!important;
+  inset:0!important;
+  width:auto!important;
+  height:auto!important;
+  z-index:-1!important;
+  pointer-events:none;
+  opacity:1!important;
+  transform:none!important;
+  filter:none!important;
+  mask-image:none!important;
+  -webkit-mask-image:none!important;
+  background-color:#0b1720!important;
+  background-image:radial-gradient(ellipse at 50% 45%,var(--stoom-page-veil) 0%,rgba(6,19,29,.56) 45%,rgba(6,19,29,.18) 100%),var(--stoom-page-art)!important;
+  background-size:cover!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important;
+  background-attachment:scroll!important;
+}
+body[data-page="home"] main > :is(.hero,.home-section,#stoom-stock-neon){
+  background:transparent!important;
+  box-shadow:none!important;
+  border-top:0!important;
+  border-bottom:0!important;
+}
+body[data-page="home"] main > :is(.hero,.home-section,#stoom-stock-neon)::before,
+body[data-page="home"] main > :is(.hero,.home-section,#stoom-stock-neon)::after{
+  display:none!important;
+  content:none!important;
+}
+body[data-page="home"] main::after{
+  content:"";
+  position:absolute;
+  inset:auto 0 0;
+  height:clamp(72px,12vh,140px);
+  pointer-events:none;
+  z-index:-1;
+  background:linear-gradient(to bottom,transparent,#05131b);
+}
+@media(max-width:640px){
+  body[data-page="home"] main{--stoom-page-veil:rgba(6,19,29,.83)}
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-page="home"] main::before{
+    position:absolute!important;
+    inset:0 0 auto!important;
+    height:max(100vh,56.25vw)!important;
+    background-image:linear-gradient(to bottom,transparent 50%,#0b1720 100%),radial-gradient(ellipse at center,var(--stoom-page-veil),rgba(6,19,29,.18)),var(--stoom-page-art)!important;
+  }
+}
+</style>
 </head>
 
 <body data-page="home">
