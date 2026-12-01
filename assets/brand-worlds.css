@@ -90,3 +90,40 @@ body main[data-world-art] .catalog-toolbar select{max-width:100%}
 @media(max-width:980px){
  body main[data-world-art]:is([data-universe="petitnuage"],[data-universe="fruityfuel"],[data-universe="lafabriquefrancaise"]) .brand-hero{background:linear-gradient(180deg,color-mix(in srgb,var(--world-bg) 92%,transparent),color-mix(in srgb,var(--world-bg) 73%,transparent))!important}
 }
+
+/* STOOM — raccord continu du decor (v3).
+   Toutes les couches partagent la hauteur reelle de l'image, y compris
+   sur les ecrans larges et lors du dezoom. Le voile ne s'interrompt jamais
+   avant l'image ; la derniere couleur est celle du fond de la page. */
+body main[data-universe][data-world-art]{
+  --world-art-height:max(var(--world-height),calc(100vw / var(--world-aspect,1.7778)));
+  --world-center-veil:52%;
+  background-color:var(--world-bg)!important;
+  background-image:
+    linear-gradient(180deg,transparent 42%,color-mix(in srgb,var(--world-bg) 16%,transparent) 58%,color-mix(in srgb,var(--world-bg) 55%,transparent) 77%,color-mix(in srgb,var(--world-bg) 94%,transparent) 95%,var(--world-bg) 100%),
+    radial-gradient(ellipse at 50% 20%,color-mix(in srgb,var(--world-bg) var(--world-center-veil),transparent) 0%,color-mix(in srgb,var(--world-bg) 24%,transparent) 38%,transparent 80%),
+    var(--world-image)!important;
+  background-size:100% var(--world-art-height),100% var(--world-art-height),auto var(--world-art-height)!important;
+  background-position:top center,top center,top center!important;
+  background-repeat:no-repeat!important;
+  background-attachment:scroll!important;
+}
+body main[data-universe][data-world-art]:is([data-universe="petitnuage"],[data-universe="fruityfuel"],[data-universe="lafabriquefrancaise"]){
+  --world-center-veil:78%;
+}
+/* Pas de voile rectangulaire sur les sections pleine largeur.
+   Les panneaux, cartes, separateurs et illustrations internes restent intacts. */
+body main[data-universe][data-world-art] > :is(.brand-hero,.local-strip,#catalogue,#univers,.section,.final-panel){
+  background:transparent!important;
+  box-shadow:none!important;
+  border-top:0!important;
+  border-bottom:0!important;
+}
+body main[data-universe][data-world-art] > :is(.brand-hero,.local-strip,#catalogue,#univers,.section,.final-panel)::before,
+body main[data-universe][data-world-art] > :is(.brand-hero,.local-strip,#catalogue,#univers,.section,.final-panel)::after{
+  display:none!important;
+}
+@media(max-width:980px){
+  body main[data-universe][data-world-art]{--world-center-veil:70%}
+  body main[data-universe][data-world-art]:is([data-universe="petitnuage"],[data-universe="fruityfuel"],[data-universe="lafabriquefrancaise"]){--world-center-veil:85%}
+}
