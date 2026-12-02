@@ -1,0 +1,64 @@
+/* STOOM - en-tete bureau : alignement sur les grandes pages et logo lisible. */
+@media screen and (min-width:981px) {
+  body header > .container.nav {
+    width:min(1720px,calc(100% - clamp(56px,8vw,192px)))!important;
+    max-width:none!important;
+    box-sizing:border-box;
+    height:auto!important;
+    min-height:clamp(80px,5.3vw,94px)!important;
+    padding:8px 0!important;
+    margin-inline:auto!important;
+    align-items:center!important;
+    gap:clamp(14px,2vw,34px)!important;
+  }
+  body header > .container.nav > a.logo {
+    justify-self:start;
+    align-self:center;
+    flex-shrink:0;
+    margin:0!important;
+    padding:0!important;
+    min-width:0!important;
+  }
+  body header > .container.nav > a.logo.stoom-new-logo > img.stoom-brand-image {
+    width:clamp(198px,18vw,290px)!important;
+    height:auto!important;
+    max-width:100%!important;
+    max-height:72px!important;
+    object-fit:contain!important;
+    object-position:left center!important;
+  }
+  /* Le menu principal reste au milieu, indépendamment de la largeur du logo. */
+  body header > .container.nav:has(> .nav-cta) {
+    display:grid!important;
+    grid-template-columns:minmax(max-content,1fr) minmax(0,max-content) minmax(max-content,1fr);
+  }
+  body header > .container.nav > nav.menu {
+    min-width:0;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:8px clamp(12px,1.25vw,24px)!important;
+  }
+  body header > .container.nav > nav.menu > a {
+    font-size:clamp(.72rem,.77vw,.86rem)!important;
+    letter-spacing:.035em;
+    white-space:nowrap;
+  }
+  body header > .container.nav > .nav-cta {
+    justify-self:end;
+    white-space:nowrap;
+    margin:0!important;
+  }
+  body header > .container.nav:has(> .nav-cta) > .menu-toggle {
+    display:none!important;
+  }
+  /* Anciennes pages : le bouton itineraire fait partie du menu. */
+  body header > .container.nav:not(:has(> .nav-cta)) {
+    display:flex!important;
+    justify-content:space-between!important;
+  }
+  body header > .container.nav:not(:has(> .nav-cta)) > nav.menu {
+    justify-content:flex-end;
+  }
+}
