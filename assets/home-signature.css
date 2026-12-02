@@ -239,11 +239,6 @@ body[data-page="home"] main .material-visual{
 body[data-page="home"] main .material-visual::after{display:none;}
 body[data-page="home"] main .material-visual img{width:100%;height:auto;max-height:none;object-fit:contain;border-radius:6px;}
 body[data-page="home"] main .material-tags span{background:none;border-color:var(--home-line);color:#cbd8dd;}
-body[data-page="home"] main .material-banner[href="concours.html"]{
- background:linear-gradient(110deg,#182e39,#101e27 68%);
- border-radius:8px;overflow:hidden;gap:clamp(20px,3vw,40px);
- padding:clamp(20px,3vw,36px);
-}
 /* Outils DIY et budget : une seule ligne de séparation, pas de cartes. */
 body[data-page="home"] main .duo-grid{gap:0;border-top:1px solid var(--home-line);border-bottom:1px solid var(--home-line);}
 body[data-page="home"] main .big-card,
@@ -294,7 +289,6 @@ body[data-page="home"] main .home-map[data-stoom-map]{min-height:340px;}
  body[data-page="home"] main #homeRangesGrid .catalog-content{padding:11px 2px 14px;}
  body[data-page="home"] main #homeRangesGrid .catalog-img{aspect-ratio:16/10;border-radius:4px;}
  body[data-page="home"] main .material-content{padding:0;}
- body[data-page="home"] main .material-banner[href="concours.html"]{padding:19px;}
  body[data-page="home"] main .duo-grid{grid-template-columns:1fr;}
  body[data-page="home"] main .big-card,body[data-page="home"] main .big-card:hover{padding:21px 0;}
  body[data-page="home"] main .big-card+.big-card{border-left:0;border-top:1px solid var(--home-line);}

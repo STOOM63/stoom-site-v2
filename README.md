@@ -5,13 +5,11 @@ Site multi-pages prêt à publier :
 - Nouveautés
 - Économies tabac
 - Calculateur DIY
-- Concours
 - Débuter
 - Contact
 
 Aucune interface admin n'est incluse dans cette version. Les contenus se modifient dans :
 - `data/nouveautes.json`
-- `data/concours.json`
 
 Pour publier :
 1. Décompresser le ZIP

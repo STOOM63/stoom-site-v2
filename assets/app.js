@@ -12,12 +12,7 @@ async function renderNews(limit){
   const items=await loadJson('data/nouveautes.json',[]);
   el.innerHTML=items.slice(0,limit||99).map((i,idx)=>`<article class="news-card ${idx===0?'big':''}"><div class="news-emoji">${escapeHtml(i.emoji||'✨')}</div><div class="news-content"><small>${escapeHtml(i.categorie||'Nouveauté')}</small><h3>${escapeHtml(i.titre)}</h3><p>${escapeHtml(i.description)}</p></div></article>`).join('');
 }
-async function renderContests(limit){
-  const el=document.getElementById('contestList'); if(!el)return;
-  const items=await loadJson('data/concours.json',[]);
-  el.innerHTML=items.slice(0,limit||99).map(i=>`<article class="contest"><div class="date">${escapeHtml(i.jour||'??')}<span>${escapeHtml(i.mois||'date')}</span></div><div><h3>${escapeHtml(i.titre)}</h3><p>${escapeHtml(i.description)}</p></div><div class="label">${escapeHtml(i.statut||'À venir')}</div></article>`).join('');
-}
-initCalc(); renderNews(document.body.dataset.page==='home'?5:99); renderContests(document.body.dataset.page==='home'?3:99);
+initCalc(); renderNews(document.body.dataset.page==='home'?5:99);
 
 
 function initDiy(){

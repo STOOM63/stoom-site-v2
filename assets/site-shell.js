@@ -857,7 +857,7 @@
               <li><a href="materiel.html">Matériel</a></li>
               <li><a href="diy.html">DIY</a></li>
               <li><a href="economies.html">Économies</a></li>
-              <li><a href="concours.html">Concours</a></li>
+              
               <li><a href="contact.html">Contact &amp; horaires</a></li>
             </ul>
           </div>
@@ -894,7 +894,7 @@
             <a href="mentions-legales.html">Mentions légales</a>
             <a href="politique-confidentialite.html">Confidentialité</a>
             <a href="politique-cookies.html">Cookies</a>
-            <a href="reglement-concours.html">Règlement concours</a>
+            
             <button type="button" data-open-cookie-settings>Gérer mes cookies</button>
           </div>
         </div>

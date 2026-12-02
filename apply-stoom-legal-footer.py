@@ -15,7 +15,6 @@ PAGES = [
         "mentions-legales.html",
         "politique-confidentialite.html",
         "politique-cookies.html",
-        "reglement-concours.html",
     }
 ]
 
@@ -71,7 +70,7 @@ def patch(page: Path) -> bool:
     if "assets/age-check.js" not in updated and "assets/site-shell.js" not in updated:
         updated = re.sub(
             r"</body>",
-            '  <script src="assets/site-shell.js" defer></script>\n</body>',
+            '  <script src="assets/site-shell.js?v=20261202-footer-v5" defer></script>\n</body>',
             updated,
             count=1,
             flags=re.IGNORECASE,
@@ -89,7 +88,7 @@ for page in ROOT.glob("*.html"):
     original = page.read_text(encoding="utf-8")
     updated = re.sub(
         r"""(<script\b[^>]*\bsrc=["']assets/age-check\.js)(?:\?[^"']*)?(["'])""",
-        r"\g<1>?v=neonlabsneon20261201\g<2>",
+        r"\g<1>?v=20261202-footer-v5\g<2>",
         original,
         flags=re.IGNORECASE,
     )
