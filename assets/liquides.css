@@ -82,8 +82,8 @@ body[data-page="liquides"] :is(.menu-toggle,.mobile-menu,.mobile-menu-backdrop,.
 .liquid-search-retry{margin:0 0 12px;background:#172b36;color:var(--liquid-gold);border:1px solid var(--liquid-line);border-radius:5px;padding:10px 14px;cursor:pointer}
 .liquid-reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:24px}
 .liquid-reference-card{display:flex;flex-direction:column;min-width:0;background:#101e29f0;border:1px solid var(--liquid-line);border-radius:7px;overflow:hidden}
-.liquid-reference-media{display:grid;place-items:center;aspect-ratio:4/3;background:#fff;overflow:hidden}
-.liquid-reference-media img{width:100%;height:100%;object-fit:contain;display:block}
+.liquid-reference-media{position:relative;display:grid;place-items:center;flex:0 0 auto;width:100%;min-width:0;min-height:0;aspect-ratio:4/3;background:#fff;overflow:hidden}
+.liquid-reference-media img{position:absolute;inset:0;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%;object-fit:contain;object-position:center;display:block;padding:6px;box-sizing:border-box}
 .liquid-image-missing{font-size:.72rem;color:#70818c;text-align:center;padding:12px}
 .liquid-reference-info{display:flex;flex-direction:column;flex:1;padding:13px 15px;min-width:0}
 .liquid-reference-info p{margin:0;line-height:1.45;overflow-wrap:anywhere}
