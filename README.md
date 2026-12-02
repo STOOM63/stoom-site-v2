@@ -1,7 +1,9 @@
 # STOOM Site V4 Client
 
 Site multi-pages prêt à publier :
-- Accueil épuré
+- Accueil de présentation de la boutique
+- Catalogue des e-liquides (`liquides.html`), alimenté par `data/home/gammes.json`
+- Matériel
 - Nouveautés
 - Économies tabac
 - Calculateur DIY

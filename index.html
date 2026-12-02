@@ -3726,41 +3726,6 @@ body.stoom-chat-open .stoom-chat-launcher{
 
 <link rel="stylesheet" href="assets/home-signature.css?v=2">
 <link rel="stylesheet" href="assets/news-spotlight.css?v=1">
-<style id="stoom-stock-neon-style">
-/* Un bloc autonome : aucune modification des autres sections. */
-body[data-page="home"] main #stoom-stock-neon{
- position:relative;isolation:isolate;overflow:hidden;padding:clamp(35px,5vw,68px) 0;
- background:radial-gradient(ellipse at 50% 30%,#15415165,transparent 65%),linear-gradient(180deg,#0b1720,#08131c 50%,#0b1720);
-}
-#stoom-stock-neon::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:repeating-linear-gradient(90deg,transparent 0 89px,#8eeaff08 90px,transparent 91px 180px);mask-image:radial-gradient(ellipse at center,#000,transparent 72%)}
-#stoom-stock-neon .stock-neon-inner{position:relative;text-align:center}
-#stoom-stock-neon .stock-neon-content{max-width:1050px;margin:auto;padding:clamp(22px,3vw,42px) 0;border-top:1px solid #8eeaff30;border-bottom:1px solid #8eeaff30}
-#stoom-stock-neon .stock-neon-kicker{font-size:.68rem;letter-spacing:.24em;font-weight:750;color:#c5dce7;margin:0 0 17px}
-#stoom-stock-neon h2{margin:0;color:#e8fdff;line-height:1.04!important;text-transform:none;font-family:Montserrat,Arial,sans-serif!important;letter-spacing:-.03em}
-#stoom-stock-neon .stock-neon-number{display:block;font-size:clamp(3.2rem,10vw,8.5rem);font-weight:850;line-height:.98;color:#d9fdff;text-shadow:0 0 7px #b7faff,0 0 24px #55d4ff99,0 0 55px #40c9ff55;letter-spacing:-.065em}
-#stoom-stock-neon .stock-neon-label{display:block;margin:16px auto 0;font-size:clamp(1.05rem,3.3vw,2.5rem);font-weight:750;line-height:1.23;color:#f0fbff;text-shadow:0 0 8px #8eeaff70,0 0 22px #55d4ff40;letter-spacing:.015em}
-#stoom-stock-neon .stock-word{display:inline-block;white-space:nowrap}
-#stoom-stock-neon .stock-letter{display:inline-block;animation:stockNeonIgnite .85s ease-out var(--delay,0s) 1 both}
-/* Le compteur reste lisible : onde lumineuse continue, décalée caractère par caractère. */
-#stoom-stock-neon .stock-neon-number .stock-letter{animation:stockNeonContinuous 3.6s ease-in-out var(--delay,0s) infinite both}
-@keyframes stockNeonContinuous{
-  0%,100%{color:#92bbc8;text-shadow:0 0 3px #55d4ff55}
-  18%,36%{color:#f4ffff;text-shadow:0 0 8px #c5ffff,0 0 24px #55d4ffbb,0 0 45px #55d4ff66}
-  65%{color:#c4eaf3;text-shadow:0 0 5px #8eeaff77,0 0 15px #55d4ff44}
-}
-
-#stoom-stock-neon .stock-neon-line{height:3px;width:min(78%,540px);margin:24px auto 19px;border-radius:20px;background:linear-gradient(90deg,#55d4ff22,#70dfff,#ccfff4,#6dffb7,#6dffb722);box-shadow:0 0 9px #8eeaffcc,0 0 22px #55d4ff88;animation:stockNeonLine 1.8s ease-in-out 2 both}
-#stoom-stock-neon .stock-neon-detail{font-size:clamp(.84rem,1.6vw,1.08rem);color:#e1eaf0;font-weight:550;line-height:1.5;margin:0}
-#stoom-stock-neon .stock-neon-detail span{color:#8eeaff;margin:0 6px}
-#stoom-stock-neon .stock-neon-formats{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 0;margin:20px auto 0}
-#stoom-stock-neon .stock-neon-formats span{display:block;padding:0 clamp(12px,3vw,32px);font-size:clamp(.8rem,1.7vw,1.05rem);font-weight:650;color:#d9c7a6;line-height:1.5;border-right:1px solid #a4d5e43a}
-#stoom-stock-neon .stock-neon-formats span:last-child{border:0}
-#stoom-stock-neon .stock-neon-date{font-size:.7rem;line-height:1.6;color:#a8beca;margin:16px auto 0}
-@keyframes stockNeonIgnite{0%{opacity:.58;text-shadow:0 0 1px #8eeaff}65%{opacity:1;text-shadow:0 0 12px #a5f8ff,0 0 26px #55d4ff}100%{opacity:1;text-shadow:inherit}}
-@keyframes stockNeonLine{0%,100%{opacity:.78}50%{opacity:1;box-shadow:0 0 12px #b4fff3,0 0 30px #55d4ff99}}
-@media(max-width:640px){#stoom-stock-neon .stock-neon-content{padding:24px 0}#stoom-stock-neon .stock-neon-number{font-size:clamp(2.85rem,12.5vw,5rem)}#stoom-stock-neon .stock-neon-label{font-size:clamp(1rem,4.7vw,1.6rem);margin-top:13px;letter-spacing:0}#stoom-stock-neon .stock-neon-kicker{font-size:.58rem;margin-bottom:12px}#stoom-stock-neon .stock-neon-line{margin:18px auto 15px}#stoom-stock-neon .stock-neon-formats{margin-top:14px;gap:8px 0}#stoom-stock-neon .stock-neon-formats span{padding:0 11px}#stoom-stock-neon .stock-neon-date{font-size:.63rem}}
-@media(prefers-reduced-motion:reduce){#stoom-stock-neon .stock-letter,#stoom-stock-neon .stock-neon-line{animation:none!important}}
-</style>
 <style id="stoom-hero-conseil-inline">
 body[data-page="home"] main .hero .hero-copy h1 .hero-conseil-group{display:inline-block!important;white-space:nowrap;color:inherit!important;background:none!important;-webkit-text-fill-color:currentColor;font:inherit;letter-spacing:inherit;vertical-align:baseline}
 body[data-page="home"] main .hero .hero-copy h1 .hero-conseil-group>span{display:inline!important;color:var(--home-gold,#d9c7a6)!important;background:none!important;-webkit-text-fill-color:currentColor;font:inherit;letter-spacing:inherit}
@@ -3828,6 +3793,19 @@ body[data-page="home"] main::after{
   }
 }
 </style>
+<style id="stoom-home-doors-style">
+body[data-page="home"] main .stoom-home-doors{padding:clamp(28px,4vw,60px) 0}
+.stoom-door-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.stoom-door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;overflow:hidden;border:1px solid #d9c7a64d;border-radius:8px;isolation:isolate;background:#0a1a24;color:#fff;transition:border-color .2s,transform .2s}
+.stoom-door>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.stoom-door::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#07141c12 5%,#07141c7d 42%,#07141cf5 79%,#07141c 100%)}
+.stoom-door:hover,.stoom-door:focus-visible{border-color:#d9c7a6;transform:translateY(-3px)}
+.stoom-door-copy{padding:24px 23px}.stoom-door-copy>span:first-child{color:#d9c7a6;font-weight:700;font-size:.67rem;letter-spacing:.11em;text-transform:uppercase}
+.stoom-door-copy h3{margin:8px 0;color:#fff;font-size:clamp(1.6rem,2.4vw,2.25rem);line-height:1.12;letter-spacing:-.04em;text-transform:none}.stoom-door-copy p{margin:0;color:#d0dde4;font-size:.86rem;line-height:1.55}.stoom-door-link{display:flex;justify-content:space-between;align-items:center;color:#e8d8ba;margin-top:18px;padding-top:12px;border-top:1px solid #d9c7a64a;font-size:.78rem;font-weight:700}.stoom-door-note{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:16px;font-size:.75rem;color:#c5d5de}.stoom-door-note a{color:#e8d8ba;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:980px){.stoom-door-grid{gap:12px}.stoom-door{min-height:270px}.stoom-door-copy{padding:18px 15px}}
+@media(max-width:640px){.stoom-door-grid{grid-template-columns:1fr;gap:14px}.stoom-door{min-height:235px}.stoom-door-copy{padding:20px}.stoom-door-note{line-height:1.6}}
+@media(prefers-reduced-motion:reduce){.stoom-door{transition:none}.stoom-door:hover{transform:none}}
+</style>
 </head>
 
 <body data-page="home">
@@ -3840,7 +3818,8 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
    <a href="/" class="logo stoom-new-logo"><img class="stoom-brand-image" src="/uploads/stoom-logo-header.webp" alt="STOOM Clermont-Ferrand" width="320" height="75" style="display:block;width:clamp(132px,40vw,208px);height:auto;max-width:100%;object-fit:contain;flex-shrink:0;border:0;margin:0;padding:0"></a>
 
     <nav class="menu">
-      <a href="index.html" class="active">Catalogue</a>
+      <a href="index.html" class="active" aria-current="page">Accueil</a>
+      <a href="liquides.html">E-liquides</a>
       <a href="materiel.html">Matériel</a>
       <a href="diy.html">DIY</a>
       
@@ -3863,7 +3842,8 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
     <div class="container mobile-menu-inner">
       <p class="mobile-menu-label">Navigation STOOM</p>
       <ul>
-        <li><a href="index.html" class="active">Catalogue</a></li>
+        <li><a href="index.html" class="active" aria-current="page">Accueil</a></li>
+        <li><a href="liquides.html">E-liquides</a></li>
         <li><a href="materiel.html">Matériel</a></li>
         <li><a href="diy.html">DIY</a></li>
         
@@ -3898,8 +3878,8 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
       </p>
 
       <div class="hero-actions">
-        <a href="#gammes" class="btn btn-primary">Explorer le catalogue</a>
-        <a href="materiel.html" class="btn btn-ghost">Voir le matériel</a>
+        <a href="liquides.html" class="btn btn-primary">Voir les e-liquides</a>
+        <a href="contact.html" class="btn btn-ghost">Informations boutique</a>
       </div>
 
       <div class="hero-trust" aria-label="Informations STOOM">
@@ -3923,20 +3903,40 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
   </div>
 </section>
 
-<section id="stoom-stock-neon" aria-labelledby="stock-neon-title">
-  <div class="container stock-neon-inner">
-    <div class="stock-neon-content">
-      <p class="stock-neon-kicker">LE CATALOGUE STOOM</p>
-      <h2 id="stock-neon-title" aria-label="Plus de 580 références de e-liquides">
-        <span class="stock-neon-number" aria-hidden="true"><span class="stock-word"><span class="stock-letter" style="--delay:0.000s">+</span></span> <span class="stock-word"><span class="stock-letter" style="--delay:0.160s">D</span><span class="stock-letter" style="--delay:0.215s">E</span></span> <span class="stock-word"><span class="stock-letter" style="--delay:0.320s">5</span><span class="stock-letter" style="--delay:0.375s">8</span><span class="stock-letter" style="--delay:0.430s">0</span></span></span>
-        <span class="stock-neon-label" aria-hidden="true"><span class="stock-word"><span class="stock-letter" style="--delay:0.480s">R</span><span class="stock-letter" style="--delay:0.535s">É</span><span class="stock-letter" style="--delay:0.590s">F</span><span class="stock-letter" style="--delay:0.645s">É</span><span class="stock-letter" style="--delay:0.700s">R</span><span class="stock-letter" style="--delay:0.755s">E</span><span class="stock-letter" style="--delay:0.810s">N</span><span class="stock-letter" style="--delay:0.865s">C</span><span class="stock-letter" style="--delay:0.920s">E</span><span class="stock-letter" style="--delay:0.975s">S</span></span> <span class="stock-word"><span class="stock-letter" style="--delay:0.640s">D</span><span class="stock-letter" style="--delay:0.695s">E</span></span> <span class="stock-word"><span class="stock-letter" style="--delay:0.800s">E</span><span class="stock-letter" style="--delay:0.855s">-</span><span class="stock-letter" style="--delay:0.910s">L</span><span class="stock-letter" style="--delay:0.965s">I</span><span class="stock-letter" style="--delay:1.020s">Q</span><span class="stock-letter" style="--delay:1.075s">U</span><span class="stock-letter" style="--delay:1.130s">I</span><span class="stock-letter" style="--delay:1.185s">D</span><span class="stock-letter" style="--delay:1.240s">E</span><span class="stock-letter" style="--delay:1.295s">S</span></span></span>
-      </h2>
-      <div class="stock-neon-line" aria-hidden="true"></div>
-      <p class="stock-neon-detail">Saveurs <span>·</span> Dosages <span>·</span> Contenances</p>
-      <div class="stock-neon-formats" aria-label="Formats du catalogue">
-        <span>10 ml</span><span>50 ml</span><span>100 ml</span><span>200 ml</span>
+<section class="home-section stoom-home-doors" id="gammes" aria-labelledby="stoom-doors-title">
+  <div class="container">
+    <div class="section-title"><h2 id="stoom-doors-title">Les univers STOOM</h2><p>Consultez les catalogues et les informations pratiques, à votre rythme.</p></div>
+    <div class="stoom-door-grid">
+      <a class="stoom-door" href="liquides.html"><img src="uploads/flavourpowerheader.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>01 · Catalogue</span><h3>E-liquides</h3><p>Gammes, contenances et profils de saveurs.</p><span class="stoom-door-link">Consulter les gammes <span aria-hidden="true">→</span></span></div></a>
+      <a class="stoom-door" id="materiel" href="materiel.html"><img src="uploads/materiel.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>02 · Équipement</span><h3>Matériel</h3><p>Pods, kits, résistances et accessoires.</p><span class="stoom-door-link">Consulter le matériel <span aria-hidden="true">→</span></span></div></a>
+      <a class="stoom-door" href="diy.html"><img src="uploads/diyambiance2.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>03 · Préparations</span><h3>DIY</h3><p>Bases, arômes, boosters et calculateur.</p><span class="stoom-door-link">Consulter le DIY <span aria-hidden="true">→</span></span></div></a>
+    </div>
+    <div class="stoom-door-note"><span>Autres références : <a href="jnr.html">JNR – appareils rechargeables</a></span><span>Catalogue informatif · Produits réservés aux majeurs · Pas de vente en ligne</span></div>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="container">
+    <div class="reassurance-grid">
+      <div class="reassurance">
+        <b>Conseil personnalisé</b>
+        <span>Dosage, tirage, matériel et autonomie adaptés à votre profil.</span>
       </div>
-      <p class="stock-neon-date">Références en stock au 30 novembre 2026 · Variantes comprises</p>
+
+      <div class="reassurance">
+        <b>Produits auvergnats</b>
+        <span>Flavour Power et bases STOOM fabriquées en Auvergne.</span>
+      </div>
+
+      <div class="reassurance">
+        <b>Catalogue vitrine</b>
+        <span>Vous repérez les produits en ligne, vous achetez en boutique.</span>
+      </div>
+
+      <div class="reassurance">
+        <b>Accompagnement</b>
+        <span>Objectif : éviter les mauvais choix et limiter le risque de rechute.</span>
+      </div>
     </div>
   </div>
 </section>
@@ -3979,52 +3979,9 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
       <div class="stoom-news-previews" id="homeNewsPreviews" role="group" aria-label="Choisir une nouveauté" hidden></div>
       <p class="stoom-news-sr" id="homeNewsStatus" aria-live="polite" aria-atomic="true"></p>
     </div>
-    <noscript><p>Découvrez toutes nos gammes <a href="#gammes">dans le catalogue STOOM</a>.</p></noscript>
+    <noscript><p>Découvrez toutes nos gammes <a href="liquides.html">dans le catalogue STOOM</a>.</p></noscript>
   </div>
 </section>
-
-<section class="home-section" id="gammes">
-  <div class="container">
-    <div class="section-title">
-      <h2>E-liquides, matériel vape et DIY</h2>
-      <p>Liquides, gammes auvergnates, DIY, matériel et sélections boutique.</p>
-    </div>
-
-    <div class="card-grid" id="homeRangesGrid"></div>
-  </div>
-</section>
-
-<section class="home-section" id="materiel">
-  <div class="container">
-    <a class="material-banner" href="materiel.html">
-      <div class="material-content">
-        <span class="badge">Matériel disponible</span>
-
-        <h2>Pods, box, clearomiseurs et accessoires</h2>
-
-        <p>
-          Consultez le catalogue matériel avant de venir : pods, kits complets, box simple accu,
-          box double accus, clearomiseurs, résistances, accus, chargeurs et accessoires.
-        </p>
-
-        <div class="material-tags">
-          <span>Pods</span>
-          <span>Kits complets</span>
-          <span>Box</span>
-          <span>Résistances</span>
-          <span>Accessoires</span>
-        </div>
-
-        <div class="catalog-button">Voir le matériel</div>
-      </div>
-
-      <div class="material-visual">
-        <img src="uploads/materiel.webp" alt="Matériel vape disponible chez STOOM Clermont-Ferrand" loading="lazy" decoding="async">
-      </div>
-    </a>
-  </div>
-</section>
-
 
 <section class="home-section">
   <div class="container duo-grid">
@@ -4045,32 +4002,6 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
       </p>
       <div class="catalog-button">Calculer mes économies</div>
     </a>
-  </div>
-</section>
-
-<section class="home-section">
-  <div class="container">
-    <div class="reassurance-grid">
-      <div class="reassurance">
-        <b>Conseil personnalisé</b>
-        <span>Dosage, tirage, matériel et autonomie adaptés à votre profil.</span>
-      </div>
-
-      <div class="reassurance">
-        <b>Produits auvergnats</b>
-        <span>Flavour Power et bases STOOM fabriquées en Auvergne.</span>
-      </div>
-
-      <div class="reassurance">
-        <b>Catalogue vitrine</b>
-        <span>Vous repérez les produits en ligne, vous achetez en boutique.</span>
-      </div>
-
-      <div class="reassurance">
-        <b>Accompagnement</b>
-        <span>Objectif : éviter les mauvais choix et limiter le risque de rechute.</span>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -4144,30 +4075,6 @@ async function loadJson(path,fallback){
   }
 }
 
-function renderCards(targetId, items){
-  const el = document.getElementById(targetId);
-  if(!el) return;
-
-  if(!Array.isArray(items) || items.length === 0){
-    el.innerHTML = '<div class="empty-message">Aucun élément à afficher pour le moment.</div>';
-    return;
-  }
-
-  el.innerHTML = items.map(function(item){
-    return `
-      <a class="catalog-card" href="${escapeHtml(item.lien || '#')}">
-        <img class="catalog-img" src="${escapeHtml(item.image || '')}" alt="${escapeHtml(item.titre || '')}" loading="lazy" decoding="async">
-        <div class="catalog-content">
-          <div class="catalog-badge">${escapeHtml(item.categorie || 'Catalogue')}</div>
-          <h3>${escapeHtml(item.titre || '')}</h3>
-          <p>${escapeHtml(item.description || '')}</p>
-          <div class="catalog-button">${escapeHtml(item.bouton || 'Découvrir')}</div>
-        </div>
-      </a>
-    `;
-  }).join('');
-}
-
 const fallbackNews = [
   {
     "titre":"Vape City",
@@ -4187,54 +4094,14 @@ const fallbackNews = [
   }
 ];
 
-const fallbackRanges = [
-  {
-    "titre":"Origin's",
-    "categorie":"Classiques tabac",
-    "description":"Des saveurs tabac réalistes, peu sucrées, idéales pour accompagner le sevrage.",
-    "image":"uploads/origins-ambiance.webp",
-    "lien":"origins.html",
-    "bouton":"Voir la gamme"
-  },
-  {
-    "titre":"Flavour Power",
-    "categorie":"E-liquides auvergnats",
-    "description":"Découvrez l’univers Flavour Power disponible chez STOOM.",
-    "image":"uploads/flavourpower.webp",
-    "lien":"flavourpower.html",
-    "bouton":"Voir la gamme"
-  },
-  {
-    "titre":"DIY STOOM",
-    "categorie":"DIY",
-    "description":"Bases STOOM, boosters et calculateur de mélange.",
-    "image":"uploads/diyambiance2.jpg",
-    "lien":"diy.html",
-    "bouton":"Voir le DIY"
-  },
-  {
-    "titre":"Matériel",
-    "categorie":"Pods, box et accessoires",
-    "description":"Retrouvez le matériel disponible en boutique.",
-    "image":"uploads/materiel.webp",
-    "lien":"materiel.html",
-    "bouton":"Voir le matériel"
-  }
-];
-
-
 async function initHome(){
   const news = await loadJson('data/home/nouveautes.json?v=120', fallbackNews);
-  const ranges = await loadJson('data/home/gammes.json?v=123', fallbackRanges);
-
-  window.STOOMNews.mount(news);
-  renderCards('homeRangesGrid', ranges);
+  if(window.STOOMNews) window.STOOMNews.mount(news);
 }
-
 initHome();
 </script>
 
-<script src="assets/age-check.js?v=20261202-footer-v5"></script>
+<script src="assets/age-check.js?v=20261202-nav-v6"></script>
 
 
 <script>

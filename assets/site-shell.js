@@ -853,7 +853,8 @@
           <div class="stoom-footer-column" aria-label="Explorer">
             <span class="stoom-footer-title">Explorer</span>
             <ul class="stoom-footer-list">
-              <li><a href="index.html">Catalogue</a></li>
+              <li><a href="index.html">Accueil</a></li>
+        <li><a href="liquides.html">E-liquides</a></li>
               <li><a href="materiel.html">Matériel</a></li>
               <li><a href="diy.html">DIY</a></li>
               <li><a href="economies.html">Économies</a></li>
