@@ -1,0 +1,152 @@
+/* STOOM - fiche de gamme compacte, exclusivement sur les smartphones. */
+@media screen and (max-width:640px) {
+  body main[data-universe].stoom-mobile-layout {
+    --mobile-accent:var(--world-accent,var(--r-accent,var(--u-accent,#8eeaff)));
+    --mobile-ink:var(--world-ink,var(--r-ink,#f4fbff));
+    --mobile-muted:var(--world-muted,var(--r-muted,var(--u-muted,#c6d9e3)));
+    --mobile-line:var(--scene-line,color-mix(in srgb,var(--mobile-accent) 42%,transparent));
+  }
+  body main[data-universe].stoom-mobile-layout > :is(.brand-hero,#catalogue,#univers,.local-strip) > .container {
+    width:calc(100% - 32px)!important;
+    max-width:100%;
+  }
+  body main[data-universe].stoom-mobile-layout .brand-hero {
+    padding:18px 0 8px!important;
+    min-height:0!important;
+  }
+  body main[data-universe].stoom-mobile-layout .brand-hero-grid {
+    display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:0!important;
+  }
+  body main[data-universe].stoom-mobile-layout .brand-copy {
+    padding:0!important;width:100%;min-width:0;max-width:none;
+  }
+  body main[data-universe].stoom-mobile-layout .brand-copy .eyebrow {
+    font-size:.62rem!important;line-height:1.4;padding:0 0 5px!important;letter-spacing:.11em!important;
+  }
+  body main[data-universe].stoom-mobile-layout .brand-copy h1 {
+    font-size:clamp(1.9rem,8vw,2.65rem)!important;line-height:1.06!important;
+    margin:10px 0 12px!important;overflow-wrap:anywhere;letter-spacing:-.04em!important;
+  }
+  body main[data-universe].stoom-mobile-layout .brand-copy h1 > span:not(.neonlabs-wordmark) {
+    margin-top:.22em!important;line-height:1.2!important;
+  }
+  /* La vignette existante est rapprochée du titre, sans recadrage ni duplication. */
+  body main[data-universe].stoom-mobile-layout .brand-copy > .brand-visual.stoom-immersive {
+    display:block!important;width:100%!important;max-width:100%!important;
+    height:auto!important;min-height:0!important;max-height:none!important;
+    padding:0!important;margin:0 0 10px!important;
+  }
+  body main[data-universe].stoom-mobile-layout .brand-copy > .brand-visual.stoom-immersive > img {
+    display:block!important;width:100%!important;height:auto!important;
+    min-height:0!important;max-height:clamp(150px,54vw,250px)!important;
+    aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;
+    margin:0!important;
+  }
+  /* Présentation entière accessible dans un volet natif, sans suppression du texte. */
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story {
+    margin:0 0 10px;padding:0;border-bottom:1px solid var(--mobile-line);color:var(--mobile-ink);
+  }
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story > summary {
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    min-height:44px;padding:8px 0;cursor:pointer;list-style:none;
+    color:var(--mobile-accent);font-size:.86rem;font-weight:700;line-height:1.35;
+  }
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story > summary::-webkit-details-marker {display:none}
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story > summary::after {
+    content:"+";flex:none;font-size:1.35rem;font-weight:500;line-height:1;
+  }
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story[open] > summary::after {content:"−"}
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story > summary:focus-visible {
+    outline:2px solid var(--mobile-accent);outline-offset:3px;
+  }
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story > p {
+    margin:0 0 10px!important;padding:2px 0 4px!important;border:0!important;
+    font-size:.86rem!important;line-height:1.65!important;max-width:none;
+  }
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story[data-tagline] > p > strong:first-child,
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story[data-tagline] > p > strong:first-child + br {display:none!important}
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story > .catalog-intro {
+    display:block!important;padding:9px 0 12px!important;margin:0!important;
+    border:0!important;border-top:1px solid var(--mobile-line)!important;background:transparent!important;box-shadow:none!important;
+  }
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story .catalog-intro p {
+    padding:0!important;border:0!important;margin:0!important;font-size:.82rem!important;line-height:1.6!important;
+  }
+  body main[data-universe].stoom-mobile-layout .stoom-mobile-story .catalog-intro > strong {
+    display:block;margin-top:8px;font-size:.86rem!important;line-height:1.4!important;
+  }
+  body main[data-universe].stoom-mobile-layout .brand-actions {
+    display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))!important;
+    gap:8px!important;margin:0!important;
+  }
+  body main[data-universe].stoom-mobile-layout .brand-actions .btn {
+    width:100%!important;min-width:0;min-height:44px!important;height:auto!important;
+    padding:8px 9px!important;white-space:normal!important;text-align:center;
+    font-size:.67rem!important;line-height:1.25!important;
+  }
+  body main[data-universe].stoom-mobile-layout > .scene-divider {
+    margin:7px auto 0!important;gap:9px!important;
+  }
+  body main[data-universe].stoom-mobile-layout > .scene-divider span {
+    width:54px!important;height:27px!important;
+  }
+  body main[data-universe].stoom-mobile-layout > :is(#catalogue,#univers) {
+    padding-top:14px!important;padding-bottom:24px!important;scroll-margin-top:78px;
+  }
+  body main[data-universe].stoom-mobile-layout :is(#catalogue,#univers) .section-heading {
+    margin:0 auto 12px!important;padding:0!important;max-width:none;
+  }
+  body main[data-universe].stoom-mobile-layout :is(#catalogue,#univers) .section-heading h2 {
+    font-size:clamp(1.35rem,5.6vw,1.9rem)!important;line-height:1.16!important;
+  }
+  body main[data-universe].stoom-mobile-layout :is(#catalogue,#univers) .section-heading p {
+    margin:6px auto 0!important;font-size:.79rem!important;line-height:1.5!important;
+  }
+  body main[data-universe].stoom-mobile-layout .catalog-toolbar {
+    display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important;
+    gap:7px 9px!important;padding:10px!important;margin:0 0 13px!important;align-items:end;
+  }
+  body main[data-universe].stoom-mobile-layout .catalog-toolbar > .field {
+    min-width:0;gap:4px!important;
+  }
+  body main[data-universe].stoom-mobile-layout .catalog-toolbar > .field:first-child {grid-column:1;grid-row:1}
+  body main[data-universe].stoom-mobile-layout .catalog-toolbar > .field:last-child {grid-column:2;grid-row:1}
+  body main[data-universe].stoom-mobile-layout .catalog-toolbar .field label {
+    font-size:.62rem!important;line-height:1.2;white-space:normal;
+  }
+  body main[data-universe].stoom-mobile-layout .catalog-toolbar :is(.filter-select,.sort-select) {
+    min-width:0;width:100%;min-height:44px!important;height:auto!important;
+    font-size:.76rem!important;padding:8px 20px 8px 8px!important;line-height:1.3;
+    text-overflow:ellipsis;
+  }
+  body main[data-universe].stoom-mobile-layout .catalog-toolbar > .product-count {
+    grid-column:1/-1;grid-row:2;min-height:0!important;padding:3px 0 0!important;
+    margin:0!important;justify-content:flex-start!important;font-size:.72rem!important;line-height:1.25;
+  }
+  /* Le bloc pratique reste disponible, après les références. */
+  body main[data-universe].stoom-mobile-layout > .local-strip {padding:8px 0 12px!important}
+  body main[data-universe].stoom-mobile-layout > .local-strip .local-strip-inner {padding:0!important}
+  body main[data-universe].stoom-mobile-layout > .local-strip .local-strip-item {padding:8px 10px!important}
+  body main[data-universe].stoom-mobile-layout .product-grid {gap:12px!important}
+  body main[data-universe].stoom-mobile-layout .product-card {min-width:0}
+  body main[data-universe].stoom-mobile-layout .product-content {min-width:0}
+  body main[data-universe].stoom-mobile-layout .product-content :is(h2,h3,.available,.product-flavour) {overflow-wrap:anywhere;white-space:normal}
+  /* Camille reste accessible mais occupe moins de place au-dessus des actions mobiles. */
+  body.stoom-brand-mobile .stoom-assistant {right:10px!important;bottom:92px!important}
+  body.stoom-brand-mobile .stoom-chat-launcher {width:54px!important;height:64px!important;min-height:64px!important}
+  body.stoom-brand-mobile .camille-avatar-frame {width:52px!important;height:60px!important}
+  body.stoom-brand-mobile .camille-avatar {width:62px!important;height:68px!important}
+  body.stoom-brand-mobile .stoom-chat-launcher::after {width:10px!important;height:10px!important;right:0!important;top:3px!important}
+}
+@media screen and (min-width:360px) and (max-width:640px) {
+  body main[data-universe].stoom-mobile-layout .product-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+  body main[data-universe].stoom-mobile-layout .product-grid .product-image-wrap {
+    aspect-ratio:1/1!important;height:auto!important;min-height:0!important;max-height:none!important;
+  }
+  body main[data-universe].stoom-mobile-layout .product-grid .product-content {padding:11px 9px!important}
+  body main[data-universe].stoom-mobile-layout .product-grid .product-content :is(h2,h3) {
+    font-size:clamp(.83rem,3.5vw,1rem)!important;line-height:1.2!important;
+  }
+}
