@@ -19,7 +19,7 @@
 <meta property="og:url" content="https://stoom.fr/liquides.html">
 <meta property="og:image" content="https://stoom.fr/uploads/stoom-partage.jpg">
 <link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/liquides.css?v=1">
+<link rel="stylesheet" href="assets/liquides.css?v=2">
 <style id="stoom-stock-neon-style">
 /* Un bloc autonome : aucune modification des autres sections. */
 body[data-page="liquides"] main #stoom-stock-neon{
@@ -193,13 +193,18 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
   </div>
   <section class="liquid-catalogue" id="gammes" aria-labelledby="liquid-title">
     <div class="container">
-      <div class="liquid-heading"><div><p class="liquid-eyebrow">Les références par gamme</p><h2 id="liquid-title">Toutes les gammes</h2></div><p>Chaque fiche présente les produits, leur format et leurs caractéristiques.</p></div>
-      <div class="liquid-filter" role="search" aria-label="Rechercher une gamme">
-        <div><label for="liquid-search">Rechercher une gamme</label><input id="liquid-search" type="search" placeholder="Nom, type de saveur…" autocomplete="off"></div>
-        <div><label for="liquid-sort">Trier les gammes</label><select id="liquid-sort"><option value="original">Ordre du catalogue</option><option value="az">Nom : A à Z</option><option value="za">Nom : Z à A</option></select></div>
+      <div class="liquid-heading"><div><p class="liquid-eyebrow">Les références par gamme</p><h2 id="liquid-title">Toutes les gammes</h2></div><p>Recherchez un nom, une saveur ou un format dans les références du catalogue. Les saveurs indiquées ne constituent pas une liste d’ingrédients.</p></div>
+      <div class="liquid-filter" role="search" aria-label="Rechercher un e-liquide ou une gamme">
+        <div><label for="liquid-search">Rechercher une référence, une saveur ou une gamme</label><input id="liquid-search" type="search" placeholder="Nom du liquide, saveur, format…" autocomplete="off" maxlength="120" spellcheck="false"></div>
+        <div><label for="liquid-sort">Trier les résultats</label><select id="liquid-sort"><option value="original">Pertinence / ordre du catalogue</option><option value="az">Nom : A à Z</option><option value="za">Nom : Z à A</option></select></div>
         <button id="liquid-reset" type="button">Réinitialiser</button>
       </div>
       <p class="liquid-results" id="liquid-results" aria-live="polite">24 gammes affichées</p>
+      <p class="liquid-search-status" id="liquid-search-status" role="status" hidden></p>
+      <button class="liquid-search-retry" id="liquid-search-retry" type="button" hidden>Réessayer le chargement</button>
+      <h3 class="liquid-search-heading" id="liquid-product-heading" hidden>Références correspondantes</h3>
+      <div class="liquid-reference-grid" id="liquid-product-grid" aria-labelledby="liquid-product-heading" hidden></div>
+      <h3 class="liquid-search-heading" id="liquid-range-heading" hidden>Gammes correspondantes</h3>
       <div class="liquid-grid" id="liquid-grid"><a class="liquid-card" href="origins.html" data-search="Origin&#39;s E-Liquides Classiques Auvergnats Des saveurs tabac réalistes, peu sucrées, idéales pour accompagner le sevrage."><div class="liquid-card-media"><img src="uploads/origins-ambiance.webp" alt="" loading="lazy" decoding="async" width="800" height="450"></div><div class="liquid-card-info"><span>E-Liquides Classiques Auvergnats</span><h3>Origin&#39;s</h3><span class="liquid-card-action">Consulter les références <span aria-hidden="true">→</span></span></div></a>
 <a class="liquid-card" href="flavourpower.html" data-search="Flavour Power E-liquides auvergnats Découvrez l&#39;univers Flavour Power : fruités, frais, gourmands, classiques, cocktails et bien plus encore."><div class="liquid-card-media"><img src="uploads/flavourpowerheader.webp" alt="" loading="lazy" decoding="async" width="800" height="450"></div><div class="liquid-card-info"><span>E-liquides auvergnats</span><h3>Flavour Power</h3><span class="liquid-card-action">Consulter les références <span aria-hidden="true">→</span></span></div></a>
 <a class="liquid-card" href="maitrevapotier.html" data-search="Maître Vapotier E-liquides français Des recettes fruitées et gourmandes aux associations originales, élaborées dans un univers élégant et coloré."><div class="liquid-card-media"><img src="uploads/maitrevapotierfinal.webp" alt="" loading="lazy" decoding="async" width="800" height="450"></div><div class="liquid-card-info"><span>E-liquides français</span><h3>Maître Vapotier</h3><span class="liquid-card-action">Consulter les références <span aria-hidden="true">→</span></span></div></a>
@@ -224,13 +229,13 @@ STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage r
 <a class="liquid-card" href="lafabriquefrancaise.html" data-search="La fabrique francaise Nouveauté délicieusement gourmande Retrouvez tous les grands classiques de la pâtisserie française."><div class="liquid-card-media"><img src="uploads/lafabriquefrancaise.webp" alt="" loading="lazy" decoding="async" width="800" height="450"></div><div class="liquid-card-info"><span>Nouveauté délicieusement gourmande</span><h3>La Fabrique Française</h3><span class="liquid-card-action">Consulter les références <span aria-hidden="true">→</span></span></div></a>
 <a class="liquid-card" href="kungfruits.html" data-search="Kung Fruits E-liquides 50 et 100 ml Catalogue des références Kung Fruits, formats 50 ml et 100 ml."><div class="liquid-card-media"><img src="uploads/kungfruits-card.webp" alt="" loading="lazy" decoding="async" width="800" height="450"></div><div class="liquid-card-info"><span>E-liquides 50 et 100 ml</span><h3>Kung Fruits</h3><span class="liquid-card-action">Consulter les références <span aria-hidden="true">→</span></span></div></a>
 <a class="liquid-card" href="neonlabs.html" data-search="Neon Labs E-liquides 100 ml Catalogue informatif des trois références Neon Labs de Cloud Vapor."><div class="liquid-card-media"><img src="uploads/neonlabs-card.webp" alt="" loading="lazy" decoding="async" width="800" height="450"></div><div class="liquid-card-info"><span>E-liquides 100 ml</span><h3>Neon Labs</h3><span class="liquid-card-action">Consulter les références <span aria-hidden="true">→</span></span></div></a></div>
-      <p class="liquid-empty" id="liquid-empty" hidden>Aucune gamme ne correspond à cette recherche.</p>
+      <p class="liquid-empty" id="liquid-empty" hidden>Aucune référence ni gamme ne correspond à cette recherche.</p>
       <div class="liquid-other"><p>Vous recherchez un appareil ou des ingrédients de préparation ?</p><a href="materiel.html">Matériel</a><a href="diy.html">DIY</a></div>
     </div>
   </section>
 </main>
 <footer><div class="container footer-inner"><span>© STOOM Clermont-Ferrand</span><span>Catalogue vitrine · Pas de vente en ligne</span></div></footer>
-<script src="assets/liquides.js?v=1" defer></script>
+<script src="assets/liquides.js?v=2" defer></script>
 <script>
 (function(){
   const toggle = document.getElementById('menuToggle');
