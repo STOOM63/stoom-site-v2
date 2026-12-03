@@ -87,7 +87,7 @@
       }
       body .stoom-new-logo > img.stoom-brand-image{
         display:block !important;
-        width:208px !important;
+        width:168px !important;
         height:auto !important;
         max-width:100% !important;
         max-height:none !important;
@@ -115,7 +115,7 @@
       @media(max-width:980px){
         body a.logo.stoom-new-logo > img.stoom-brand-image,
         body a.legal-logo.stoom-new-logo > img.stoom-brand-image{
-          width:clamp(132px,40vw,185px) !important;
+          width:clamp(128px,36vw,154px) !important;
         }
       }
       .stoom-site-footer{
@@ -947,9 +947,9 @@
   function applyBrandLogo() {
     // Le logo actuel reste disponible si la nouvelle image ne peut pas être chargée.
     const picture = new Image();
-    picture.alt = "STOOM Clermont-Ferrand";
-    picture.width = 320;
-    picture.height = 75;
+    picture.alt = "STOOM Clermont-Ferrand · Depuis 2013";
+    picture.width = 844;
+    picture.height = 366;
     picture.className = "stoom-brand-image";
     picture.onload = function () {
       document.querySelectorAll("a.logo, a.legal-logo, a.stoom-footer-logo, .age-logo").forEach(function (element) {
@@ -958,7 +958,7 @@
         element.classList.add("stoom-new-logo");
       });
     };
-    picture.src = "/uploads/stoom-logo-header.webp";
+    picture.src = "/uploads/stoom-logo-anime.svg";
   }
 
   function loadTagManager() {

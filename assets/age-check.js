@@ -3,7 +3,7 @@
     if(document.querySelector('script[data-stoom-site-shell="true"]')) return;
 
     const script = document.createElement("script");
-    script.src = "assets/site-shell.js?v=20261202-nav-v6";
+    script.src = "assets/site-shell.js?v=20261203-logo-v1";
     script.defer = true;
     script.dataset.stoomSiteShell = "true";
     document.head.appendChild(script);
@@ -42,7 +42,7 @@ loadAssistant();
     .age-box::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:radial-gradient(ellipse 75% 4% at 50% 0%,#ffe4b76a,transparent 90%),radial-gradient(ellipse 70% 5% at 50% 100%,#eac58c70,transparent 100%),linear-gradient(125deg,#b5e5f31a 0%,transparent 20%,transparent 80%,#e8c79818)}
     .age-box::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 15%,#f1d4a0 33%,#fff5d5 40%,transparent 48%,transparent 66%,#eac58cbb 78%,transparent 86%);background-size:260% 100%;background-position:125% 0;opacity:.95;animation:stoomAgeSweep 6s linear infinite;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;padding:1.6px}
     .age-overlay .age-logo.stoom-new-logo{position:relative;width:min(236px,80%)!important;height:auto!important;display:block!important;background:none!important;box-shadow:none!important;border:0!important;margin:0 auto 22px!important;padding:0!important;border-radius:0!important}
-    .age-overlay .age-logo.stoom-new-logo img.stoom-brand-image{display:block;width:100%!important;height:auto!important;max-width:100%;border:0!important;mix-blend-mode:screen;mask-image:radial-gradient(ellipse 80% 130% at center,#000 58%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 80% 130% at center,#000 58%,transparent 100%);filter:drop-shadow(0 0 10px #50d7ff32)}
+    .age-overlay .age-logo.stoom-new-logo img.stoom-brand-image{display:block;width:100%!important;height:auto!important;max-width:100%;border:0!important}
     .age-overlay .age-box h2{position:relative;isolation:isolate;margin:0 0 21px;font-size:clamp(2.2rem,6.6vw,3.35rem)!important;font-weight:800!important;line-height:1.04!important;letter-spacing:-.043em!important;text-transform:none!important;color:#f5dcb0;font-family:inherit!important}
     .age-title-shine{display:inline;color:#f3d9a8;background:linear-gradient(105deg,#d9af72 5%,#fce8bc 32%,#fff7e2 43%,#d1a76d 55%,#f6dfb4 80%);background-size:230% 100%;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:stoomAgeSweep 6s linear infinite;filter:drop-shadow(0 2px 6px #f3c57550)}
     .age-title-electric{position:absolute;inset:auto -3% -10px;width:106%;height:65%;z-index:-1;overflow:visible;pointer-events:none;filter:drop-shadow(0 0 4px #f8c46e)}
@@ -94,7 +94,7 @@ loadAssistant();
   overlay.innerHTML = `
     <div class="age-box" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDescription">
       <svg class="age-lens-frame age-glass-motion" aria-hidden="true" focusable="false"></svg>
-      <div class="age-logo stoom-new-logo"><img class="stoom-brand-image" src="/uploads/stoom-logo-header.webp" alt="STOOM Clermont-Ferrand" width="320" height="75"></div>
+      <div class="age-logo stoom-new-logo"><img class="stoom-brand-image" src="/uploads/stoom-logo-anime.svg" alt="STOOM Clermont-Ferrand · Depuis 2013" width="844" height="366"></div>
       <h2 id="ageTitle"><span class="age-title-shine">Bienvenue<br>chez STOOM</span><svg class="age-title-electric age-glass-motion" aria-hidden="true" focusable="false"></svg></h2>
       <p id="ageDescription">Ce site présente des produits de vapotage réservés aux personnes majeures. Aucun achat en ligne n’est proposé.</p>
       <div class="age-warning"><span class="age-eighteen" aria-hidden="true">18+</span><span>Pour continuer, confirmez que vous avez 18 ans ou plus.</span></div>
