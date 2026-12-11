@@ -1405,7 +1405,7 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
 @media(prefers-reduced-motion:reduce){body main *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
   <link rel="stylesheet" href="assets/header-desktop.css?v=2" media="(min-width:981px)">
-  <link rel="stylesheet" href="assets/access.css?v=20261211-oura-v1">
+  <link rel="stylesheet" href="assets/access.css?v=20261211-visit-v1">
 </head>
 
 <body data-page="contact">
@@ -1428,7 +1428,7 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
         <a href="contact.html" class="active" aria-current="page">Contact</a>
       </nav>
 
-      <a class="nav-cta" href="#trajet">
+      <a class="nav-cta" href="https://www.google.com/maps/dir/?api=1&amp;destination=STOOM%2C%20109%20B%20avenue%20%C3%89douard%20Michelin%2C%2063100%20Clermont-Ferrand&amp;travelmode=driving&amp;dir_action=navigate" aria-label="Itinéraire en voiture vers STOOM depuis votre position">
         Itinéraire
       </a>
 
@@ -1451,7 +1451,7 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
           <li><a href="economies.html">Économies</a></li>
           <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
         </ul>
-        <a class="mobile-menu-route" href="#trajet">Itinéraire</a>
+        <a class="mobile-menu-route" href="https://www.google.com/maps/dir/?api=1&amp;destination=STOOM%2C%20109%20B%20avenue%20%C3%89douard%20Michelin%2C%2063100%20Clermont-Ferrand&amp;travelmode=driving&amp;dir_action=navigate" aria-label="Itinéraire en voiture vers STOOM depuis votre position">Itinéraire</a>
       </div>
     </nav>
   </header>
@@ -1460,391 +1460,125 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
 
   <div class="mobile-actions">
     <a href="tel:0473273394">Appeler</a>
-    <a href="#trajet">Itinéraire</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=STOOM%2C%20109%20B%20avenue%20%C3%89douard%20Michelin%2C%2063100%20Clermont-Ferrand&amp;travelmode=driving&amp;dir_action=navigate" aria-label="Itinéraire en voiture vers STOOM depuis votre position">Itinéraire</a>
     <a href="#adresse">Adresse</a>
   </div>
 
   <main>
-    <section class="hero">
-      <div class="container">
-        <div class="hero-copy">
-          <span class="kicker">Contact & accès</span>
-
-          <h1>
-            Venir chez STOOM<br>
-            <span>depuis l’agglomération</span>
-          </h1>
-
-          <p>
-            Depuis Clermont-Ferrand ou une commune voisine, préparez votre déplacement au 109 B avenue Édouard Michelin. Retrouvez les horaires de la boutique et choisissez votre trajet en bus, tram, voiture ou à pied.
-          </p>
-
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#trajet">Préparer mon trajet</a>
-            <a class="btn btn-soft" href="tel:0473273394">Appeler la boutique</a>
+    <section class="stoom-visit" id="adresse" aria-labelledby="stoom-visit-title">
+      <div class="container stoom-visit-layout">
+        <div class="stoom-visit-copy">
+          <p class="stoom-contact-label">Contact &amp; accès</p>
+          <h1 id="stoom-visit-title">Venir chez STOOM</h1>
+          <address class="stoom-visit-address">
+            <strong>109 B avenue Édouard Michelin</strong>
+            <span>63100 Clermont-Ferrand</span>
+          </address>
+          <div class="stoom-visit-actions">
+            <a class="stoom-route-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=STOOM%2C%20109%20B%20avenue%20%C3%89douard%20Michelin%2C%2063100%20Clermont-Ferrand&amp;travelmode=driving&amp;dir_action=navigate" aria-label="Itinéraire en voiture vers STOOM depuis votre position">Itinéraire en voiture <span aria-hidden="true">↗</span></a>
+            <a class="stoom-call-link" href="tel:0473273394" aria-label="Appeler STOOM au 04 73 27 33 94">04 73 27 33 94</a>
           </div>
+          <p class="stoom-route-hint">Depuis votre position, avec Google Maps.</p>
+          <div class="stoom-visit-hours">
+            <h2>Horaires <span>sans coupure</span></h2>
+            <dl>
+              <div><dt>Lundi à vendredi</dt><dd>8 h 30 – 19 h</dd></div>
+              <div><dt>Samedi</dt><dd>9 h – 19 h</dd></div>
+            </dl>
+          </div>
+          <a class="stoom-visit-email" href="mailto:contactstoom63@gmail.com">contactstoom63@gmail.com</a>
         </div>
-
-        <aside class="hero-aside" aria-label="Informations boutique STOOM">
-          <img src="uploads/boutique-interieur.webp" alt="Intérieur de la boutique STOOM Clermont-Ferrand">
-          <div class="hero-aside-content">
-            <span class="kicker">La boutique</span>
-            <h2>À votre arrivée.</h2>
-            <p>L’adresse et les horaires de votre boutique à Clermont-Ferrand.</p>
-            <div class="hero-aside-meta">
-              <div>
-                <span>Semaine</span>
-                <strong>8h30 à 19h<br>sans coupure</strong>
-              </div>
-              <div>
-                <span>Samedi</span>
-                <strong>9h à 19h<br>sans coupure</strong>
-              </div>
-            </div>
-          </div>
-        </aside>
+        <figure class="stoom-visit-photo">
+          <img src="uploads/boutique-interieur.webp" alt="L’intérieur de la boutique STOOM à Clermont-Ferrand" fetchpriority="high" decoding="async" width="1843" height="853">
+        </figure>
       </div>
     </section>
 
-    <section class="contact-ribbon" aria-label="Informations essentielles">
-      <div class="container contact-ribbon-inner">
-        <div class="ribbon-item">
-          <span class="ribbon-label">Adresse</span>
-          <strong>109 B avenue Édouard Michelin<br>63100 Clermont-Ferrand</strong>
-        </div>
-        <div class="ribbon-item">
-          <span class="ribbon-label">Téléphone</span>
-          <a href="tel:0473273394">04 73 27 33 94</a>
-        </div>
-        <div class="ribbon-item">
-          <span class="ribbon-label">Horaires</span>
-          <strong>Lun.–ven. 8h30–19h<br>Sam. 9h–19h</strong>
-        </div>
-        <div class="ribbon-item">
-          <span class="ribbon-label">Votre trajet</span>
-          <a href="#trajet">Bus, tram, voiture ou marche</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section stoom-access-section" id="trajet" aria-labelledby="stoom-access-title">
+    <section class="stoom-journey" id="trajet" aria-labelledby="stoom-access-title">
       <div class="container">
-        <div class="stoom-access-heading">
-          <span class="stoom-access-eyebrow">Depuis Clermont-Ferrand et les communes voisines</span>
-          <h2 id="stoom-access-title">Votre trajet jusqu’à STOOM</h2>
-          <p>Indiquez votre point de départ et choisissez votre mode de transport. Votre destination est déjà renseignée.</p>
-        </div>
-
-        <div class="stoom-access-grid">
-          <div class="stoom-access-main">
-            <div class="stoom-access-destination stoom-access-arrival">
-              <span>Votre arrivée</span>
-              <strong>STOOM · Clermont-Ferrand</strong>
-              <p>109 B avenue Édouard Michelin<br>63100 Clermont-Ferrand</p>
-            </div>
-
+        <h2 id="stoom-access-title" class="stoom-journey-title">Préparer votre visite</h2>
+        <div class="stoom-journey-layout">
+          <div class="stoom-journey-tools">
             <article id="stoom-oura-card" class="stoom-oura-card" data-oura-enabled="false" aria-labelledby="stoom-oura-title" hidden>
               <h3 id="stoom-oura-title">Venir en bus ou en tram</h3>
-              <p class="stoom-oura-intro">Renseignez votre adresse de départ pour consulter les lignes, les arrêts et les correspondances proposés par Oùra. Choisissez la date et l’heure de votre déplacement dans le calculateur.</p>
+              <p class="stoom-oura-intro">Indiquez votre départ et l’heure de votre trajet. L’arrivée chez STOOM est déjà renseignée.</p>
               <div class="stoom-oura-controls">
                 <button id="stoom-oura-load" class="stoom-access-submit" type="button" aria-controls="stoom-oura-mount" aria-describedby="stoom-oura-privacy" hidden>Afficher le calculateur Oùra</button>
                 <button id="stoom-oura-close" class="stoom-oura-close" type="button" aria-controls="stoom-oura-mount" hidden>Fermer le calculateur</button>
               </div>
-              <p id="stoom-oura-privacy" class="stoom-oura-privacy" hidden>Afficher ce calculateur connecte votre navigateur à Oùra. L’adresse que vous y saisissez est traitée par Oùra. <a href="politique-confidentialite.html#oura">Confidentialité</a></p>
+              <p id="stoom-oura-privacy" class="stoom-oura-privacy" hidden>Le calculateur utilise le service Oùra, qui traite votre saisie. <a href="politique-confidentialite.html#oura">Confidentialité</a></p>
               <p id="stoom-oura-status" class="stoom-oura-status" role="status" aria-live="polite" hidden></p>
               <div id="stoom-oura-mount" class="stoom-oura-mount" hidden></div>
             </article>
 
-            <noscript><p class="stoom-oura-intro">Vous pouvez préparer votre trajet avec le formulaire Google Maps ci-dessous ou le calculateur T2C.</p></noscript>
-            <details id="stoom-access-alternative" class="stoom-access-alternative" open>
-              <summary>Préparer le trajet avec Google Maps</summary>
+            <details id="stoom-access-alternative" class="stoom-access-alternative">
+              <summary>Partir d’une autre adresse</summary>
               <form id="stoom-access-form" class="stoom-access-form" action="https://www.google.com/maps/dir/" method="get" target="_blank" rel="noopener noreferrer" accept-charset="UTF-8" aria-describedby="stoom-access-notice stoom-access-privacy">
                 <input type="hidden" name="api" value="1">
                 <input type="hidden" name="destination" value="STOOM, 109 B avenue Édouard Michelin, 63100 Clermont-Ferrand">
+                <div class="stoom-access-fields">
+                  <div class="stoom-access-field">
+                    <label for="stoom-access-origin">Adresse de départ</label>
+                    <input id="stoom-access-origin" type="text" name="origin" placeholder="Votre rue et votre commune" required minlength="3" maxlength="180" pattern=".*\S.*" autocomplete="off" enterkeyhint="go">
+                  </div>
+                  <div class="stoom-access-field">
+                    <label for="stoom-access-mode">Transport</label>
+                    <select id="stoom-access-mode" name="travelmode">
+                      <option value="driving" selected>Voiture</option>
+                      <option value="transit">Bus et tram</option>
+                      <option value="walking">À pied</option>
+                    </select>
+                  </div>
+                </div>
+                <button type="submit" class="stoom-access-submit">Voir l’itinéraire <span aria-hidden="true">↗</span></button>
+                <p class="stoom-access-notice" id="stoom-access-notice">Le trajet s’ouvre dans Google Maps. Vous pourrez y choisir votre heure de départ.</p>
+                <p class="stoom-access-privacy" id="stoom-access-privacy">Votre adresse est envoyée à Google au lancement du trajet. Elle n’est pas enregistrée par STOOM. <a href="politique-confidentialite.html">Confidentialité</a></p>
+              </form>
+            </details>
 
-            <div class="stoom-access-field">
-              <label for="stoom-access-origin">Votre adresse de départ</label>
-              <input id="stoom-access-origin" type="text" name="origin" placeholder="Rue et commune, ou nom d’un arrêt" required minlength="3" maxlength="180" pattern=".*\S.*" autocomplete="off" enterkeyhint="go" aria-describedby="stoom-access-origin-help">
-              <p class="stoom-access-help" id="stoom-access-origin-help">Précisez la rue et la commune pour un trajet adapté à votre point de départ.</p>
-              <div class="stoom-access-shortcuts" data-stoom-origin-shortcuts hidden aria-label="Choisir une commune de départ">
-                <span>Commencer par une commune :</span>
-                <button class="stoom-access-shortcut" type="button" data-origin-shortcut="Gerzat, Puy-de-Dôme, France">Gerzat</button>
-                <button class="stoom-access-shortcut" type="button" data-origin-shortcut="Lempdes, Puy-de-Dôme, France">Lempdes</button>
-                <button class="stoom-access-shortcut" type="button" data-origin-shortcut="Cournon-d’Auvergne, Puy-de-Dôme, France">Cournon-d’Auvergne</button>
-                <button class="stoom-access-shortcut" type="button" data-origin-shortcut="Chamalières, Puy-de-Dôme, France">Chamalières</button>
+            <div class="stoom-transit">
+              <h3>Bus et tram</h3>
+              <p>Consultez les lignes et les horaires du réseau T2C.</p>
+              <div class="stoom-transit-links">
+                <a href="https://www.t2c.fr/" target="_blank" rel="noopener noreferrer">Calculateur T2C <span aria-hidden="true">↗</span></a>
+                <a href="https://www.t2c.fr/se-deplacer/infos-trafic" target="_blank" rel="noopener noreferrer">Infos trafic <span aria-hidden="true">↗</span></a>
               </div>
             </div>
 
-            <div class="stoom-access-field">
-              <label for="stoom-access-mode">Votre mode de transport</label>
-              <select id="stoom-access-mode" name="travelmode">
-                <option value="transit" selected>Bus et tram</option>
-                <option value="driving">Voiture</option>
-                <option value="walking">À pied</option>
-              </select>
-            </div>
-
-            <button type="submit" class="stoom-access-submit">Voir mon trajet sur Google Maps <span aria-hidden="true">↗</span></button>
-            <p class="stoom-access-notice" id="stoom-access-notice">Le trajet s’ouvre dans un nouvel onglet sur Google Maps. En transports en commun, consultez les lignes, arrêts, correspondances et portions à pied proposés. Ajustez la date et l’heure de départ dans Google Maps.</p>
-            <a id="stoom-access-position" class="stoom-access-position" href="https://www.google.com/maps/dir/?api=1&amp;destination=STOOM%2C%20109%20B%20avenue%20%C3%89douard%20Michelin%2C%2063100%20Clermont-Ferrand&amp;travelmode=transit" target="_blank" rel="noopener noreferrer">Partir de ma position dans Google Maps <span aria-hidden="true">↗</span></a>
-            <p class="stoom-access-privacy" id="stoom-access-privacy">Votre adresse est transmise à Google uniquement lorsque vous lancez votre trajet. Ce formulaire ne l’enregistre pas chez STOOM. <a href="politique-confidentialite.html">Confidentialité</a></p>
-              </form>
+            <details id="agglomeration" class="stoom-area-disclosure">
+              <summary>Venir d’une commune voisine</summary>
+              <div class="stoom-area-content">
+                <p>Choisissez votre commune, puis précisez votre rue.</p>
+                <ul class="stoom-area-cities">
+                  <li><a href="#trajet" data-origin-shortcut="Aubière, Puy-de-Dôme, France">Aubière</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Aulnat, Puy-de-Dôme, France">Aulnat</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Beaumont, Puy-de-Dôme, France">Beaumont</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Blanzat, Puy-de-Dôme, France">Blanzat</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Ceyrat, Puy-de-Dôme, France">Ceyrat</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Chamalières, Puy-de-Dôme, France">Chamalières</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Châteaugay, Puy-de-Dôme, France">Châteaugay</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Cournon-d’Auvergne, Puy-de-Dôme, France">Cournon-d’Auvergne</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Cébazat, Puy-de-Dôme, France">Cébazat</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Durtol, Puy-de-Dôme, France">Durtol</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Gerzat, Puy-de-Dôme, France">Gerzat</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Le Cendre, Puy-de-Dôme, France">Le Cendre</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Lempdes, Puy-de-Dôme, France">Lempdes</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Nohanent, Puy-de-Dôme, France">Nohanent</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Orcines, Puy-de-Dôme, France">Orcines</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Pont-du-Château, Puy-de-Dôme, France">Pont-du-Château</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Pérignat-lès-Sarliève, Puy-de-Dôme, France">Pérignat-lès-Sarliève</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Romagnat, Puy-de-Dôme, France">Romagnat</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Royat, Puy-de-Dôme, France">Royat</a></li>
+                  <li><a href="#trajet" data-origin-shortcut="Saint-Genès-Champanelle, Puy-de-Dôme, France">Saint-Genès-Champanelle</a></li>
+                </ul>
+              </div>
             </details>
           </div>
 
-          <aside class="stoom-access-aside" aria-label="Informations utiles avant le déplacement">
-            <div>
-              <h3>Le réseau T2C</h3>
-              <p>Pour les horaires aux arrêts et les éventuelles perturbations, consultez T2C. Si aucun trajet n’est proposé, consultez le réseau officiel.</p>
-              <ul class="stoom-access-links">
-                <li><a href="https://www.t2c.fr/" target="_blank" rel="noopener noreferrer">Calculateur T2C <span aria-hidden="true">↗</span></a></li>
-                <li><a href="https://www.t2c.fr/se-deplacer/infos-trafic" target="_blank" rel="noopener noreferrer">Infos trafic T2C <span aria-hidden="true">↗</span></a></li>
-              </ul>
+          <div class="stoom-map-column">
+            <div class="stoom-map-frame">
+              <iframe width="600" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-stoom-map data-src="https://www.google.com/maps?q=STOOM%20Clermont-Ferrand%20109%20B%20avenue%20Edouard%20Michelin&output=embed" src="about:blank" title="Localiser la boutique STOOM à Clermont-Ferrand"></iframe>
             </div>
-            <div class="stoom-access-hours">
-              <h3>Horaires de la boutique</h3>
-              <dl>
-                <div><dt>Lundi à vendredi</dt><dd>8 h 30 – 19 h</dd></div>
-                <div><dt>Samedi</dt><dd>9 h – 19 h</dd></div>
-              </dl>
-              <p>Pour une question sur l’accès :</p>
-              <a href="tel:0473273394">04 73 27 33 94</a>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="section stoom-area-section" id="agglomeration" aria-labelledby="stoom-area-title">
-      <div class="container">
-        <div class="section-heading">
-          <h2 id="stoom-area-title">Depuis les <span>communes voisines</span></h2>
-          <p>La boutique se situe à Clermont-Ferrand. Retrouvez les communes de la métropole par secteur pour préparer votre déplacement jusqu’à l’avenue Édouard Michelin.</p>
-        </div>
-        <p class="stoom-area-intro">Choisissez votre commune pour préparer votre trajet avec Google Maps, puis précisez votre rue. Le parcours et les correspondances dépendent de votre point de départ et de l’heure de votre déplacement.</p>
-        <div class="stoom-area-grid">
-          <article class="stoom-area-card">
-            <h3>À l’est</h3>
-            <ul class="stoom-area-cities">
-              <li><a href="#trajet" data-origin-shortcut="Aulnat, Puy-de-Dôme, France">Aulnat</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Lempdes, Puy-de-Dôme, France">Lempdes</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Pont-du-Château, Puy-de-Dôme, France">Pont-du-Château</a></li>
-            </ul>
-          </article>
-          <article class="stoom-area-card">
-            <h3>Au nord</h3>
-            <ul class="stoom-area-cities">
-              <li><a href="#trajet" data-origin-shortcut="Gerzat, Puy-de-Dôme, France">Gerzat</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Cébazat, Puy-de-Dôme, France">Cébazat</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Châteaugay, Puy-de-Dôme, France">Châteaugay</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Blanzat, Puy-de-Dôme, France">Blanzat</a></li>
-            </ul>
-          </article>
-          <article class="stoom-area-card">
-            <h3>Au sud</h3>
-            <ul class="stoom-area-cities">
-              <li><a href="#trajet" data-origin-shortcut="Aubière, Puy-de-Dôme, France">Aubière</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Beaumont, Puy-de-Dôme, France">Beaumont</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Cournon-d’Auvergne, Puy-de-Dôme, France">Cournon-d’Auvergne</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Le Cendre, Puy-de-Dôme, France">Le Cendre</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Romagnat, Puy-de-Dôme, France">Romagnat</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Pérignat-lès-Sarliève, Puy-de-Dôme, France">Pérignat-lès-Sarliève</a></li>
-            </ul>
-          </article>
-          <article class="stoom-area-card">
-            <h3>À l’ouest</h3>
-            <ul class="stoom-area-cities">
-              <li><a href="#trajet" data-origin-shortcut="Chamalières, Puy-de-Dôme, France">Chamalières</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Royat, Puy-de-Dôme, France">Royat</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Durtol, Puy-de-Dôme, France">Durtol</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Nohanent, Puy-de-Dôme, France">Nohanent</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Orcines, Puy-de-Dôme, France">Orcines</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Ceyrat, Puy-de-Dôme, France">Ceyrat</a></li>
-              <li><a href="#trajet" data-origin-shortcut="Saint-Genès-Champanelle, Puy-de-Dôme, France">Saint-Genès-Champanelle</a></li>
-            </ul>
-          </article>
-        </div>
-        <p class="stoom-area-source">Périmètre : <a href="https://www.clermontmetropole.eu/fr/ma-metropole/le-territoire/les-21-communes-membres/" target="_blank" rel="noopener noreferrer">communes de Clermont Auvergne Métropole ↗</a>. Pour un autre point de départ, saisissez directement votre adresse dans le formulaire.</p>
-      </div>
-    </section>
-
-    <section class="section" id="adresse">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Venir chez <span>STOOM</span></h2>
-          <p>
-            Retrouvez l’adresse complète, le téléphone et les horaires habituels de la boutique avant votre déplacement.
-          </p>
-        </div>
-
-        <div class="visit-layout">
-          <div class="visit-photo">
-            <img src="uploads/boutique-interieur.webp" alt="Intérieur de la boutique STOOM Clermont-Ferrand" loading="lazy" decoding="async">
-          </div>
-
-          <div class="visit-panel">
-            <div class="visit-panel-intro">
-              <span class="kicker">Informations pratiques</span>
-              <h3>109 B avenue Édouard Michelin</h3>
-              <p>
-                La boutique se situe à Clermont-Ferrand, au 109 B avenue Édouard Michelin. Cette adresse est la destination de votre itinéraire.
-              </p>
-              <a class="inline-link" href="https://www.instagram.com/stoomclermontferrand/" target="_blank" rel="noopener">Instagram : @stoomclermontferrand</a>
-            </div>
-
-            <div class="visit-details">
-              <div class="detail-row">
-                <span class="detail-label">Adresse</span>
-                <strong>109 B avenue Édouard Michelin<br>63100 Clermont-Ferrand</strong>
-              </div>
-              <div class="detail-row">
-                <span class="detail-label">Téléphone</span>
-                <a href="tel:0473273394">04 73 27 33 94</a>
-              </div>
-              <div class="detail-row">
-                <span class="detail-label">Lundi au vendredi</span>
-                <strong>8h30 à 19h, sans coupure</strong>
-              </div>
-              <div class="detail-row">
-                <span class="detail-label">Samedi</span>
-                <strong>9h à 19h, sans coupure</strong>
-              </div>
-            </div>
-
-            <div class="visit-actions">
-              <a class="btn btn-primary" href="#trajet">Préparer mon trajet</a>
-              <a class="btn btn-soft" href="tel:0473273394">Appeler</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section soft-surface">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Accès <span>direct</span></h2>
-          <p>
-            Utilisez la carte pour localiser la boutique, préparer votre trajet et vérifier facilement les commerces situés à proximité.
-          </p>
-        </div>
-
-        <div class="map-layout">
-          <div class="map-card">
-            <iframe
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade" data-stoom-map data-src="https://www.google.com/maps?q=STOOM%20Clermont-Ferrand%20109%20B%20avenue%20Edouard%20Michelin&output=embed" src="about:blank"
-              title="Carte STOOM Clermont-Ferrand">
-            </iframe>
-          </div>
-
-          <aside class="access-panel" aria-label="Informations d'accès">
-            <div>
-              <strong>Horaires continus</strong>
-              <span>La boutique est ouverte sans coupure : pratique avant le travail, pendant une pause ou en fin de journée.</span>
-            </div>
-            <div>
-              <strong>Parking facile</strong>
-              <span>Une solution pratique pour vous arrêter rapidement en voiture et repartir sans perdre de temps.</span>
-            </div>
-            <div>
-              <strong>Zone pratique</strong>
-              <span>Plusieurs commerces sont à proximité pour regrouper vos achats au même endroit.</span>
-            </div>
-            <div class="access-rating">
-              <strong>Avis Google</strong>
-              <b>4,9 / 5</b>
-              <p>Plus de 650 avis clients mettent en avant le conseil, la disponibilité et l’accueil en boutique.</p>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Autour de <span>STOOM</span></h2>
-          <p>
-            Un passage chez STOOM peut s’intégrer facilement dans vos courses ou rendez-vous du secteur.
-          </p>
-        </div>
-
-        <div class="nearby-grid">
-          <a class="nearby-card" href="https://www.google.com/maps/search/?api=1&query=Picard%20133%20Rue%20Anatole%20France%2063000%20Clermont-Ferrand" target="_blank" rel="noopener">
-            <div class="nearby-img">
-              <img src="uploads/picard.webp" alt="Picard Clermont-Ferrand" loading="lazy" decoding="async">
-            </div>
-            <div class="nearby-content">
-              <strong>Picard</strong>
-              <span>Courses alimentaires à proximité.</span>
-            </div>
-          </a>
-
-          <a class="nearby-card" href="https://www.google.com/maps/search/?api=1&query=CDV%20Le%20Coteau%20des%20Vignes%20109%20Avenue%20Edouard%20Michelin%2063100%20Clermont-Ferrand" target="_blank" rel="noopener">
-            <div class="nearby-img">
-              <img src="uploads/cdv.webp" alt="CDV Le Coteau des Vignes" loading="lazy" decoding="async">
-            </div>
-            <div class="nearby-content">
-              <strong>CDV</strong>
-              <span>Caviste situé à côté de la boutique.</span>
-            </div>
-          </a>
-
-          <a class="nearby-card" href="https://www.google.com/maps/search/?api=1&query=Pharmacie%20de%20la%20Colonne%20133%20Rue%20Anatole%20France%2063000%20Clermont-Ferrand" target="_blank" rel="noopener">
-            <div class="nearby-img">
-              <img src="uploads/pharmacie.webp" alt="Pharmacie de la Colonne" loading="lazy" decoding="async">
-            </div>
-            <div class="nearby-content">
-              <strong>Pharmacie</strong>
-              <span>Pratique pour regrouper vos achats santé.</span>
-            </div>
-          </a>
-
-          <a class="nearby-card" href="https://www.google.com/maps/search/?api=1&query=Shine%20Coiffeurs%20Clermont-Ferrand%20133%20Rue%20Anatole%20France" target="_blank" rel="noopener">
-            <div class="nearby-img">
-              <img src="uploads/shine.webp" alt="Shine Coiffeurs" loading="lazy" decoding="async">
-            </div>
-            <div class="nearby-content">
-              <strong>Shine Coiffeurs</strong>
-              <span>Salon de coiffure dans la même zone.</span>
-            </div>
-          </a>
-
-          <a class="nearby-card" href="https://www.google.com/maps/search/?api=1&query=DUCHER%20Restaurant%20133%20Rue%20Anatole%20France%2063000%20Clermont-Ferrand" target="_blank" rel="noopener">
-            <div class="nearby-img">
-              <img src="uploads/ducher.webp" alt="Restaurant Ducher" loading="lazy" decoding="async">
-            </div>
-            <div class="nearby-content">
-              <strong>Ducher</strong>
-              <span>Pause déjeuner ou repas après votre passage.</span>
-            </div>
-          </a>
-
-          <a class="nearby-card" href="https://www.google.com/maps/search/?api=1&query=BestDrive%205%20Rue%20du%20Charolais%2063000%20Clermont-Ferrand" target="_blank" rel="noopener">
-            <div class="nearby-img">
-              <img src="uploads/bestdrive.webp" alt="BestDrive Clermont-Ferrand" loading="lazy" decoding="async">
-            </div>
-            <div class="nearby-content">
-              <strong>BestDrive</strong>
-              <span>Garage et entretien automobile à proximité.</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="final-panel">
-      <div class="container">
-        <div class="final-card">
-          <span class="kicker">STOOM Clermont-Ferrand</span>
-          <h2>Un passage simple.<br><span>Un vrai conseil.</span></h2>
-          <p>
-            Ouverture dès 8h30, horaires non-stop, parking facile, quartier pratique et plus de 650 avis Google avec une note de 4,9/5.
-          </p>
-          <div class="final-actions">
-            <a class="btn btn-primary" href="#trajet">Venir chez STOOM</a>
-            <a class="btn btn-soft" href="tel:0473273394">Appeler maintenant</a>
           </div>
         </div>
       </div>
@@ -1930,7 +1664,7 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
   </script>
 
   <script src="assets/oura-route.js?v=20261211-oura-v1" defer></script>
-  <script src="assets/access.js?v=20261211-oura-v2" defer></script>
+  <script src="assets/access.js?v=20261211-visit-v1" defer></script>
   <script src="assets/age-check.js?v=20261211-access-v1"></script>
 </body>
 </html>

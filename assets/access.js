@@ -9,8 +9,7 @@
   const origin = form.elements.namedItem("origin");
   const mode = form.elements.namedItem("travelmode");
   const destination = form.elements.namedItem("destination");
-  const positionLink = document.getElementById("stoom-access-position");
-  const modes = ["transit", "driving", "walking"];
+  const modes = ["driving", "transit", "walking"];
   if (!origin || !mode || !destination) return;
 
   function cleanOrigin(value) {
@@ -29,16 +28,6 @@
     }
     origin.setCustomValidity(message);
     return message === "";
-  }
-
-  function updatePositionLink() {
-    if (!positionLink) return;
-    const selectedMode = modes.includes(mode.value) ? mode.value : "transit";
-    const url = new URL("https://www.google.com/maps/dir/");
-    url.searchParams.set("api", "1");
-    url.searchParams.set("destination", destination.value);
-    url.searchParams.set("travelmode", selectedMode);
-    positionLink.href = url.toString();
   }
 
   origin.addEventListener("input", function () {
@@ -60,13 +49,10 @@
       origin.focus();
       return;
     }
-    if (!modes.includes(mode.value)) mode.value = "transit";
+    if (!modes.includes(mode.value)) mode.value = "driving";
     origin.removeAttribute("aria-invalid");
     // Laisser le formulaire HTML envoyer la requête GET dans un nouvel onglet.
   });
-
-  mode.addEventListener("change", updatePositionLink);
-  updatePositionLink();
 
   document.querySelectorAll("[data-origin-shortcut]").forEach(function (button) {
     button.addEventListener("click", function (event) {
@@ -88,7 +74,11 @@
     });
   });
 
-  document.querySelectorAll("[data-stoom-origin-shortcuts]").forEach(function (group) {
-    group.hidden = false;
-  });
+  function openLinkedCommunes() {
+    if (window.location.hash !== "#agglomeration") return;
+    const communes = document.getElementById("agglomeration");
+    if (communes) communes.open = true;
+  }
+  openLinkedCommunes();
+  window.addEventListener("hashchange", openLinkedCommunes);
 })();

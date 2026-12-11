@@ -4,13 +4,17 @@ Mise à jour : 11 décembre 2026.
 
 ## Fonction disponible
 
-La page `contact.html#trajet` propose un formulaire HTML GET vers l’URL officielle Google Maps Directions. La destination est fixée à « STOOM, 109 B avenue Édouard Michelin, 63100 Clermont-Ferrand ». Le visiteur choisit son départ et le mode de déplacement. Le mode initial est `transit` (bus et tram).
+Le bouton « Itinéraire en voiture », en haut de `contact.html`, et les boutons « Itinéraire » des en-têtes, menus et barres mobiles ouvrent directement Google Maps Directions vers « STOOM, 109 B avenue Édouard Michelin, 63100 Clermont-Ferrand ». Les liens utilisent `travelmode=driving` et `dir_action=navigate`, sans origine imposée. L’application peut ainsi utiliser la position courante et lancer le guidage lorsqu’elle est disponible. Sinon Google propose un aperçu ou demande le point de départ. Le site ne demande pas lui-même l’accès à la localisation.
+
+La page `contact.html#trajet` propose aussi un formulaire HTML GET sous « Partir d’une autre adresse ». Le visiteur choisit son départ et le mode de déplacement. À la demande d’Arnaud, le mode initial est `driving` (voiture) ; bus/tram et marche restent disponibles.
 
 Le résultat est affiché par Google Maps, dans un nouvel onglet ou dans l’application. Le site STOOM ne calcule pas lui-même les horaires, les lignes ou les correspondances. La date et l’heure se règlent chez Google Maps. Des liens vers T2C et ses informations trafic sont proposés si le résultat est indisponible ou pour consulter le réseau officiel.
 
-Le formulaire fonctionne sans JavaScript. `assets/access.js` ajoute la validation, les raccourcis de communes et l’actualisation du mode pour le lien de départ depuis la position de l’utilisateur. Aucun géocodage, aucune géolocalisation et aucun stockage d’adresse ne sont effectués par ce module. Le navigateur transmet l’adresse à Google seulement à l’envoi du formulaire. Aucune clé API ou abonnement n’est nécessaire pour ces URL.
+Le formulaire et les liens de navigation fonctionnent sans JavaScript. `assets/access.js` ajoute la validation et les raccourcis de communes. Aucun géocodage, aucune géolocalisation et aucun stockage d’adresse ne sont effectués par ce module. Le navigateur transmet l’adresse saisie à Google seulement à l’envoi du formulaire. Aucune clé API ou abonnement n’est nécessaire pour ces URL.
 
-La page `contact.html#agglomeration` regroupe les vingt communes de Clermont Auvergne Métropole autres que Clermont-Ferrand. Ces liens préremplissent la commune de départ ; le visiteur peut préciser sa rue. Ils ne représentent ni des implantations supplémentaires de STOOM ni des zones de livraison.
+Le volet `contact.html#agglomeration` regroupe les vingt communes de Clermont Auvergne Métropole autres que Clermont-Ferrand. Ces liens ouvrent le formulaire et préremplissent la commune de départ ; le visiteur peut préciser sa rue. Ils ne représentent ni des implantations supplémentaires de STOOM ni des zones de livraison. Un lien direct vers ce volet le déplie à l’arrivée sur la page.
+
+La présentation du 11 décembre regroupe l’adresse, le téléphone et les horaires autour d’une seule photo de la boutique. La carte, les transports et le départ depuis une autre adresse sont réunis dans une seconde section. Les blocs répétés d’adresse, d’horaires, d’avis, de commerces voisins et d’appel à l’action ont été retirés. Les communes restent accessibles dans un volet dépliable utile au trajet, sans quatre grandes cartes par secteur.
 
 ## Évolution : résultats Oùra intégrés dans la page
 
