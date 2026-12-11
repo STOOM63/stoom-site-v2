@@ -1,0 +1,12 @@
+(function(){
+"use strict";
+const grid=document.getElementById("puffs-products"),search=document.getElementById("puffs-search"),sort=document.getElementById("puffs-sort"),reset=document.getElementById("puffs-reset"),result=document.getElementById("puffs-results"),empty=document.getElementById("puffs-empty");
+if(!grid||!search||!sort||!reset||!result||!empty)return;
+const model=grid.dataset.model;
+const normalize=s=>String(s||"").toLocaleLowerCase("fr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
+function filter(){const q=normalize(search.value);const cards=Array.from(grid.querySelectorAll(".puffs-product"));cards.sort((a,b)=>(sort.value==="za"?-1:1)*a.dataset.name.localeCompare(b.dataset.name,"fr"));let n=0;cards.forEach(card=>{card.hidden=!normalize(card.dataset.search).includes(q);if(!card.hidden)n++;grid.appendChild(card)});result.textContent=n+" référence"+(n===1?"":"s")+" affichée"+(n===1?"":"s");empty.hidden=n!==0;}
+function node(tag,cls,value){const el=document.createElement(tag);if(cls)el.className=cls;if(value!==undefined)el.textContent=String(value);return el;}
+function card(p){const el=node("article","liquid-card puffs-product");el.dataset.name=p.nom;el.dataset.search=[p.nom,p.saveurs,p.description].join(" ");const media=node("div","puffs-product-media"),img=node("img");img.src=p.image;img.alt=p.nom;img.width=800;img.height=800;img.loading="lazy";img.decoding="async";media.appendChild(img);const info=node("div","liquid-card-info");info.append(node("span","",p.format),node("h3","",p.nom),node("p","",p.saveurs));if(p.nicotine)info.append(node("p","puffs-nicotine","Nicotine : "+(p.nicotine==="20mg"?"20 mg/ml":p.nicotine)));info.append(node("p","puffs-product-availability","Disponibilité à confirmer en boutique"));el.append(media,info);return el;}
+search.addEventListener("input",filter);sort.addEventListener("change",filter);reset.addEventListener("click",()=>{search.value="";sort.value="az";filter();search.focus()});filter();
+fetch("data/jnr.json?v=20261211-separation",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("catalogue");return r.json()}).then(data=>{if(!Array.isArray(data))return;const items=data.filter(p=>p.gamme===model&&typeof p.nom==="string"&&typeof p.image==="string"&&/^uploads\/[a-zA-Z0-9._% -]+\.webp$/.test(p.image));if(!items.length)return;grid.replaceChildren(...items.map(card));filter();}).catch(()=>{/* Le catalogue HTML reste consultable. */});
+})();

@@ -4019,7 +4019,7 @@ STOOM Clermont-Ferrand · 109 B avenue Édouard Michelin · Produits de vapotage
   <div class="container">
     <div class="section-title"><h2 id="stoom-doors-title">Les univers STOOM</h2><p>Consultez les catalogues et les informations pratiques, à votre rythme.</p></div>
     <div class="stoom-door-grid">
-      <a class="stoom-door" href="liquides.html"><img src="uploads/flavourpowerheader.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>01 · Catalogue</span><h3>E-liquides</h3><p>Gammes, contenances et profils de saveurs.</p><span class="stoom-door-link">Consulter les gammes <span aria-hidden="true">→</span></span></div></a>      <a class="stoom-door" href="puffs-rechargeables.html"><img src="uploads/backgroundjnr2.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>02 · Dispositifs</span><h3>Puffs rechargeables</h3><p>Marques et références.</p><span class="stoom-door-link">Consulter le catalogue <span aria-hidden="true">→</span></span></div></a>
+      <a class="stoom-door" href="liquides.html"><img src="uploads/flavourpowerheader.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>01 · Catalogue</span><h3>E-liquides</h3><p>Gammes, contenances et profils de saveurs.</p><span class="stoom-door-link">Consulter les gammes <span aria-hidden="true">→</span></span></div></a>      <a class="stoom-door" href="puffs-rechargeables.html"><img src="uploads/backgroundjnr1.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>02 · Dispositifs</span><h3>Puffs rechargeables</h3><p>Marques et références.</p><span class="stoom-door-link">Consulter le catalogue <span aria-hidden="true">→</span></span></div></a>
 
       <a class="stoom-door" id="materiel" href="materiel.html"><img src="uploads/materiel.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>03 · Équipement</span><h3>Matériel</h3><p>Pods, kits, résistances et accessoires.</p><span class="stoom-door-link">Consulter le matériel <span aria-hidden="true">→</span></span></div></a>
       <a class="stoom-door" href="diy.html"><img src="uploads/diyambiance2.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>04 · Préparations</span><h3>DIY</h3><p>Bases, arômes, boosters et calculateur.</p><span class="stoom-door-link">Consulter le DIY <span aria-hidden="true">→</span></span></div></a>
@@ -4209,7 +4209,7 @@ async function loadJson(path,fallback){
 }
 
 const fallbackNews = [
-  {"titre":"JNR Lion King Plus","categorie":"Référence matériel","description":"Quatre références au catalogue JNR. Informations sur les modèles et les saveurs.","image":"uploads/puff-jnr-lion-king-plus-42k-cherry-peach-lemonade-jnr.webp","lien":"jnr.html?gamme=lion-king-plus#catalogue","bouton":"Consulter"},
+  {"titre":"JNR Lion King Plus","categorie":"Référence matériel","description":"Quatre références au catalogue JNR. Informations sur les modèles et les saveurs.","image":"uploads/puff-jnr-lion-king-plus-42k-cherry-peach-lemonade-jnr.webp","lien":"jnr-lion-king-plus.html#catalogue","bouton":"Consulter"},
   {
     "titre":"Vape City",
     "categorie":"Nouveauté liquide",
@@ -4229,7 +4229,7 @@ const fallbackNews = [
 ];
 
 async function initHome(){
-  const news = await loadJson('data/home/nouveautes.json?v=20261211-jnr', fallbackNews);
+  const news = await loadJson('data/home/nouveautes.json?v=20261211-separation', fallbackNews);
   if(window.STOOMNews) window.STOOMNews.mount(news);
 }
 initHome();

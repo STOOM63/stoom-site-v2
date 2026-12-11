@@ -1,0 +1,68 @@
+/* STOOM — pages de catalogue Puffs et JNR. Navigation reprise du catalogue E-liquides. */
+body[data-page="puffs"]{background:#06131d;color:#eef6fa}
+body[data-page="puffs"] .top{font-size:.58rem;padding:5px 14px;line-height:1.2}
+body[data-page="puffs"] .nav{height:74px;min-height:74px}
+body[data-page="puffs"] header{background:#081620f5;z-index:80}
+body[data-page="puffs"] .nav-cta{display:inline-flex;min-height:42px;align-items:center;padding:0 20px;border-radius:999px;background:linear-gradient(135deg,#55d4ff,#8eeaff);color:#06131d;font-size:.73rem;font-weight:900;text-transform:uppercase;white-space:nowrap}
+body[data-page="puffs"] :is(.menu-toggle,.mobile-menu,.mobile-menu-backdrop,.mobile-actions){display:none}
+@media(max-width:980px){
+  body[data-page="puffs"] .nav{height:68px;min-height:68px}
+  body[data-page="puffs"] .nav-cta{display:none}
+  body[data-page="puffs"] .menu-toggle{display:grid;place-content:center;gap:5px;width:44px;height:44px;padding:0;border:1px solid #8eeaff55;border-radius:12px;background:#112732}
+  body[data-page="puffs"] .menu-toggle span{display:block;width:20px;height:2px;border-radius:2px;background:#8eeaff}
+  body[data-page="puffs"] .mobile-menu{display:block;position:absolute;top:100%;left:0;width:100%;padding:14px 0 20px;background:#081823;visibility:hidden;opacity:0;pointer-events:none}
+  body[data-page="puffs"] .mobile-menu.is-open{visibility:visible;opacity:1;pointer-events:auto}
+  body[data-page="puffs"] .mobile-menu-label{font-size:.7rem;color:#8eeaff;margin-bottom:9px;text-transform:uppercase;font-weight:800}
+  body[data-page="puffs"] .mobile-menu ul{display:grid;grid-template-columns:1fr 1fr;gap:7px;list-style:none;padding:0;margin:0}
+  body[data-page="puffs"] .mobile-menu a{display:block;padding:13px;border:1px solid #8eeaff33;border-radius:5px;font-size:.82rem;font-weight:700}
+  body[data-page="puffs"] .mobile-menu a.active{background:#163743;color:#8eeaff}
+  body[data-page="puffs"] .mobile-menu-route{margin-top:9px}
+  body[data-page="puffs"].mobile-menu-open{overflow:hidden}
+  body[data-page="puffs"].mobile-menu-open .mobile-menu-backdrop{display:block;position:fixed;inset:0;z-index:79;background:#0008;border:0}
+  body[data-page="puffs"] .mobile-actions{display:flex}
+}
+body[data-page="puffs"] .puffs-world{--liquid-ink:#f7f5ef;--liquid-muted:#dae6ed;--liquid-gold:#e5cda7;--liquid-line:#d9c7a64d;--puffs-art:url("../uploads/backgroundjnr1.webp");min-height:60vh;background:#081822}
+body[data-page="puffs"] .puffs-world[data-puffs-background="lion"]{--puffs-art:url("../uploads/backgroundjnr2.webp")}
+body[data-page="puffs"] .puffs-world::before{background-image:linear-gradient(180deg,#07152152,#071521a8 64%,#071521e8),linear-gradient(90deg,#06131da8,#06131d72 65%,#06131d38),var(--puffs-art)!important;background-position:center top!important;background-size:cover!important;background-repeat:no-repeat!important}
+body[data-page="puffs"] main .puffs-content{width:min(1720px,calc(100% - clamp(56px,8vw,192px)));padding:clamp(23px,3vw,48px) 0 clamp(32px,4vw,65px)}
+.puffs-breadcrumb{flex-wrap:wrap;margin:0 0 24px}
+.puffs-intro{padding:0 0 clamp(23px,3vw,43px);max-width:880px}
+.puffs-intro h1{font-size:clamp(2.4rem,4.2vw,4.65rem);line-height:1.06;font-weight:850;letter-spacing:-.05em;color:#fff;text-transform:none;margin:9px 0 16px}
+.puffs-intro h1 span{display:block;color:var(--liquid-gold);font-size:.64em;letter-spacing:-.035em;margin-top:8px}
+.puffs-intro>p:not(.liquid-eyebrow){font-size:clamp(.92rem,1.1vw,1.08rem);line-height:1.65;color:#edf4f8;max-width:730px}
+.puffs-intro .puffs-disclaimer{margin-top:13px;font-size:.73rem!important;color:#c5d6e0!important}
+.puffs-section{padding:0;scroll-margin-top:115px}
+.puffs-section .liquid-heading{margin:0 0 20px;padding:0 0 15px}
+.puffs-section .liquid-heading h2{font-size:clamp(1.7rem,2.4vw,2.6rem)}
+.puffs-section .liquid-heading>p{margin:0}
+.puffs-brand-card{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);width:min(100%,980px);align-items:stretch;background:#0d202ded}
+.puffs-brand-card .liquid-card-media{aspect-ratio:2/1;background:#0b1826}
+.puffs-brand-card .liquid-card-media img{width:100%;height:100%;object-fit:cover}
+.puffs-brand-card .liquid-card-info{padding:clamp(18px,2.4vw,34px);justify-content:center;min-width:0}
+.puffs-brand-card .liquid-card-info h3{font-size:clamp(2rem,4vw,3.8rem);margin:7px 0 12px}
+.puffs-brand-card .liquid-card-info p{color:#dce7ef;font-size:.95rem;line-height:1.65;margin-bottom:16px}
+.puffs-brand-card .liquid-card-action{margin-top:auto}
+.puffs-model-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,25px);max-width:1120px}
+.puffs-model-card .puffs-model-media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#fff;aspect-ratio:2/1;overflow:hidden}
+.puffs-model-card .puffs-model-media img{display:block;width:100%;height:100%;object-fit:contain;min-width:0}
+.puffs-model-card .liquid-card-info{padding:clamp(15px,2vw,24px)}
+.puffs-model-card .liquid-card-info h3{font-size:clamp(1.28rem,2vw,1.8rem)}
+.puffs-product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.5vw,20px)}
+.puffs-product{background:#10232fec}
+.puffs-product:hover{transform:none}
+.puffs-product-media{aspect-ratio:1/1;background:#fff;overflow:hidden}
+.puffs-product-media img{display:block;width:100%;height:100%;object-fit:contain}
+.puffs-product .liquid-card-info{padding:clamp(12px,1.35vw,20px)}
+.puffs-product .liquid-card-info h3{font-size:clamp(1rem,1.3vw,1.4rem);margin:6px 0 9px}
+.puffs-product .liquid-card-info p{font-size:.85rem;line-height:1.5;color:#d4e3ec;margin:0 0 6px}
+.puffs-product .liquid-card-info .puffs-nicotine{font-size:.77rem}
+.puffs-product .liquid-card-info .puffs-product-availability{border-top:1px solid var(--liquid-line);padding-top:10px;margin:auto 0 0;font-size:.7rem;color:#c4d6e0}
+.puffs-filter{max-width:1060px}
+.puffs-notice{margin-top:clamp(23px,3vw,42px);display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1120px;padding-top:16px;border-top:1px solid var(--liquid-line)}
+.puffs-notice p{font-size:.79rem;line-height:1.65;color:#d4e3ec;max-width:740px}
+.puffs-notice a{white-space:nowrap;color:var(--liquid-gold);font-size:.8rem;text-decoration:underline;text-underline-offset:3px}
+@media(min-width:981px) and (max-width:1250px){.puffs-product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:980px){.puffs-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.puffs-brand-card{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}}
+@media(max-width:640px){body[data-page="puffs"] main .puffs-content{width:calc(100% - 34px);padding:22px 0 36px}.puffs-breadcrumb{margin-bottom:20px;font-size:.68rem;gap:6px}.puffs-intro h1{font-size:clamp(2.15rem,9vw,3.2rem)}.puffs-section .liquid-heading>p{margin-top:8px}.puffs-brand-card,.puffs-model-grid{grid-template-columns:1fr}.puffs-brand-card .liquid-card-info{padding:17px}.puffs-brand-card .liquid-card-info h3{font-size:2rem}.puffs-notice{display:block}.puffs-notice a{display:inline-block;margin-top:12px}.puffs-product-grid{gap:10px}.puffs-product .liquid-card-info{padding:10px}.puffs-product .liquid-card-info p{font-size:.73rem}.puffs-product .liquid-card-info h3{font-size:.96rem}.puffs-product .liquid-card-info .puffs-product-availability{font-size:.64rem}}
+@media(max-width:360px){.puffs-product-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.puffs-model-card,.puffs-brand-card{transition:none}}
