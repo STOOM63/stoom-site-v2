@@ -1,21 +1,29 @@
 [
-{
-   "titre": "CATVENGERS",
-  "categorie": "Nouveauté liquide",
-  "description": "Découvrez les e-liquides CATVENGERS en 100 ml, une gamme aux recettes intensément fruitées, fraîches et gourmandes, disponible en boutique.",
-  "image": "uploads/catvengersfinal.webp",
-  "lien": "catvengers.html",
-  "bouton": "Découvrir"
-},
   {
-  "titre": "TORNADOLIQ",
-  "categorie": "Nouveauté liquide",
-  "description": "Des liquides français en 50 ml, intensément fruités, sucrés et frais, dans un style inspiré des saveurs puff.",
-  "image": "uploads/tornadoliqfinal.webp",
-  "lien": "tornadoliq.html",
-  "bouton": "Découvrir"
-},
-   {
+    "titre": "JNR Lion King Plus",
+    "categorie": "Référence matériel",
+    "description": "Quatre références au catalogue JNR. Informations sur les modèles et les saveurs.",
+    "image": "uploads/puff-jnr-lion-king-plus-42k-cherry-peach-lemonade-jnr.webp",
+    "lien": "jnr.html?gamme=lion-king-plus#catalogue",
+    "bouton": "Consulter"
+  },
+  {
+    "titre": "CATVENGERS",
+    "categorie": "Nouveauté liquide",
+    "description": "Découvrez les e-liquides CATVENGERS en 100 ml, une gamme aux recettes intensément fruitées, fraîches et gourmandes, disponible en boutique.",
+    "image": "uploads/catvengersfinal.webp",
+    "lien": "catvengers.html",
+    "bouton": "Découvrir"
+  },
+  {
+    "titre": "TORNADOLIQ",
+    "categorie": "Nouveauté liquide",
+    "description": "Des liquides français en 50 ml, intensément fruités, sucrés et frais, dans un style inspiré des saveurs puff.",
+    "image": "uploads/tornadoliqfinal.webp",
+    "lien": "tornadoliq.html",
+    "bouton": "Découvrir"
+  },
+  {
     "titre": "Maître Vapotier",
     "categorie": "Nouveauté liquide",
     "description": "Des e-liquides français aux recettes fruitées, fraîches, gourmandes et classiques, à découvrir en boutique.",
@@ -39,7 +47,7 @@
     "lien": "materiel.html",
     "bouton": "Découvrir"
   },
-    {
+  {
     "titre": "Six Vape",
     "categorie": "Nouveauté liquide",
     "description": "Bienvenue dans l'univers SIX VAPE, une gamme inspirée des plus belles destinations de la côte de Miami.",
@@ -56,22 +64,14 @@
     "bouton": "Découvrir"
   },
   {
-    "titre": "JNR",
-    "categorie": "La Star du moment !",
-    "description": "La marque JNR propose une gamme de puffs rechargeables, conçues pour une utilisation facile",
-    "image": "uploads/jnrfinal.webp",
-    "lien": "jnr.html",
+    "titre": "Prestige",
+    "categorie": "Évasion fruitée",
+    "description": "Une invitation au voyage à travers des créations colorées, fraîches et généreuses, inspirées des plus belles associations fruitées.",
+    "image": "uploads/prestigefinal2.webp",
+    "lien": "prestige.html",
     "bouton": "Découvrir"
   },
   {
-  "titre": "Prestige",
-  "categorie": "Évasion fruitée",
-  "description": "Une invitation au voyage à travers des créations colorées, fraîches et généreuses, inspirées des plus belles associations fruitées.",
-  "image": "uploads/prestigefinal2.webp",
-  "lien": "prestige.html",
-  "bouton": "Découvrir"
-},
- {
     "titre": "La fabrique francaise",
     "categorie": "Nouveauté délicieusement gourmande",
     "description": "Retrouvez tous les grands classiques de la patisserie Francaise, à consommer sans modération.",

@@ -3791,13 +3791,14 @@ body[data-page="home"] main::after{
 </style>
 <style id="stoom-home-doors-style">
 body[data-page="home"] main .stoom-home-doors{padding:clamp(28px,4vw,60px) 0}
-.stoom-door-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.stoom-door-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .stoom-door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;overflow:hidden;border:1px solid #d9c7a64d;border-radius:8px;isolation:isolate;background:#0a1a24;color:#fff;transition:border-color .2s,transform .2s}
 .stoom-door>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .stoom-door::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#07141c12 5%,#07141c7d 42%,#07141cf5 79%,#07141c 100%)}
 .stoom-door:hover,.stoom-door:focus-visible{border-color:#d9c7a6;transform:translateY(-3px)}
 .stoom-door-copy{padding:24px 23px}.stoom-door-copy>span:first-child{color:#d9c7a6;font-weight:700;font-size:.67rem;letter-spacing:.11em;text-transform:uppercase}
 .stoom-door-copy h3{margin:8px 0;color:#fff;font-size:clamp(1.6rem,2.4vw,2.25rem);line-height:1.12;letter-spacing:-.04em;text-transform:none}.stoom-door-copy p{margin:0;color:#d0dde4;font-size:.86rem;line-height:1.55}.stoom-door-link{display:flex;justify-content:space-between;align-items:center;color:#e8d8ba;margin-top:18px;padding-top:12px;border-top:1px solid #d9c7a64a;font-size:.78rem;font-weight:700}.stoom-door-note{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:16px;font-size:.75rem;color:#c5d5de}.stoom-door-note a{color:#e8d8ba;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1100px){.stoom-door-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:980px){.stoom-door-grid{gap:12px}.stoom-door{min-height:270px}.stoom-door-copy{padding:18px 15px}}
 @media(max-width:640px){.stoom-door-grid{grid-template-columns:1fr;gap:14px}.stoom-door{min-height:235px}.stoom-door-copy{padding:20px}.stoom-door-note{line-height:1.6}}
 @media(prefers-reduced-motion:reduce){.stoom-door{transition:none}.stoom-door:hover{transform:none}}
@@ -4018,9 +4019,10 @@ STOOM Clermont-Ferrand · 109 B avenue Édouard Michelin · Produits de vapotage
     <div class="stoom-door-grid">
       <a class="stoom-door" href="liquides.html"><img src="uploads/flavourpowerheader.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>01 · Catalogue</span><h3>E-liquides</h3><p>Gammes, contenances et profils de saveurs.</p><span class="stoom-door-link">Consulter les gammes <span aria-hidden="true">→</span></span></div></a>
       <a class="stoom-door" id="materiel" href="materiel.html"><img src="uploads/materiel.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>02 · Équipement</span><h3>Matériel</h3><p>Pods, kits, résistances et accessoires.</p><span class="stoom-door-link">Consulter le matériel <span aria-hidden="true">→</span></span></div></a>
-      <a class="stoom-door" href="diy.html"><img src="uploads/diyambiance2.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>03 · Préparations</span><h3>DIY</h3><p>Bases, arômes, boosters et calculateur.</p><span class="stoom-door-link">Consulter le DIY <span aria-hidden="true">→</span></span></div></a>
+      <a class="stoom-door" href="puffs-rechargeables.html"><img src="uploads/backgroundjnr2.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>03 · Dispositifs</span><h3>Puffs rechargeables</h3><p>Marques et références.</p><span class="stoom-door-link">Consulter le catalogue <span aria-hidden="true">→</span></span></div></a>
+      <a class="stoom-door" href="diy.html"><img src="uploads/diyambiance2.webp" alt="" loading="lazy" decoding="async" width="800" height="450"><div class="stoom-door-copy"><span>04 · Préparations</span><h3>DIY</h3><p>Bases, arômes, boosters et calculateur.</p><span class="stoom-door-link">Consulter le DIY <span aria-hidden="true">→</span></span></div></a>
     </div>
-    <div class="stoom-door-note"><span>Autres références : <a href="jnr.html">JNR – appareils rechargeables</a></span><span>Catalogue informatif · Produits réservés aux majeurs · Pas de vente en ligne</span></div>
+    <div class="stoom-door-note"><span>Catalogue par famille de matériel</span><span>Catalogue informatif · Produits réservés aux majeurs · Pas de vente en ligne</span></div>
   </div>
 </section>
 
@@ -4205,6 +4207,7 @@ async function loadJson(path,fallback){
 }
 
 const fallbackNews = [
+  {"titre":"JNR Lion King Plus","categorie":"Référence matériel","description":"Quatre références au catalogue JNR. Informations sur les modèles et les saveurs.","image":"uploads/puff-jnr-lion-king-plus-42k-cherry-peach-lemonade-jnr.webp","lien":"jnr.html?gamme=lion-king-plus#catalogue","bouton":"Consulter"},
   {
     "titre":"Vape City",
     "categorie":"Nouveauté liquide",
@@ -4224,7 +4227,7 @@ const fallbackNews = [
 ];
 
 async function initHome(){
-  const news = await loadJson('data/home/nouveautes.json?v=120', fallbackNews);
+  const news = await loadJson('data/home/nouveautes.json?v=20261211-jnr', fallbackNews);
   if(window.STOOMNews) window.STOOMNews.mount(news);
 }
 initHome();

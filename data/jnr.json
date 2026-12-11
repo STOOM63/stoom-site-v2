@@ -1,11 +1,44 @@
 [
   {
+    "nom": "Cerise Pêche Limonade",
+    "saveurs": "Cerise, Pêche, Limonade",
+    "description": "Référence Lion King Plus — Cerise, Pêche, Limonade.",
+    "image": "uploads/puff-jnr-lion-king-plus-42k-cherry-peach-lemonade-jnr.webp",
+    "format": "JNR Lion King Plus",
+    "gamme": "lion-king-plus"
+  },
+  {
+    "nom": "Pomme Verte Pêche",
+    "saveurs": "Pomme verte, Pêche",
+    "description": "Référence Lion King Plus — Pomme verte, Pêche.",
+    "image": "uploads/puff-jnr-lion-king-plus-42k-green-apple-peach-jnr.webp",
+    "format": "JNR Lion King Plus",
+    "gamme": "lion-king-plus"
+  },
+  {
+    "nom": "Pêche Mangue Ananas",
+    "saveurs": "Pêche, Mangue, Ananas",
+    "description": "Référence Lion King Plus — Pêche, Mangue, Ananas.",
+    "image": "uploads/puff-jnr-lion-king-plus-42k-peach-mango-pineapple-jnr.webp",
+    "format": "JNR Lion King Plus",
+    "gamme": "lion-king-plus"
+  },
+  {
+    "nom": "Fraise Framboise Glacée",
+    "saveurs": "Fraise, Framboise, Fraîcheur",
+    "description": "Référence Lion King Plus — Fraise, Framboise, Fraîcheur.",
+    "image": "uploads/puff-jnr-lion-king-plus-42k-strawberry-raspberry-ice-jnr.webp",
+    "format": "JNR Lion King Plus",
+    "gamme": "lion-king-plus"
+  },
+  {
     "nom": "Myrtille Framboise Acidulée",
     "saveurs": "Myrtille, Framboise acidulée",
     "description": "Une recette fruitée associant la douceur de la myrtille à une framboise délicatement acidulée.",
     "image": "uploads/jnr_blueberrysourraspberry_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Mûre Framboise",
@@ -13,7 +46,8 @@
     "description": "Une combinaison intense de mûre sauvage et de framboise gourmande.",
     "image": "uploads/jnrblackberryraspberry_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Fruits Rouges Pêche",
@@ -21,7 +55,8 @@
     "description": "Une alliance fruitée mêlant des fruits rouges généreux à une pêche juteuse.",
     "image": "uploads/jnrberrypeach_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Fruit du Dragon Noir Glacé",
@@ -29,7 +64,8 @@
     "description": "Une saveur exotique de fruit du dragon relevée par une fraîcheur intense.",
     "image": "uploads/jnrblackdragonice_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Myrtille Grenade Glacée",
@@ -37,7 +73,8 @@
     "description": "Une recette équilibrée associant myrtille, grenade et sensation glacée.",
     "image": "uploads/jnrblueberrypomegranateice_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Myrtille Framboise Cerise",
@@ -45,7 +82,8 @@
     "description": "Un mélange fruité réunissant myrtille, framboise et cerise gourmande.",
     "image": "uploads/jnrblueberryraspberrycherry_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Cerise Glacée",
@@ -53,7 +91,8 @@
     "description": "Une saveur de cerise intense accompagnée d'une fraîcheur rafraîchissante.",
     "image": "uploads/jnrcherryice_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Cerise Pastèque Glacée",
@@ -61,7 +100,8 @@
     "description": "Une association originale entre cerise gourmande et pastèque fraîche.",
     "image": "uploads/jnrcherrywatermelonfreeze_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Mangue Fruit de la Passion",
@@ -69,7 +109,8 @@
     "description": "Une recette exotique mêlant mangue sucrée et fruit de la passion.",
     "image": "uploads/jnrmangopassionfruit_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Mélange de Fruits Rouges",
@@ -77,7 +118,8 @@
     "description": "Une explosion de fruits rouges dans une recette riche et équilibrée.",
     "image": "uploads/jnrmixedberry_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Fraise Kiwi",
@@ -85,7 +127,8 @@
     "description": "Une combinaison incontournable entre la douceur de la fraise et le kiwi.",
     "image": "uploads/jnrstrawberrykiwi_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Fraise Pastèque Glacée",
@@ -93,7 +136,8 @@
     "description": "Une recette estivale associant fraise, pastèque et fraîcheur.",
     "image": "uploads/jnrstrawberrywatermelonice_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Pastèque Bubble Gum",
@@ -101,7 +145,8 @@
     "description": "Une saveur originale mêlant la fraîcheur de la pastèque aux notes de bubble gum.",
     "image": "uploads/jnrwatermelonbubblegum_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Pastèque Glacée",
@@ -109,7 +154,8 @@
     "description": "Une saveur de pastèque fraîche accompagnée d'une sensation glacée.",
     "image": "uploads/jnrwatermelonice_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   },
   {
     "nom": "Pastèque Pêche Mangue",
@@ -117,6 +163,7 @@
     "description": "Une combinaison tropicale associant pastèque, pêche juteuse et mangue exotique.",
     "image": "uploads/jnrwatermelonpeachmango_1.webp",
     "format": "JNR Falcon Gem 28000",
-    "nicotine": "20mg"
+    "nicotine": "20mg",
+    "gamme": "falcon-gem"
   }
 ]

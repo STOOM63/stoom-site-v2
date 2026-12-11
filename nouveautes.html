@@ -100,7 +100,7 @@
     const list = document.getElementById('newsGrid');
 
     try{
-      const response = await fetch('data/home/nouveautes.json?v=99');
+      const response = await fetch('data/home/nouveautes.json?v=20261211-jnr');
       const news = await response.json();
 
       if(!Array.isArray(news) || news.length === 0){

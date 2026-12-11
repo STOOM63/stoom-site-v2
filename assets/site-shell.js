@@ -920,6 +920,7 @@
               <li><a href="index.html">Accueil</a></li>
         <li><a href="liquides.html">E-liquides</a></li>
               <li><a href="materiel.html">Matériel</a></li>
+              <li><a href="puffs-rechargeables.html">Puffs rechargeables</a></li>
               <li><a href="diy.html">DIY</a></li>
               <li><a href="economies.html">Économies</a></li>
               

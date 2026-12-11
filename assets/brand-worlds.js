@@ -6,7 +6,7 @@
   var approved=["origins","flavourpower","maitrevapotier","jnr","tornadoliq","catvengers","alkimiya","biggybear","vapecity","leperfectmatch","petitnuage","powerjuice","sixvape","fighterfuel","peps","vapeoflegend","prestige","liquideo","mexicancartel","shojo","cebueno","fruityfuel","lafabriquefrancaise","neonlabs"];
   var key=main.getAttribute("data-universe");
   if(approved.indexOf(key)===-1)return;
-  var imageURL=new URL("uploads/"+key+"-background.webp",document.baseURI).href;
+  var imageURL=new URL(main.getAttribute("data-world-src") || "uploads/"+key+"-background.webp",document.baseURI).href;
   var image=new Image();
   image.onload=function(){
     if(!image.naturalWidth||!image.naturalHeight)return;
