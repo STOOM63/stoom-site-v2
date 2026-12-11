@@ -882,7 +882,8 @@
             <ul class="stoom-footer-list">
               <li><a href="https://www.instagram.com/stoomclermontferrand/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
               <li><a href="https://www.google.com/search?q=STOOM+Cigarettes+%C3%A9lectronique+Clermont-Ferrand+avis" target="_blank" rel="noopener noreferrer">Avis Google</a></li>
-              <li><a href="contact.html">Itinéraire &amp; horaires</a></li>
+              <li><a href="contact.html#trajet">Bus, tram &amp; itinéraire</a></li>
+              <li><a href="contact.html#agglomeration">Accès depuis l’agglomération</a></li>
             </ul>
           </div>
 

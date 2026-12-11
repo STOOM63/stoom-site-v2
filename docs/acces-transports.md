@@ -1,0 +1,62 @@
+# Accès depuis l’agglomération et transports
+
+Mise à jour : 11 décembre 2026.
+
+## Fonction disponible
+
+La page `contact.html#trajet` propose un formulaire HTML GET vers l’URL officielle Google Maps Directions. La destination est fixée à « STOOM, 109 B avenue Édouard Michelin, 63100 Clermont-Ferrand ». Le visiteur choisit son départ et le mode de déplacement. Le mode initial est `transit` (bus et tram).
+
+Le résultat est affiché par Google Maps, dans un nouvel onglet ou dans l’application. Le site STOOM ne calcule pas lui-même les horaires, les lignes ou les correspondances. La date et l’heure se règlent chez Google Maps. Des liens vers T2C et ses informations trafic sont proposés si le résultat est indisponible ou pour consulter le réseau officiel.
+
+Le formulaire fonctionne sans JavaScript. `assets/access.js` ajoute la validation, les raccourcis de communes et l’actualisation du mode pour le lien de départ depuis la position de l’utilisateur. Aucun géocodage, aucune géolocalisation et aucun stockage d’adresse ne sont effectués par ce module. Le navigateur transmet l’adresse à Google seulement à l’envoi du formulaire. Aucune clé API ou abonnement n’est nécessaire pour ces URL.
+
+La page `contact.html#agglomeration` regroupe les vingt communes de Clermont Auvergne Métropole autres que Clermont-Ferrand. Ces liens préremplissent la commune de départ ; le visiteur peut préciser sa rue. Ils ne représentent ni des implantations supplémentaires de STOOM ni des zones de livraison.
+
+## Évolution : résultats Oùra intégrés dans la page
+
+Le widget officiel Oùra permet de saisir une origine et d’afficher les résultats directement dans un site tiers. Sa FAQ impose une validation du domaine par le Service Clients Oùra, avec une réponse annoncée sous trois jours ouvrés. Aucune demande n’a été envoyée et aucun script Oùra n’est chargé par le site à cette étape.
+
+Demande préparée et autorisée par Monsieur BLANC le 11 décembre 2026 ; l’envoi reste à effectuer après la vérification humaine affichée par le formulaire Oùra :
+
+- Intitulé du site : STOOM — Informations pratiques et itinéraires d’accès.
+- Courriel : contactstoom63@gmail.com.
+- Type : Recherche d’itinéraires.
+- Domaines : stoom.fr et www.stoom.fr.
+- Origine : libre, renseignée par le visiteur.
+- Destination : 109 Avenue Édouard Michelin, Clermont Ferrand (63100), suggestion du configurateur officiel.
+- Affichage souhaité : résultats dans le widget.
+
+Le configurateur reconnaît le numéro 109, aux coordonnées 45.780196, 3.114895. Il ne distingue pas la porte du local 109 B : cette précision doit rester visible dans la page. Les coordonnées ne sont pas une mesure de l’entrée de la boutique.
+
+Exemple produit par le configurateur officiel, à conserver inactif jusqu’à la validation :
+
+```html
+<div
+  data-is-widget
+  data-domain="sim.oura.com"
+  data-widget-type="trip-planner"
+  data-locale="fr"
+  data-ti="ADDRESS|45.780196,3.114895"
+  data-tv="109 Avenue Édouard Michelin, Clermont Ferrand (63100)"
+  data-tlat="45.780196"
+  data-tlon="3.114895"
+></div>
+<script src="https://sim.oura.com/widget/v1/installer.js"></script>
+```
+
+Après validation : suivre la documentation réellement remise par Oùra, charger le module à la demande du visiteur avec une information sur le fournisseur, adapter la notice de confidentialité et conserver le formulaire Google Maps comme solution de secours. Vérifier le résultat en mobile et en bureau sur le domaine autorisé. Aucun tarif n’est affiché dans les pages consultées : vérifier les conditions remises avant de prendre un engagement payant.
+
+## Données ouvertes T2C
+
+Les horaires théoriques GTFS et mises à jour GTFS-RT sont publics. Ce ne sont pas une API de calcul porte à porte prête à intégrer : un calculateur autonome nécessiterait aussi du géocodage, un moteur de correspondances, des cheminements à pied et la maintenance des données. Aucun numéro de ligne ou horaire n’est déduit manuellement dans le formulaire livré.
+
+## Sources officielles
+
+- Google Maps URLs : https://developers.google.com/maps/documentation/urls/get-started
+- Réseau T2C : https://www.t2c.fr/
+- Infos trafic T2C : https://www.t2c.fr/se-deplacer/infos-trafic
+- Données T2C : https://transport.data.gouv.fr/datasets/syndicat-mixte-des-transports-en-commun-de-lagglomeration-clermontoise-smtc-ac-reseau-t2c-gtfs-gtfs-rt
+- Démonstration Oùra : https://sim.oura.com/fr/cobranding/demo/trip-planner
+- Demande de widget Oùra : https://sim.oura.com/fr/cobranding
+- Condition de validation et limite du temps réel : https://www.oura.com/foire-aux-questions/faq-recherche-ditineraires/
+- Communes de la métropole : https://www.clermontmetropole.eu/fr/ma-metropole/le-territoire/les-21-communes-membres/
