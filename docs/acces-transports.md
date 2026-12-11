@@ -14,11 +14,11 @@ La page `contact.html#agglomeration` regroupe les vingt communes de Clermont Auv
 
 ## Évolution : résultats Oùra intégrés dans la page
 
-Le widget officiel Oùra permet de saisir une origine et d’afficher les résultats directement dans un site tiers. Sa FAQ impose une validation du domaine par le Service Clients Oùra, avec une réponse annoncée sous trois jours ouvrés. Aucune demande n’a été envoyée et aucun script Oùra n’est chargé par le site à cette étape.
+Le widget officiel Oùra permet de saisir une origine et d’afficher les résultats directement dans un site tiers. Sa FAQ impose une validation du domaine par le Service Clients Oùra, avec une réponse annoncée sous trois jours ouvrés. La demande a été envoyée le 11 décembre 2026 ; aucun script Oùra n’est chargé par le site dans l’attente de leur activation.
 
-Demande préparée et autorisée par Monsieur BLANC le 11 décembre 2026 ; l’envoi reste à effectuer après la vérification humaine affichée par le formulaire Oùra :
+Demande autorisée par Monsieur BLANC, puis envoyée le 11 décembre 2026. Le formulaire officiel a affiché « La demande a bien été envoyée ! » et précise qu’une activation de leur part reste nécessaire. La vérification humaine initialement affichée avait disparu à la reprise du formulaire ; aucune résolution de CAPTCHA n’a été effectuée. Paramètres soumis :
 
-- Intitulé du site : STOOM — Informations pratiques et itinéraires d’accès.
+- Intitulé du site : STOOM Clermont-Ferrand — stoom.fr.
 - Courriel : contactstoom63@gmail.com.
 - Type : Recherche d’itinéraires.
 - Domaines : stoom.fr et www.stoom.fr.
@@ -45,6 +45,10 @@ Exemple produit par le configurateur officiel, à conserver inactif jusqu’à l
 ```
 
 Après validation : suivre la documentation réellement remise par Oùra, charger le module à la demande du visiteur avec une information sur le fournisseur, adapter la notice de confidentialité et conserver le formulaire Google Maps comme solution de secours. Vérifier le résultat en mobile et en bureau sur le domaine autorisé. Aucun tarif n’est affiché dans les pages consultées : vérifier les conditions remises avant de prendre un engagement payant.
+
+## Vérification de la version publiée
+
+La page d’accès a été contrôlée dans un navigateur : préremplissage d’une commune, saisie d’une adresse et envoi de l’URL Google Maps avec origine, destination fixe et mode transit. Google a ensuite demandé une vérification humaine dans le navigateur distant : aucun horaire ni trajet final n’a donc été validé dans ce test. L’affichage de la page et du formulaire a été vérifié sur ordinateur ; aucun résultat de mesure mobile n’est revendiqué.
 
 ## Données ouvertes T2C
 

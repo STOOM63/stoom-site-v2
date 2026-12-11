@@ -54,6 +54,10 @@ Ces changements peuvent orienter l'analyse d'une baisse, mais ils ne permettent 
 
 Les mesures réelles de Core Web Vitals et les classements Google ne sont pas disponibles dans cet audit. Les contrôles de code ne doivent pas être présentés comme une mesure de performance mobile.
 
+## Publication et contrôle en ligne
+
+Les corrections ont été publiées dans le commit `255f3559fe3cf218a4ce5acc47cc7ac00e42d10c`. Le déploiement GitHub Pages a terminé avec succès. L’accueil public a été ouvert dans le navigateur : nouveau H1, description et canonical présents, récit et composition visuelle conservés. Aucun débordement horizontal constaté au format ordinateur de 1 348 px de large. Ce contrôle ne remplace pas un test sur téléphone ni les rapports Search Console.
+
 ## Ce qu'il reste à mesurer dans Google Search Console
 
 1. Inspection de `https://stoom.fr/` : état d'indexation, dernière exploration, canonical sélectionnée par Google et rendu de la page.
