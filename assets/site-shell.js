@@ -1442,14 +1442,22 @@
   }
 
   function initPuffsNav() {
+    var isPuffs = /(?:^|\/)(?:puffs|jnr|jnr-lion-king)\.html$/.test(location.pathname);
     document.querySelectorAll("header nav.menu, header nav.mobile-menu ul").forEach(function(nav){
-      if(nav.querySelector('a[href="puffs.html"]'))return;
       var anchor=nav.querySelector('a[href="materiel.html"]');
       if(!anchor)return;
-      var link=document.createElement("a");link.href="puffs.html";link.textContent="Puffs rechargeables";
-      if(/(?:^|\/)(?:puffs|jnr|jnr-lion-king)\.html$/.test(location.pathname)){link.classList.add("active");anchor.classList.remove("active");anchor.removeAttribute("aria-current");}
-      var item=anchor.closest("li");
-      if(item){var li=document.createElement("li");li.appendChild(link);item.after(li);}else anchor.after(link);
+      var link=nav.querySelector('a[href="puffs.html"]');
+      if(!link){
+        link=document.createElement("a");link.href="puffs.html";link.textContent="Puffs rechargeables";
+        var item=anchor.closest("li");
+        if(item){var li=document.createElement("li");li.appendChild(link);item.after(li);}else anchor.after(link);
+      }
+      if(isPuffs){
+        link.classList.add("active");
+        if(/(?:^|\/)puffs\.html$/.test(location.pathname))link.setAttribute("aria-current","page");
+        else link.setAttribute("aria-current","location");
+        anchor.classList.remove("active");anchor.removeAttribute("aria-current");
+      }
     });
   }
   function boot() {
