@@ -38,5 +38,13 @@
     "format": "50ml",
     "nicotine": "0mg",
     "image": "uploads/vapoff-50ml.webp"
+  },
+  {
+    "nom": "Vap & Jenny – Cookie Dough",
+    "saveurs": "Pâte à cookie",
+    "description": "E-liquide saveur pâte à cookie.",
+    "format": "50ml",
+    "nicotine": "0mg",
+    "image": "uploads/vape-jenny-cebueno-50ml.webp"
   }
 ]
