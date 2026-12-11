@@ -1,0 +1,34 @@
+[
+  {
+    "nom": "Cherry Peach Lemonade",
+    "saveurs": "Cerise, pêche, limonade",
+    "description": "Deux flacons de 10 ml indiqués sur le visuel.",
+    "image": "uploads/puff-jnr-lion-king-plus-42k-cherry-peach-lemonade-jnr.webp",
+    "format": "JNR Lion King Plus 42K",
+    "nicotine": "20 mg/ml"
+  },
+  {
+    "nom": "Green Apple Peach",
+    "saveurs": "Pomme verte, pêche",
+    "description": "Deux flacons de 10 ml indiqués sur le visuel.",
+    "image": "uploads/puff-jnr-lion-king-plus-42k-green-apple-peach-jnr.webp",
+    "format": "JNR Lion King Plus 42K",
+    "nicotine": "20 mg/ml"
+  },
+  {
+    "nom": "Peach Mango Pineapple",
+    "saveurs": "Pêche, mangue, ananas",
+    "description": "Deux flacons de 10 ml indiqués sur le visuel.",
+    "image": "uploads/puff-jnr-lion-king-plus-42k-peach-mango-pineapple-jnr.webp",
+    "format": "JNR Lion King Plus 42K",
+    "nicotine": "20 mg/ml"
+  },
+  {
+    "nom": "Strawberry Raspberry Ice",
+    "saveurs": "Fraise, framboise, fraîcheur",
+    "description": "Deux flacons de 10 ml indiqués sur le visuel.",
+    "image": "uploads/puff-jnr-lion-king-plus-42k-strawberry-raspberry-ice-jnr.webp",
+    "format": "JNR Lion King Plus 42K",
+    "nicotine": "20 mg/ml"
+  }
+]
