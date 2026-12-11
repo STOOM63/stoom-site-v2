@@ -81,9 +81,8 @@
       const bounds = origin.getBoundingClientRect();
       const visible = bounds.top >= 110 && bounds.bottom <= window.innerHeight - 80;
       if (!visible) {
-        const section = document.getElementById("trajet") || form;
         const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        section.scrollIntoView({ block: "start", behavior: reducedMotion ? "instant" : "smooth" });
+        origin.scrollIntoView({ block: "center", behavior: reducedMotion ? "instant" : "smooth" });
       }
       origin.focus({ preventScroll: true });
     });

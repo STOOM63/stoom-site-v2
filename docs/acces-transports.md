@@ -56,6 +56,10 @@ Après validation : vérifier le résultat en mobile et en bureau sur le domaine
 
 La page d’accès a été contrôlée dans un navigateur : préremplissage d’une commune, saisie d’une adresse et envoi de l’URL Google Maps avec origine, destination fixe et mode transit. Google a ensuite demandé une vérification humaine dans le navigateur distant : aucun horaire ni trajet final n’a donc été validé dans ce test. L’affichage de la page et du formulaire a été vérifié sur ordinateur ; aucun résultat de mesure mobile n’est revendiqué.
 
+Le 11 décembre 2026, l’aperçu Oùra a été publié puis testé sur le véritable domaine stoom.fr. Avant le clic, aucun script ni conteneur fournisseur n’était chargé. Après le clic, le formulaire natif affichait bien le départ libre, la destination préremplie, la date et les options de trajet. Cependant, la recherche de « Place de Jaude Clermont-Ferrand », puis un unique nouvel essai après rechargement avec « Jaude », ont affiché : « Impossible de charger les suggestions pour votre recherche, veuillez réessayer. » Aucun trajet complet n’a pu être validé.
+
+L’indicateur public reste donc à `false` ; les visiteurs disposent du formulaire Google Maps existant. L’erreur constatée ne permet pas à elle seule d’attribuer la cause à une activation manquante du domaine. La validation Oùra reste à confirmer conformément à sa FAQ. À réception de cette confirmation, reprendre le test d’une adresse et d’un trajet complet avant l’activation publique. Le raccourci d’une commune fait désormais défiler le champ de départ Google Maps lui-même, afin qu’il reste visible même si le calculateur Oùra occupe de la hauteur dans l’aperçu.
+
 ## Données ouvertes T2C
 
 Les horaires théoriques GTFS et mises à jour GTFS-RT sont publics. Ce ne sont pas une API de calcul porte à porte prête à intégrer : un calculateur autonome nécessiterait aussi du géocodage, un moteur de correspondances, des cheminements à pied et la maintenance des données. Aucun numéro de ligne ou horaire n’est déduit manuellement dans le formulaire livré.
