@@ -25,6 +25,7 @@ body[data-page="contact"] main .container {
 }
 
 .stoom-visit-copy,
+.stoom-visit-side,
 .stoom-journey-tools,
 .stoom-map-column {
   min-width: 0;
@@ -113,6 +114,59 @@ body[data-page="contact"] main .container {
   line-height: 1.6;
 }
 
+.stoom-transit-booking {
+  margin: 26px 0 0;
+  padding: 23px 0 0;
+  border-top: 1px solid #c3d8e12e;
+  background: transparent;
+}
+
+.stoom-transit-booking h2 {
+  margin: 0 0 12px;
+  color: #f3f5f5;
+  font: 650 1.18rem/1.4 Montserrat, Arial, sans-serif;
+  letter-spacing: -.015em;
+}
+
+.stoom-transit-booking > p {
+  margin: 0 0 20px;
+  color: #c4cfd4;
+  font-size: .88rem;
+  line-height: 1.65;
+}
+
+.stoom-transit-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 12px;
+}
+
+.stoom-transit-booking .stoom-transit-submit {
+  min-height: 50px;
+  color: #d9c7a6;
+  background: transparent;
+  border-color: #d9c7a680;
+}
+
+.stoom-transit-booking .stoom-transit-submit:hover {
+  color: #152028;
+  background: #d9c7a6;
+}
+
+.stoom-transit-notice {
+  margin: 12px 0 0;
+  color: #a9bac4;
+  font-size: .74rem;
+  line-height: 1.6;
+}
+
+.stoom-transit-notice a {
+  color: #c4dbe4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .stoom-visit-hours {
   max-width: 400px;
   padding-top: 23px;
@@ -190,6 +244,14 @@ body[data-page="contact"] main .container {
   aspect-ratio: 1.15;
   object-fit: cover;
   object-position: right center;
+}
+
+.stoom-visit-side .stoom-visit-photo img {
+  aspect-ratio: 1.5;
+}
+
+.stoom-visit-side .stoom-visit-hours {
+  max-width: none;
 }
 
 .stoom-journey {
@@ -559,7 +621,8 @@ body[data-page="contact"] main :is(a, button, input, select, summary):focus-visi
     margin-top: 4px;
   }
 
-  .stoom-access-fields {
+  .stoom-access-fields,
+  .stoom-transit-entry {
     grid-template-columns: minmax(0, 1fr);
   }
 

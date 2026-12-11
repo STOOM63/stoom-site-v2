@@ -1405,7 +1405,7 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
 @media(prefers-reduced-motion:reduce){body main *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
   <link rel="stylesheet" href="assets/header-desktop.css?v=2" media="(min-width:981px)">
-  <link rel="stylesheet" href="assets/access.css?v=20261211-visit-v1">
+  <link rel="stylesheet" href="assets/access.css?v=20261211-transit-visible-v1">
 </head>
 
 <body data-page="contact">
@@ -1479,6 +1479,29 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
             <a class="stoom-call-link" href="tel:0473273394" aria-label="Appeler STOOM au 04 73 27 33 94">04 73 27 33 94</a>
           </div>
           <p class="stoom-route-hint">Depuis votre position, avec Google Maps.</p>
+          <section class="stoom-transit-booking" id="bus-tram" aria-labelledby="stoom-transit-title">
+            <h2 id="stoom-transit-title">Venir en bus ou en tram</h2>
+            <p id="stoom-transit-intro">Vous souhaitez venir nous voir en bus ou en tram ? Saisissez votre adresse pour trouver votre trajet jusqu’à la boutique.</p>
+            <form id="stoom-transit-form" action="https://www.google.com/maps/dir/" method="get" target="_blank" rel="noopener noreferrer" accept-charset="UTF-8" aria-describedby="stoom-transit-notice">
+              <input type="hidden" name="api" value="1">
+              <input type="hidden" name="destination" value="STOOM, 109 B avenue Édouard Michelin, 63100 Clermont-Ferrand">
+              <input type="hidden" name="travelmode" value="transit">
+              <div class="stoom-transit-entry">
+                <div class="stoom-access-field">
+                  <label for="stoom-transit-origin">Votre adresse de départ</label>
+                  <input id="stoom-transit-origin" type="text" name="origin" placeholder="Votre rue et votre commune" required minlength="3" maxlength="180" pattern=".*\S.*" autocomplete="off" enterkeyhint="go">
+                </div>
+                <button type="submit" class="stoom-access-submit stoom-transit-submit">Voir mon trajet <span aria-hidden="true">↗</span></button>
+              </div>
+              <p id="stoom-transit-notice" class="stoom-transit-notice">Lignes, arrêts et correspondances proposés dans Google Maps. <a href="politique-confidentialite.html">Confidentialité</a></p>
+            </form>
+          </section>
+
+        </div>
+        <div class="stoom-visit-side">
+          <figure class="stoom-visit-photo">
+            <img src="uploads/boutique-interieur.webp" alt="L’intérieur de la boutique STOOM à Clermont-Ferrand" fetchpriority="high" decoding="async" width="1843" height="853">
+          </figure>
           <div class="stoom-visit-hours">
             <h2>Horaires <span>sans coupure</span></h2>
             <dl>
@@ -1488,9 +1511,6 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
           </div>
           <a class="stoom-visit-email" href="mailto:contactstoom63@gmail.com">contactstoom63@gmail.com</a>
         </div>
-        <figure class="stoom-visit-photo">
-          <img src="uploads/boutique-interieur.webp" alt="L’intérieur de la boutique STOOM à Clermont-Ferrand" fetchpriority="high" decoding="async" width="1843" height="853">
-        </figure>
       </div>
     </section>
 

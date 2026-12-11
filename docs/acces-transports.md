@@ -8,6 +8,8 @@ Le bouton « Itinéraire en voiture », en haut de `contact.html`, et les bouton
 
 La page `contact.html#trajet` propose aussi un formulaire HTML GET sous « Partir d’une autre adresse ». Le visiteur choisit son départ et le mode de déplacement. À la demande d’Arnaud, le mode initial est `driving` (voiture) ; bus/tram et marche restent disponibles.
 
+Le bloc `contact.html#bus-tram` est visible en permanence, directement après le bouton voiture. Il comporte une courte invitation et un formulaire natif indépendant : départ saisi par le visiteur, destination STOOM fixe et `travelmode=transit`. Il n’est placé dans aucun volet dépliable. Son bouton ouvre les résultats dans Google Maps ; le texte le précise et n’annonce pas un résultat Oùra intégré. Le bouton voiture et le formulaire général gardent leur réglage `driving`. La validation de ce nouveau champ est native (`required`, longueur, au moins un caractère non blanc), y compris sans JavaScript.
+
 Le résultat est affiché par Google Maps, dans un nouvel onglet ou dans l’application. Le site STOOM ne calcule pas lui-même les horaires, les lignes ou les correspondances. La date et l’heure se règlent chez Google Maps. Des liens vers T2C et ses informations trafic sont proposés si le résultat est indisponible ou pour consulter le réseau officiel.
 
 Le formulaire et les liens de navigation fonctionnent sans JavaScript. `assets/access.js` ajoute la validation et les raccourcis de communes. Aucun géocodage, aucune géolocalisation et aucun stockage d’adresse ne sont effectués par ce module. Le navigateur transmet l’adresse saisie à Google seulement à l’envoi du formulaire. Aucune clé API ou abonnement n’est nécessaire pour ces URL.
