@@ -45,7 +45,7 @@
       "marque": "Flavour Power",
       "gamme": "Le Perfect Match",
       "fichier": "data/perfectmatch.json",
-      "page": "perfectmatch.html",
+      "page": "leperfectmatch.html",
       "profils": [
         "fruité",
         "auvergnat"

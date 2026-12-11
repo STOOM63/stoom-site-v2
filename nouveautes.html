@@ -7,6 +7,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nouveautés STOOM Clermont-Ferrand</title>
+  <link rel="canonical" href="https://stoom.fr/nouveautes.html">
   <meta name="description" content="Arrivages, nouveautés et retours en stock chez STOOM Clermont-Ferrand.">
   <meta name="theme-color" content="#06131d">
 <link rel="stylesheet" href="assets/style.css">
@@ -38,7 +39,7 @@
 
 <body data-page="news">
 <div class="top">
-  STOOM Clermont-Ferrand · 109 avenue Édouard Michelin · Produits de vapotage réservés aux majeurs · Pas de vente en ligne
+  STOOM Clermont-Ferrand · 109 B avenue Édouard Michelin · Produits de vapotage réservés aux majeurs · Pas de vente en ligne
 </div>
 
 <header>
@@ -54,14 +55,14 @@
       
       <a href="debuter.html">Débuter</a>
       <a href="contact.html">Contact</a>
-      <a class="cta" href="https://www.google.com/maps/search/?api=1&query=109%20avenue%20Edouard%20Michelin%2063100%20Clermont-Ferrand" target="_blank" rel="noopener">Itinéraire</a>
+      <a class="cta" href="https://www.google.com/maps/search/?api=1&query=109%20B%20avenue%20Edouard%20Michelin%2063100%20Clermont-Ferrand" target="_blank" rel="noopener">Itinéraire</a>
     </nav>
   </div>
 </header>
 
 <div class="mobile-actions">
   <a href="tel:0473273394">Appeler</a>
-  <a href="https://www.google.com/maps/search/?api=1&query=109%20avenue%20Edouard%20Michelin%2063100%20Clermont-Ferrand" target="_blank" rel="noopener">Itinéraire</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=109%20B%20avenue%20Edouard%20Michelin%2063100%20Clermont-Ferrand" target="_blank" rel="noopener">Itinéraire</a>
   <a href="https://www.instagram.com/stoomclermontferrand/" target="_blank" rel="noopener">Instagram</a>
 </div>
 
@@ -99,7 +100,7 @@
     const list = document.getElementById('newsGrid');
 
     try{
-      onst response = await fetch('data/home/nouveautes.json?v=99');
+      const response = await fetch('data/home/nouveautes.json?v=99');
       const news = await response.json();
 
       if(!Array.isArray(news) || news.length === 0){
