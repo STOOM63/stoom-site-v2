@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "mise_a_jour": "2026-06-20",
+  "mise_a_jour": "2026-12-11",
   "identite": {
     "nom": "Assistant STOOM",
     "role": "compagnon vendeur-technicien de STOOM Clermont-Ferrand",
@@ -17,8 +17,9 @@
     "telephone": "0473273394",
     "adresse": "109 avenue Édouard Michelin, 63100 Clermont-Ferrand",
     "horaires": {
-      "lundi_vendredi": "8h30–19h",
-      "samedi": "9h–19h"
+      "lundi_vendredi": "9h–19h sans interruption",
+      "samedi": "9h–19h sans interruption",
+      "dimanche": "fermé"
     },
     "liens": {
       "catalogue": "index.html",

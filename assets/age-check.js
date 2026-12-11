@@ -3,7 +3,7 @@
     if(document.querySelector('script[data-stoom-site-shell="true"]')) return;
 
     const script = document.createElement("script");
-    script.src = "assets/site-shell.js?v=20261211-access-v1";
+    script.src = "assets/site-shell.js?v=20261211-hours-v1";
     script.defer = true;
     script.dataset.stoomSiteShell = "true";
     document.head.appendChild(script);

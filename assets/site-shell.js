@@ -75,6 +75,70 @@
     style.id = "stoom-site-shell-style";
     style.textContent = `
 
+      /* Une ligne discrète, commune à toutes les pages, pour les horaires du jour. */
+      .stoom-store-strip{
+        border-top:1px solid rgba(195,216,225,.12);
+        background:rgba(195,216,225,.035);
+        text-align:center;
+      }
+      header .stoom-store-status{
+        display:flex;
+        flex-wrap:wrap;
+        align-items:center;
+        justify-content:center;
+        gap:2px 12px;
+        width:fit-content;
+        max-width:calc(100% - 24px);
+        min-height:40px;
+        box-sizing:border-box;
+        margin:0 auto;
+        padding:7px 0;
+        color:#cfdae0;
+        font:400 .82rem/1.45 Montserrat,Arial,sans-serif;
+        letter-spacing:0;
+        text-decoration:none;
+        text-transform:none;
+      }
+      .stoom-store-label{
+        display:inline-flex;
+        align-items:center;
+        gap:8px;
+        white-space:nowrap;
+      }
+      .stoom-store-label strong{
+        color:#e4ecf0;
+        font:inherit;
+        font-weight:650;
+      }
+      .stoom-store-dot{
+        width:7px;
+        height:7px;
+        flex:0 0 7px;
+        border-radius:50%;
+        background:#a9bac4;
+      }
+      .stoom-store-status[data-state="open"] .stoom-store-dot{background:#91dcb0}
+      .stoom-store-status[data-state="open"] strong{color:#a7e4c1}
+      .stoom-store-status[data-state="closed"] .stoom-store-dot{background:#e2c697}
+      .stoom-store-status[data-state="closed"] strong{color:#ecd8b7}
+      .stoom-store-detail{white-space:nowrap}
+      .stoom-store-detail::before{
+        content:"·";
+        margin-right:12px;
+        color:#81949f;
+      }
+      header .stoom-store-status:hover{color:#fff}
+      header .stoom-store-status:hover .stoom-store-detail{text-decoration:underline;text-underline-offset:3px}
+      header .stoom-store-status:focus-visible{outline:2px solid #e2c697;outline-offset:3px;border-radius:3px}
+      @media(max-width:480px){
+        header .stoom-store-status{gap:1px 9px;font-size:.75rem}
+        .stoom-store-detail::before{margin-right:9px}
+      }
+      @media(max-width:350px){
+        header .stoom-store-status{column-gap:7px;font-size:.72rem}
+        .stoom-store-detail::before{margin-right:7px}
+      }
+
       /* STOOM : le même logo sur tous les en-têtes et le footer. */
       body a.logo.stoom-new-logo,
       body a.legal-logo.stoom-new-logo,
@@ -873,7 +937,7 @@
             <div class="stoom-footer-contact">
               <a href="tel:0473273394">04 73 27 33 94</a>
               <a href="mailto:contactstoom63@gmail.com">contactstoom63@gmail.com</a>
-              <a href="contact.html">Lun.–ven. 8h30–19h · Sam. 9h–19h</a>
+              <a href="contact.html#horaires">Lun.–sam. 9 h–19 h sans interruption · Dimanche fermé</a>
             </div>
           </div>
 
@@ -1351,8 +1415,31 @@
     sync();
   }
 
+  function initStoreHours() {
+    const header = document.querySelector("header");
+    if (!header || header.querySelector("[data-stoom-store-status]")) return;
+
+    const strip = document.createElement("div");
+    strip.className = "stoom-store-strip";
+    strip.innerHTML = `
+      <a class="stoom-store-status" data-stoom-store-status data-state="unknown" href="contact.html#horaires">
+        <span class="stoom-store-label"><span class="stoom-store-dot" aria-hidden="true"></span><strong data-store-status-label>Horaires boutique</strong></span>
+        <span class="stoom-store-detail" data-store-status-detail>Lun.–sam. 9 h–19 h</span>
+      </a>
+    `;
+    const mobileMenu = header.querySelector(".mobile-menu");
+    if (mobileMenu && mobileMenu.parentNode === header) header.insertBefore(strip, mobileMenu);
+    else header.appendChild(strip);
+
+    const script = document.createElement("script");
+    script.src = "assets/store-hours.js?v=20261211-hours-v1";
+    script.defer = true;
+    document.head.appendChild(script);
+  }
+
   function boot() {
     injectStyles();
+    initStoreHours();
     initBrandReflections();
     injectFooter();
     repairLegalHeaderLogo();

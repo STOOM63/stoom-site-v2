@@ -9,8 +9,9 @@ body[data-page="contact"] main .container {
 
 .stoom-visit,
 .stoom-journey,
-#agglomeration {
-  scroll-margin-top: 110px;
+#agglomeration,
+#horaires {
+  scroll-margin-top: 150px;
 }
 
 .stoom-visit {
@@ -596,8 +597,9 @@ body[data-page="contact"] main :is(a, button, input, select, summary):focus-visi
 
   .stoom-visit,
   .stoom-journey,
-  #agglomeration {
-    scroll-margin-top: 90px;
+  #agglomeration,
+  #horaires {
+    scroll-margin-top: 140px;
   }
 }
 
