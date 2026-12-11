@@ -1427,6 +1427,10 @@
         <span class="stoom-store-detail" data-store-status-detail>Lun.–sam. 9 h–19 h</span>
       </a>
     `;
+    strip.querySelector("a").addEventListener("click", function () {
+      const menuToggle = header.querySelector('.menu-toggle[aria-expanded="true"]');
+      if (menuToggle) menuToggle.click();
+    });
     const mobileMenu = header.querySelector(".mobile-menu");
     if (mobileMenu && mobileMenu.parentNode === header) header.insertBefore(strip, mobileMenu);
     else header.appendChild(strip);
