@@ -75,6 +75,36 @@
     style.id = "stoom-site-shell-style";
     style.textContent = `
 
+
+      /* Navigation mobile commune, indépendante des styles historiques. */
+      .stoom-unified-toggle,.stoom-unified-menu,.stoom-unified-backdrop{display:none!important}
+      @media(max-width:980px){
+        header.stoom-unified-header{position:sticky!important;top:0!important;z-index:1000!important;overflow:visible!important}
+        header.stoom-unified-header .stoom-unified-row{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;flex-wrap:nowrap!important;width:100%!important;box-sizing:border-box!important}
+        header.stoom-unified-header .menu,header.stoom-unified-header .legal-nav-links,header.stoom-unified-header .nav-cta,header.stoom-unified-header .menu-toggle,header.stoom-unified-header .mobile-menu{display:none!important}
+        .stoom-unified-toggle{display:inline-grid!important;place-content:center!important;gap:5px!important;width:44px!important;height:44px!important;flex:0 0 44px!important;padding:0!important;margin:0!important;border:1px solid #8eeaff5c!important;border-radius:13px!important;background:#8eeaff14!important;color:#8eeaff!important;cursor:pointer!important}
+        .stoom-unified-toggle span{display:block;width:20px;height:2px;background:currentColor;border-radius:999px;transition:transform .2s,opacity .2s}
+        .stoom-unified-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+        .stoom-unified-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+        .stoom-unified-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+        .stoom-unified-menu:not([hidden]){display:block!important;position:fixed!important;top:var(--stoom-menu-top,100px)!important;left:0!important;right:0!important;width:100%!important;max-height:calc(100vh - var(--stoom-menu-top,100px))!important;max-height:calc(100dvh - var(--stoom-menu-top,100px))!important;overflow-y:auto!important;overscroll-behavior:contain;z-index:1001!important;background:linear-gradient(180deg,#05121b,#081923)!important;border-bottom:1px solid #8eeaff38!important;box-shadow:0 24px 56px #0007!important;padding:16px 18px max(20px,env(safe-area-inset-bottom))!important;box-sizing:border-box!important;font-family:Montserrat,Arial,sans-serif!important}
+        .stoom-unified-menu *{box-sizing:border-box}
+        .stoom-unified-menu p{margin:0 0 11px!important;color:#8eeaff!important;font-size:10px!important;font-weight:800!important;letter-spacing:.11em!important;text-transform:uppercase!important}
+        .stoom-unified-menu ul{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;margin:0!important;padding:0!important;list-style:none!important}
+        .stoom-unified-menu li{margin:0!important;padding:0!important;min-width:0!important;list-style:none!important}
+        .stoom-unified-menu a{min-height:46px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;padding:9px 14px!important;margin:0!important;text-decoration:none!important;color:#e7f8ff!important;border:1px solid #8eeaff2e!important;border-radius:13px!important;background:#ffffff09!important;font:800 12px/1.35 Montserrat,Arial,sans-serif!important;letter-spacing:.025em!important;text-transform:uppercase!important;white-space:normal!important}
+        .stoom-unified-menu a:after{content:"→";color:#8eeaff;font-size:16px}
+        .stoom-unified-menu a.active,.stoom-unified-menu a:focus-visible,.stoom-unified-menu a.stoom-unified-route{color:#06131d!important;background:linear-gradient(135deg,#55d4ff,#8eeaff)!important;border-color:transparent!important}
+        .stoom-unified-menu a.active:after,.stoom-unified-menu a:focus-visible:after,.stoom-unified-menu a.stoom-unified-route:after{color:#06131d}
+        .stoom-unified-menu a.stoom-unified-route{justify-content:center!important;margin-top:8px!important}
+        .stoom-unified-menu a.stoom-unified-route:after{content:"↗"}
+        .stoom-unified-backdrop:not([hidden]){display:block!important;position:fixed!important;inset:0!important;z-index:999!important;background:#0008!important;border:0!important;margin:0!important;padding:0!important;width:100%!important;height:100%!important}
+        body.stoom-unified-open{overflow:hidden!important}
+        body.stoom-unified-open .mobile-actions{opacity:0!important;pointer-events:none!important}
+      }
+      @media(max-width:640px){.stoom-unified-menu ul{grid-template-columns:1fr!important;gap:7px!important}}
+      @media(prefers-reduced-motion:reduce){.stoom-unified-toggle span{transition:none!important}}
+
       /* Une ligne discrète, commune à toutes les pages, pour les horaires du jour. */
       .stoom-store-strip{
         border-top:1px solid rgba(195,216,225,.12);
@@ -1442,9 +1472,50 @@
     document.head.appendChild(script);
   }
 
+
+  function initUnifiedMobileMenu() {
+    const header = document.querySelector("header");
+    if (!header || header.querySelector(".stoom-unified-toggle")) return;
+    const row = header.querySelector(".nav, .legal-nav") || header.firstElementChild;
+    if (!row) return;
+    header.classList.add("stoom-unified-header");
+    row.classList.add("stoom-unified-row");
+    const previous = header.querySelector(".mobile-menu a.active, .menu a.active, .menu a[aria-current]");
+    const page = location.pathname.split("/").pop() || "index.html";
+    const links = [["index.html","Accueil"],["liquides.html","E-liquides"],["puffs-rechargeables.html","Puffs rechargeables"],["materiel.html","Matériel"],["diy.html","DIY"],["economies.html","Économies"],["contact.html","Contact"]];
+    const utility = new Set(["debuter.html","mentions-legales.html","confidentialite.html","politique-confidentialite.html","cookies.html"]);
+    let active = links.some(x=>x[0]===page) ? page : /^jnr(?:-|\.)/.test(page) ? "puffs-rechargeables.html" : previous && links.some(x=>x[0]===previous.getAttribute("href")) ? previous.getAttribute("href") : utility.has(page) || header.classList.contains("legal-header") ? "" : "liquides.html";
+    const button = document.createElement("button");
+    button.type="button";button.className="stoom-unified-toggle";button.setAttribute("aria-controls","stoom-unified-menu");button.setAttribute("aria-expanded","false");button.setAttribute("aria-label","Ouvrir le menu");
+    button.innerHTML="<span></span><span></span><span></span>";
+    row.appendChild(button);
+    const menu=document.createElement("nav");
+    menu.id="stoom-unified-menu";menu.className="stoom-unified-menu";menu.hidden=true;menu.setAttribute("aria-label","Navigation mobile");
+    const title=document.createElement("p");title.textContent="Navigation STOOM";menu.appendChild(title);
+    const list=document.createElement("ul");
+    links.forEach(([href,label])=>{const li=document.createElement("li"),a=document.createElement("a");a.href=href;a.textContent=label;if(href===active){a.className="active";a.setAttribute("aria-current",href===page?"page":"true");}li.appendChild(a);list.appendChild(li);});
+    menu.appendChild(list);
+    const route=document.createElement("a");route.className="stoom-unified-route";route.textContent="Itinéraire";route.href="https://www.google.com/maps/dir/?api=1&destination=STOOM%2C%20109%20B%20avenue%20%C3%89douard%20Michelin%2C%2063100%20Clermont-Ferrand&travelmode=driving&dir_action=navigate";route.setAttribute("aria-label","Itinéraire en voiture vers STOOM");menu.appendChild(route);
+    const backdrop=document.createElement("button");backdrop.type="button";backdrop.className="stoom-unified-backdrop";backdrop.hidden=true;backdrop.tabIndex=-1;backdrop.setAttribute("aria-label","Fermer le menu");
+    document.body.append(backdrop,menu);
+    const media=window.matchMedia("(max-width:980px)");
+    const position=()=>{menu.style.setProperty("--stoom-menu-top",Math.max(0,Math.ceil(header.getBoundingClientRect().bottom))+"px");};
+    const close=(focus=false)=>{menu.hidden=true;backdrop.hidden=true;button.setAttribute("aria-expanded","false");button.setAttribute("aria-label","Ouvrir le menu");document.body.classList.remove("stoom-unified-open");if(focus)button.focus();};
+    const open=()=>{if(!media.matches)return;position();menu.hidden=false;backdrop.hidden=false;button.setAttribute("aria-expanded","true");button.setAttribute("aria-label","Fermer le menu");document.body.classList.add("stoom-unified-open");menu.querySelector("a").focus({preventScroll:true});};
+    button.addEventListener("click",()=>menu.hidden?open():close(true));
+    backdrop.addEventListener("click",()=>close(true));
+    menu.addEventListener("click",e=>{if(e.target.closest("a"))close();});
+    header.addEventListener("click",e=>{if(e.target.closest("[data-stoom-store-status]"))close();});
+    document.addEventListener("keydown",e=>{if(menu.hidden)return;if(e.key==="Escape"){e.preventDefault();close(true);}else if(e.key==="Tab"){const focusables=[button,...menu.querySelectorAll("a")],first=focusables[0],last=focusables[focusables.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
+    window.addEventListener("resize",()=>{if(!media.matches)close();else if(!menu.hidden)position();});
+    window.addEventListener("scroll",()=>{if(!menu.hidden)position();},{passive:true});
+    if("ResizeObserver" in window)new ResizeObserver(()=>{if(!menu.hidden)position();}).observe(header);
+  }
+
   function boot() {
     injectStyles();
     initStoreHours();
+    initUnifiedMobileMenu();
     initBrandReflections();
     injectFooter();
     repairLegalHeaderLogo();
