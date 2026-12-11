@@ -14,7 +14,7 @@ La page `contact.html#agglomeration` regroupe les vingt communes de Clermont Auv
 
 ## Évolution : résultats Oùra intégrés dans la page
 
-Le widget officiel Oùra permet de saisir une origine et d’afficher les résultats directement dans un site tiers. Sa FAQ impose une validation du domaine par le Service Clients Oùra, avec une réponse annoncée sous trois jours ouvrés. La demande a été envoyée le 11 décembre 2026 ; aucun script Oùra n’est chargé par le site dans l’attente de leur activation.
+Le widget officiel Oùra permet de saisir une origine et d’afficher les résultats directement dans un site tiers. Sa FAQ impose une validation du domaine par le Service Clients Oùra, avec une réponse annoncée sous trois jours ouvrés. La demande a été envoyée le 11 décembre 2026. L’intégration est préparée derrière un indicateur d’activation : aucun script Oùra n’est chargé lors d’une visite normale ni avant le choix explicite de charger le calculateur dans l’aperçu.
 
 Demande autorisée par Monsieur BLANC, puis envoyée le 11 décembre 2026. Le formulaire officiel a affiché « La demande a bien été envoyée ! » et précise qu’une activation de leur part reste nécessaire. La vérification humaine initialement affichée avait disparu à la reprise du formulaire ; aucune résolution de CAPTCHA n’a été effectuée. Paramètres soumis :
 
@@ -28,7 +28,7 @@ Demande autorisée par Monsieur BLANC, puis envoyée le 11 décembre 2026. Le fo
 
 Le configurateur reconnaît le numéro 109, aux coordonnées 45.780196, 3.114895. Il ne distingue pas la porte du local 109 B : cette précision doit rester visible dans la page. Les coordonnées ne sont pas une mesure de l’entrée de la boutique.
 
-Exemple produit par le configurateur officiel, à conserver inactif jusqu’à la validation :
+Code produit par le configurateur officiel, repris par le chargeur à la demande :
 
 ```html
 <div
@@ -44,7 +44,13 @@ Exemple produit par le configurateur officiel, à conserver inactif jusqu’à l
 <script src="https://sim.oura.com/widget/v1/installer.js"></script>
 ```
 
-Après validation : suivre la documentation réellement remise par Oùra, charger le module à la demande du visiteur avec une information sur le fournisseur, adapter la notice de confidentialité et conserver le formulaire Google Maps comme solution de secours. Vérifier le résultat en mobile et en bureau sur le domaine autorisé. Aucun tarif n’est affiché dans les pages consultées : vérifier les conditions remises avant de prendre un engagement payant.
+`assets/oura-route.js` crée le div avant de charger une seule fois `installer.js`, après le clic « Afficher le calculateur Oùra ». Le fournisseur charge ensuite son module de façon asynchrone ; l’événement de chargement de l’installateur ne suffit pas à affirmer que le calculateur fonctionne. Un délai de secours garde Google Maps accessible. Aucun paramètre d’origine non documenté n’est ajouté ; le départ est saisi dans le champ natif Oùra. Le choix de charger le service n’est pas mémorisé et le bouton de fermeture recharge la page.
+
+L’aperçu `contact.html?oura=preview#trajet` permet un essai depuis le véritable domaine stoom.fr. Il ne modifie ni ne contourne les contrôles du fournisseur. La carte reste masquée dans la page normale tant que `data-oura-enabled` vaut `false`. L’activation publique requiert un contrôle du formulaire et d’un trajet, puis le passage de cet indicateur à `true`.
+
+Les notices de confidentialité et de cookies décrivent le fournisseur et la transmission possible d’informations pendant l’autocomplétion. Le formulaire Google Maps reste disponible dans un volet dépliable ; les raccourcis des communes ouvrent ce volet et le préremplissent.
+
+Après validation : vérifier le résultat en mobile et en bureau sur le domaine autorisé. Aucun tarif n’est affiché dans les pages consultées : vérifier les conditions remises avant de prendre un engagement payant.
 
 ## Vérification de la version publiée
 

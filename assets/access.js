@@ -73,6 +73,8 @@
       const value = cleanOrigin(button.dataset.originShortcut || "");
       if (!value || value.length > 180) return;
       event.preventDefault();
+      const alternative = document.getElementById("stoom-access-alternative");
+      if (alternative) alternative.open = true;
       origin.value = value;
       origin.removeAttribute("aria-invalid");
       validateOrigin();

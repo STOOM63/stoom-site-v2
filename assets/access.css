@@ -1,4 +1,4 @@
-/* Informations d'accès et préparation d'un trajet, sans dépendance externe. */
+/* Informations d'accès, formulaire Google Maps et présentation du calculateur Oùra. */
 .stoom-access-section,
 .stoom-area-section {
   scroll-margin-top: 110px;
@@ -48,6 +48,10 @@
   gap: 24px;
 }
 
+.stoom-access-main {
+  min-width: 0;
+}
+
 .stoom-access-form,
 .stoom-access-aside {
   min-width: 0;
@@ -89,6 +93,151 @@
   color: #c8dce5;
   font-size: .91rem;
   line-height: 1.6;
+}
+
+.stoom-access-arrival {
+  padding: 0 2px 18px;
+  margin-bottom: 18px;
+}
+
+.stoom-oura-card {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  margin-bottom: 16px;
+  border: 1px solid rgba(142, 234, 255, .26);
+  border-radius: 22px;
+  background: #0a1d28;
+}
+
+.stoom-oura-card[hidden],
+.stoom-oura-card [hidden] {
+  display: none !important;
+}
+
+.stoom-oura-card h3 {
+  margin: 0 0 12px;
+  color: #f4fbff;
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.stoom-oura-intro {
+  margin: 0 0 20px;
+  color: #c8dce5;
+  font-size: .91rem;
+  line-height: 1.65;
+}
+
+.stoom-oura-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.stoom-oura-close {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid rgba(142, 234, 255, .3);
+  border-radius: 10px;
+  color: #d7f4ff;
+  background: rgba(142, 234, 255, .035);
+  font-family: inherit;
+  font-size: .85rem;
+  font-weight: 650;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.stoom-oura-close:hover {
+  border-color: #8eeaff;
+  background: rgba(142, 234, 255, .09);
+}
+
+.stoom-oura-privacy {
+  margin: 14px 0 0;
+  color: #b6ccd7;
+  font-size: .78rem;
+  line-height: 1.65;
+}
+
+.stoom-oura-privacy a {
+  color: #d4eff9;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.stoom-oura-status {
+  margin: 16px 0 0;
+  color: #d7f4ff;
+  font-size: .88rem;
+  line-height: 1.6;
+}
+
+.stoom-oura-status[data-state="error"] {
+  color: #ffd1c2;
+}
+
+.stoom-oura-mount {
+  width: 100%;
+  min-width: 0;
+  margin-top: 20px;
+  border-radius: 12px;
+  color: #172833;
+  background: #fff;
+}
+
+.stoom-oura-mount > *,
+.stoom-oura-mount iframe {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.stoom-oura-mount iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: #fff;
+}
+
+.stoom-access-alternative {
+  min-width: 0;
+  border: 1px solid rgba(142, 234, 255, .21);
+  border-radius: 18px;
+  background: #0a1d28;
+}
+
+.stoom-access-alternative > summary {
+  display: list-item;
+  padding: 20px 24px;
+  color: #d7f4ff;
+  font-size: .93rem;
+  font-weight: 700;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.stoom-access-alternative > summary::marker {
+  color: #8eeaff;
+}
+
+.stoom-access-alternative > summary:focus-visible {
+  border-radius: 14px;
+  outline: 3px solid #8eeaff;
+  outline-offset: 4px;
+}
+
+.stoom-access-alternative[open] > summary {
+  border-bottom: 1px solid rgba(142, 234, 255, .15);
+}
+
+.stoom-access-alternative .stoom-access-form {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
 }
 
 .stoom-access-field {
@@ -459,9 +608,15 @@
   }
 
   .stoom-access-form,
-  .stoom-access-aside {
+  .stoom-access-aside,
+  .stoom-oura-card {
     padding: 21px 18px;
     border-radius: 17px;
+  }
+
+  .stoom-access-alternative > summary {
+    padding: 18px;
+    font-size: .88rem;
   }
 
   .stoom-access-aside {

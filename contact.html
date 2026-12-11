@@ -1405,7 +1405,7 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
 @media(prefers-reduced-motion:reduce){body main *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
   <link rel="stylesheet" href="assets/header-desktop.css?v=2" media="(min-width:981px)">
-  <link rel="stylesheet" href="assets/access.css?v=20261211-access-v1">
+  <link rel="stylesheet" href="assets/access.css?v=20261211-oura-v1">
 </head>
 
 <body data-page="contact">
@@ -1536,15 +1536,31 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
         </div>
 
         <div class="stoom-access-grid">
-          <form id="stoom-access-form" class="stoom-access-form" action="https://www.google.com/maps/dir/" method="get" target="_blank" rel="noopener noreferrer" accept-charset="UTF-8" aria-describedby="stoom-access-notice stoom-access-privacy">
-            <input type="hidden" name="api" value="1">
-            <input type="hidden" name="destination" value="STOOM, 109 B avenue Édouard Michelin, 63100 Clermont-Ferrand">
-
-            <div class="stoom-access-destination">
+          <div class="stoom-access-main">
+            <div class="stoom-access-destination stoom-access-arrival">
               <span>Votre arrivée</span>
               <strong>STOOM · Clermont-Ferrand</strong>
               <p>109 B avenue Édouard Michelin<br>63100 Clermont-Ferrand</p>
             </div>
+
+            <article id="stoom-oura-card" class="stoom-oura-card" data-oura-enabled="false" aria-labelledby="stoom-oura-title" hidden>
+              <h3 id="stoom-oura-title">Venir en bus ou en tram</h3>
+              <p class="stoom-oura-intro">Renseignez votre adresse de départ pour consulter les lignes, les arrêts et les correspondances proposés par Oùra. Choisissez la date et l’heure de votre déplacement dans le calculateur.</p>
+              <div class="stoom-oura-controls">
+                <button id="stoom-oura-load" class="stoom-access-submit" type="button" aria-controls="stoom-oura-mount" aria-describedby="stoom-oura-privacy" hidden>Afficher le calculateur Oùra</button>
+                <button id="stoom-oura-close" class="stoom-oura-close" type="button" aria-controls="stoom-oura-mount" hidden>Fermer le calculateur</button>
+              </div>
+              <p id="stoom-oura-privacy" class="stoom-oura-privacy" hidden>Afficher ce calculateur connecte votre navigateur à Oùra. L’adresse que vous y saisissez est traitée par Oùra. <a href="politique-confidentialite.html#oura">Confidentialité</a></p>
+              <p id="stoom-oura-status" class="stoom-oura-status" role="status" aria-live="polite" hidden></p>
+              <div id="stoom-oura-mount" class="stoom-oura-mount" hidden></div>
+            </article>
+
+            <noscript><p class="stoom-oura-intro">Vous pouvez préparer votre trajet avec le formulaire Google Maps ci-dessous ou le calculateur T2C.</p></noscript>
+            <details id="stoom-access-alternative" class="stoom-access-alternative" open>
+              <summary>Préparer le trajet avec Google Maps</summary>
+              <form id="stoom-access-form" class="stoom-access-form" action="https://www.google.com/maps/dir/" method="get" target="_blank" rel="noopener noreferrer" accept-charset="UTF-8" aria-describedby="stoom-access-notice stoom-access-privacy">
+                <input type="hidden" name="api" value="1">
+                <input type="hidden" name="destination" value="STOOM, 109 B avenue Édouard Michelin, 63100 Clermont-Ferrand">
 
             <div class="stoom-access-field">
               <label for="stoom-access-origin">Votre adresse de départ</label>
@@ -1572,12 +1588,14 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
             <p class="stoom-access-notice" id="stoom-access-notice">Le trajet s’ouvre dans un nouvel onglet sur Google Maps. En transports en commun, consultez les lignes, arrêts, correspondances et portions à pied proposés. Ajustez la date et l’heure de départ dans Google Maps.</p>
             <a id="stoom-access-position" class="stoom-access-position" href="https://www.google.com/maps/dir/?api=1&amp;destination=STOOM%2C%20109%20B%20avenue%20%C3%89douard%20Michelin%2C%2063100%20Clermont-Ferrand&amp;travelmode=transit" target="_blank" rel="noopener noreferrer">Partir de ma position dans Google Maps <span aria-hidden="true">↗</span></a>
             <p class="stoom-access-privacy" id="stoom-access-privacy">Votre adresse est transmise à Google uniquement lorsque vous lancez votre trajet. Ce formulaire ne l’enregistre pas chez STOOM. <a href="politique-confidentialite.html">Confidentialité</a></p>
-          </form>
+              </form>
+            </details>
+          </div>
 
           <aside class="stoom-access-aside" aria-label="Informations utiles avant le déplacement">
             <div>
               <h3>Le réseau T2C</h3>
-              <p>Pour les horaires aux arrêts et les éventuelles perturbations, consultez le réseau officiel. Si aucun trajet n’est proposé sur Google Maps, essayez le calculateur T2C.</p>
+              <p>Pour les horaires aux arrêts et les éventuelles perturbations, consultez T2C. Si aucun trajet n’est proposé, consultez le réseau officiel.</p>
               <ul class="stoom-access-links">
                 <li><a href="https://www.t2c.fr/" target="_blank" rel="noopener noreferrer">Calculateur T2C <span aria-hidden="true">↗</span></a></li>
                 <li><a href="https://www.t2c.fr/se-deplacer/infos-trafic" target="_blank" rel="noopener noreferrer">Infos trafic T2C <span aria-hidden="true">↗</span></a></li>
@@ -1603,7 +1621,7 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
           <h2 id="stoom-area-title">Depuis les <span>communes voisines</span></h2>
           <p>La boutique se situe à Clermont-Ferrand. Retrouvez les communes de la métropole par secteur pour préparer votre déplacement jusqu’à l’avenue Édouard Michelin.</p>
         </div>
-        <p class="stoom-area-intro">Choisissez votre commune, puis précisez votre rue dans le formulaire de trajet. Le parcours et les correspondances dépendent de votre point de départ et de l’heure de votre déplacement.</p>
+        <p class="stoom-area-intro">Choisissez votre commune pour préparer votre trajet avec Google Maps, puis précisez votre rue. Le parcours et les correspondances dépendent de votre point de départ et de l’heure de votre déplacement.</p>
         <div class="stoom-area-grid">
           <article class="stoom-area-card">
             <h3>À l’est</h3>
@@ -1911,7 +1929,8 @@ body main .final-card{background:transparent;border:0;border-top:1px solid var(-
   })();
   </script>
 
-  <script src="assets/access.js?v=20261211-access-v1" defer></script>
+  <script src="assets/oura-route.js?v=20261211-oura-v1" defer></script>
+  <script src="assets/access.js?v=20261211-oura-v1" defer></script>
   <script src="assets/age-check.js?v=20261211-access-v1"></script>
 </body>
 </html>
