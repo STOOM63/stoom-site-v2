@@ -1,0 +1,34 @@
+/* Généré depuis neonlabs.html par scripts/build-recettes.mjs */
+body main[data-universe="neonlabs"][data-scene-refined]{--u-bg:#100e18;--u-panel:#201827;--u-accent:#f0badc;--u-secondary:#b7a3d8;--r-bg:#100e18;--r-panel:#201827;--r-ink:#f7f3f9;--r-muted:#d1c5d5;--r-accent:#f0badc;--r-alt:#b7a3d8;--r-g1:#4b274e;--r-g2:#301e46;--r-radius:8px;--r-pattern:repeating-linear-gradient(135deg,transparent 0 54px,currentColor 55px,transparent 56px 112px);--scene-align:center;--scene-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 56' fill='none' stroke='white' stroke-width='1.5'%3E%3Cpath d='M48 4L66 21L59 41L48 52L37 41L30 21Z M48 4V52M30 21L48 30L66 21'/%3E%3C/svg%3E");color:var(--r-ink);color-scheme:dark;background:var(--r-bg)}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-hero{background:radial-gradient(ellipse at 86% 30%,#492b5266,transparent 65%),linear-gradient(145deg,#100e18,#251a34)}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-visual.stoom-immersive{padding:0;box-shadow:none;border:1px solid #c7a6d444}
+body main[data-universe="neonlabs"][data-scene-refined] .product-image-wrap{display:block;position:relative;width:100%;height:auto;aspect-ratio:1/1;min-height:0;padding:0;overflow:hidden;background:#15101a}
+body main[data-universe="neonlabs"][data-scene-refined] .product-image-wrap img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}
+body main[data-universe="neonlabs"] .product-card{box-shadow:none;border-radius:8px}
+body main[data-universe="neonlabs"] :is(.product-content,.catalog-toolbar){background:#201827}
+body main[data-universe="neonlabs"] :is(.product-content h2,.field label,.product-count b){color:#f0badc}
+@media(max-width:640px){body main[data-universe="neonlabs"] .container{width:calc(100% - 34px)}}
+
+/* Neon Labs — scène minérale, contrastes noir / magenta / violet. */
+body main[data-universe="neonlabs"][data-scene-refined]{--r-bg:#080811;--r-panel:#14101e;--r-accent:#ff6ac3;--r-alt:#a6e95c;--r-g1:#5a1559;--r-g2:#28136a;--u-bg:#080811;--u-panel:#14101e;--u-accent:#ff6ac3;--scene-line:rgba(255,106,195,.24);background:radial-gradient(ellipse at 100% 10%,#39144a55,transparent 42%),#080811}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-hero{position:relative;background:radial-gradient(ellipse at 77% 40%,#5f175c70,transparent 50%),radial-gradient(ellipse at 10% 100%,#24135380,transparent 60%),linear-gradient(125deg,#080811,#160c20 55%,#140d20)}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-hero::after{opacity:.13;mask-image:linear-gradient(120deg,transparent 22%,#000)}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-copy h1{font-weight:850;letter-spacing:-.05em;color:#fff4fb}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-copy h1>span{color:#ff86cf!important}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-copy p>strong{color:#f6cbeb}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-visual.stoom-immersive{border-radius:8px;overflow:hidden;background:#080811;border-color:#ef72ca4f;box-shadow:0 20px 50px #0008}
+body main[data-universe="neonlabs"][data-scene-refined] .product-card{background:#14101e;border:1px solid #ff77c526}
+body main[data-universe="neonlabs"][data-scene-refined] .product-content{background:linear-gradient(150deg,#1d1326,#14101e)}
+body main[data-universe="neonlabs"][data-scene-refined] :is(.product-content h2,.field label,.product-count b,.section-heading h2 span){color:#ff8ad1}
+body main[data-universe="neonlabs"][data-scene-refined] .catalog-toolbar{background:#161021;border-color:#ff8ad133}
+body main[data-universe="neonlabs"][data-scene-refined] .scene-divider{color:#f58bd1}
+body main[data-universe="neonlabs"][data-scene-refined] .scene-divider span{background:#f58bd1}
+body main[data-universe="neonlabs"][data-scene-refined] .scene-divider::before,body main[data-universe="neonlabs"][data-scene-refined] .scene-divider::after{background:linear-gradient(90deg,transparent,#ef77c455,transparent)}
+
+/* Traitement typographique propre à Neon Labs, sans modifier les autres univers. */
+body main[data-universe="neonlabs"][data-scene-refined] .brand-copy h1 .neonlabs-wordmark{display:inline-block;font:inherit;font-weight:900;letter-spacing:-.045em;line-height:1.04;font-style:italic;white-space:nowrap;color:#fff!important}
+body main[data-universe="neonlabs"] .neonlabs-wordmark .neonlabs-neon{color:#fff!important;text-shadow:0 0 2px #fff,0 0 7px #fff7,0 0 15px #fff4}
+body main[data-universe="neonlabs"] .neonlabs-wordmark .neonlabs-labs{color:#ff60b9!important;text-shadow:0 0 2px #fff0fb,0 0 6px #ff1b9c,0 0 15px #ff168e,0 0 29px #ff007b80}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-copy h1 .neonlabs-location{font-style:normal;color:#e4cddd!important;text-shadow:none}
+body main[data-universe="neonlabs"][data-scene-refined] .brand-visual.stoom-immersive.stoom-header-glass{overflow:visible!important}
+@media(max-width:640px){body main[data-universe="neonlabs"] .neonlabs-wordmark{font-size:clamp(1.6rem,9vw,3rem)!important}}

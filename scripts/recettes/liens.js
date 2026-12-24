@@ -11,7 +11,7 @@
     if (!href) return '';
     const label = String(item.nom + ' · ' + item.format).replace(/[&"<>]/g, c =>
       ({'&':'&amp;', '"':'&quot;', '<':'&lt;', '>':'&gt;'}[c]));
-    return 'href="' + href + '" aria-label="Voir la fiche ' + label + '"';
+    return 'href="' + href + '" target="_blank" rel="noopener" aria-label="Voir la fiche ' + label + ' (nouvel onglet)"';
   }
   window.STOOMRecettes = { attributes, url };
 
@@ -19,7 +19,7 @@
   const fields = ['filterSelect', 'sortSelect', 'liquid-search', 'liquid-sort'];
   document.addEventListener('click', event => {
     const link = event.target.closest('a[href^="/recettes/"]');
-    if (!link || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (!link || link.target === '_blank' || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const values = {};
     for (const id of fields) if (field(id)) values[id] = field(id).value;
     try {
