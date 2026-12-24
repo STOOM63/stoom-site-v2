@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const CYCLE_MS = 8000;
+  const CYCLE_MS = 3500;
   const ACCENTS = ['255 212 151', '209 186 255', '255 178 172', '150 227 255'];
   let dispose = function () {};
 
@@ -86,7 +86,6 @@
     const selectors = Array.from(previews.querySelectorAll('.stoom-news-preview'));
     const meters = selectors.map(function (button) { return button.querySelector('i'); });
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const mobile = window.matchMedia('(max-width:760px)');
     const listeners = new AbortController();
     let index = 0;
     let elapsed = 0;
@@ -104,7 +103,7 @@
       target.addEventListener(event, handler, Object.assign({}, options, { signal: listeners.signal }));
     };
     const canRun = function () {
-      return items.length > 1 && inView && !document.hidden && !hovered && !focused && !userPaused && !reducedMotion.matches && !mobile.matches;
+      return items.length > 1 && inView && !document.hidden && !hovered && !focused && !userPaused && !reducedMotion.matches && !touch;
     };
     const paintMeter = function () {
       meters[index].style.transform = 'scaleX(' + Math.min(1, elapsed / CYCLE_MS) + ')';
@@ -158,7 +157,7 @@
       pause.setAttribute('aria-pressed', String(userPaused));
       pause.setAttribute('aria-label', userPaused ? 'Reprendre le défilement automatique' : 'Mettre le défilement automatique en pause');
       pause.title = userPaused ? 'Reprendre le défilement' : 'Mettre en pause';
-      pause.hidden = mobile.matches || reducedMotion.matches || items.length < 2;
+      pause.hidden = reducedMotion.matches || items.length < 2;
       if (running && !frame) { lastFrame = 0; frame = window.requestAnimationFrame(tick); }
       if (!running && frame) { window.cancelAnimationFrame(frame); frame = 0; lastFrame = 0; }
     }
@@ -166,7 +165,11 @@
 
     listen(previous, 'click', function () { navigate(index - 1); });
     listen(next, 'click', function () { navigate(index + 1); });
-    listen(pause, 'click', function () { userPaused = !userPaused; sync(); });
+    listen(pause, 'click', function () {
+      userPaused = !userPaused;
+      if (!userPaused) focused = false;
+      sync();
+    });
     selectors.forEach(function (button, position) {
       listen(button, 'click', function () { navigate(position); });
     });
@@ -178,36 +181,45 @@
       navigate(index + (event.key === 'ArrowRight' ? 1 : -1));
       if (inPicker) selectors[index].focus({ preventScroll: true });
     });
-    listen(region, 'pointerenter', function (event) {
-      if (event.pointerType === 'mouse') { hovered = true; sync(); }
+    // Geler la destination sous la souris sans bloquer la rotation sur le décor.
+    slides.forEach(function (slide) {
+      const link = slide.querySelector('.stoom-news-link');
+      listen(link, 'pointerenter', function (event) {
+        if (event.pointerType === 'mouse') { hovered = true; sync(); }
+      });
+      listen(link, 'pointerleave', function () { hovered = false; sync(); });
     });
-    listen(region, 'pointerleave', function (event) {
-      if (event.pointerType === 'mouse') { hovered = false; sync(); }
-    });
-    listen(region, 'focusin', function () { focused = true; sync(); });
+    const hasKeyboardFocus = function () {
+      const active = document.activeElement;
+      return region.contains(active) && active.matches(':focus-visible');
+    };
+    listen(region, 'focusin', function () { focused = hasKeyboardFocus(); sync(); });
     listen(region, 'focusout', function () {
       queueMicrotask(function () {
         if (listeners.signal.aborted) return;
-        focused = region.contains(document.activeElement);
+        focused = hasKeyboardFocus();
         sync();
       });
     });
     listen(document, 'visibilitychange', sync);
     listen(reducedMotion, 'change', sync);
-    listen(mobile, 'change', sync);
     listen(stage, 'pointerdown', function (event) {
-      if (event.pointerType !== 'mouse' && event.isPrimary) touch = { id: event.pointerId, x: event.clientX, y: event.clientY };
+      if (event.pointerType !== 'mouse' && event.isPrimary) {
+        touch = { id: event.pointerId, x: event.clientX, y: event.clientY };
+        sync();
+      }
     }, { passive: true });
     listen(stage, 'pointerup', function (event) {
       if (!touch || touch.id !== event.pointerId) return;
       const dx = event.clientX - touch.x;
       const dy = event.clientY - touch.y;
       touch = null;
+      sync();
       if (Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.3 || items.length < 2) return;
       suppressClickUntil = performance.now() + 500;
       navigate(index + (dx < 0 ? 1 : -1));
     }, { passive: true });
-    listen(stage, 'pointercancel', function () { touch = null; }, { passive: true });
+    listen(stage, 'pointercancel', function () { touch = null; sync(); }, { passive: true });
     listen(stage, 'click', function (event) {
       if (performance.now() < suppressClickUntil) { event.preventDefault(); event.stopPropagation(); }
     }, { capture: true });
