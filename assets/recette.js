@@ -1,6 +1,44 @@
 (() => {
  'use strict';
  const get=id=>document.getElementById(id);
+ // Demander à la gamme d'origine si elle a ouvert cet onglet précis. Une visite
+ // directe, une copie de la fiche ou une gamme déjà fermée garde son lien normal.
+ let returning=false;
+ for(const link of document.querySelectorAll('a[data-return-range]')){
+  link.addEventListener('click',event=>{
+   if(event.defaultPrevented || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+   if(window.top!==window || !window.BroadcastChannel || !window.crypto?.randomUUID || link.origin!==location.origin) return;
+   if(returning){event.preventDefault();return;}
+   const request=crypto.randomUUID();
+   const channel=new BroadcastChannel('stoom:gamme:'+link.pathname);
+   let timer;
+   function cleanup(){
+    returning=false;
+    clearTimeout(timer);
+    channel.close();
+    window.removeEventListener('message',onReply);
+    window.removeEventListener('pagehide',cleanup);
+   }
+   function fallback(){
+    cleanup();
+    location.assign(link.href);
+   }
+   function onReply(message){
+    if(message.origin!==location.origin || message.data?.stoomReturn!==request) return;
+    try { if(message.source.location.pathname!==link.pathname) return; } catch { return; }
+    cleanup();
+    // Certains navigateurs refusent close(). Dans ce cas, ouvrir la gamme ici.
+    setTimeout(()=>{if(!window.closed) location.assign(link.href);},200);
+    window.close();
+   }
+   window.addEventListener('message',onReply);
+   window.addEventListener('pagehide',cleanup,{once:true});
+   timer=setTimeout(fallback,450);
+   returning=true;
+   event.preventDefault();
+   channel.postMessage(request);
+  });
+ }
  const element=get('variants');
  if(element){
   const variants=JSON.parse(element.textContent);

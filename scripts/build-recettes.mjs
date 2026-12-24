@@ -59,7 +59,7 @@ function render(it, main, layout) {
 ${layout.styles}
 <link rel="stylesheet" href="/assets/recette.css?v=20261224-2">
 <script type="application/ld+json">${JSON.stringify(crumbs).replaceAll('<','\\u003c')}</script>
-<script defer src="/assets/recette.js?v=20261224"></script>
+<script defer src="/assets/recette.js?v=20261224-3"></script>
 </head>
 <body data-page="recette">
 <a href="${href(it)}#main" class="skip">Accéder au contenu</a>
@@ -111,7 +111,7 @@ function makePage(it){
     <dl class="recipe-specs">${sum('Format',format)}${sum('Nicotine',`<span id="nic" aria-live="polite">${esc(v.nic)}</span>`)}${v.ratio?sum('PG / VG',esc(v.ratio)):''}${v.versions?sum('Versions',esc(v.versions)):''}</dl>
     <div class="brand-actions">
      <button type="button" class="btn btn-primary" data-open="visit">${ico('pin')}Infos boutique</button>
-     <a class="btn btn-soft" href="${rangeUrl(it)}">${it.family?'Retour à la famille '+label:'Voir la gamme'}</a>
+     <a class="btn btn-soft" data-return-range href="${rangeUrl(it)}">${it.family?'Retour à la famille '+label:'Voir la gamme'}</a>
     </div>
    </div>
    <aside class="brand-visual stoom-immersive recipe-visual" aria-label="Photo du produit">
@@ -128,7 +128,7 @@ function makePage(it){
     <p>Formats et dosages indicatifs. Disponibilité à confirmer en boutique.</p>
    </div>
    <div class="product-grid">${related.map(row=>card(row,layout,it)).join('\n')}</div>
-   <div class="brand-actions recipe-all"><a class="btn btn-soft" href="${rangeUrl(it)}">${it.family?'Toute la famille':'Toute la gamme'} ${label}</a></div>
+   <div class="brand-actions recipe-all"><a class="btn btn-soft" data-return-range href="${rangeUrl(it)}">${it.family?'Toute la famille':'Toute la gamme'} ${label}</a></div>
   </div>
  </section>
  <script type="application/json" id="variants">${JSON.stringify(it.variants).replaceAll('<','\\u003c')}</script>
