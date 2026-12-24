@@ -29,9 +29,9 @@
   position:relative;isolation:isolate
 }
 #nouveautes .stoom-news-slide{
-  grid-area:1/1;min-width:0;min-height:clamp(470px,38vw,685px);position:relative;
+  grid-area:1/1;min-width:0;min-height:420px;position:relative;
   display:flex;align-items:center;isolation:isolate;overflow:hidden;
-  padding:clamp(38px,3.6vw,65px) var(--inset) clamp(106px,8.4vw,145px);
+  padding:32px var(--inset) 102px;
   opacity:0;visibility:hidden;pointer-events:none;transition:opacity .43s ease,visibility .43s
 }
 #nouveautes .stoom-news-slide.is-active{
@@ -147,8 +147,15 @@
 #nouveautes :is(button,a):focus-visible{outline:2px solid #fff;outline-offset:3px}
 #nouveautes .stoom-news-preview:focus-visible{outline-offset:-3px}
 #nouveautes :is(.stoom-news-loading,.stoom-news-empty){padding:60px var(--inset);color:#e9e9eb}
+@media(min-width:981px){
+  /* Réserver la place du bandeau pendant le chargement pour stabiliser les univers. */
+  #nouveautes :is(.stoom-news-slide,.stoom-news-loading){min-height:378px;margin:0}
+  #nouveautes .stoom-news-slide{padding-block:clamp(22px,2.4vw,48px) clamp(88px,7vw,125px)}
+}
+@media(min-width:1061px){
+  #nouveautes :is(.stoom-news-slide,.stoom-news-loading){min-height:clamp(423px,34.2vw,616px)}
+}
 @media(min-width:761px) and (max-width:1060px){
-  #nouveautes .stoom-news-slide{min-height:420px;padding-top:32px;padding-bottom:102px}
   #nouveautes .stoom-news-art img{max-width:82%;object-position:64% center}
   #nouveautes .stoom-news-copy{width:49%}
   #nouveautes .stoom-news-description{font-size:.91rem;max-width:100%}

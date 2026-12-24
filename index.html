@@ -3721,7 +3721,7 @@ body.stoom-chat-open .stoom-chat-launcher{
 </script>
 
 <link rel="stylesheet" href="assets/home-signature.css?v=2">
-<link rel="stylesheet" href="assets/news-spotlight.css?v=20261224-3500">
+<link rel="stylesheet" href="assets/news-spotlight.css?v=20261224-compact">
 <style id="stoom-hero-conseil-inline">
 body[data-page="home"] main .hero .hero-copy h1 .hero-conseil-group{display:inline-block!important;white-space:nowrap;color:inherit!important;background:none!important;-webkit-text-fill-color:currentColor;font:inherit;letter-spacing:inherit;vertical-align:baseline}
 body[data-page="home"] main .hero .hero-copy h1 .hero-conseil-group>span{display:inline!important;color:var(--home-gold,#d9c7a6)!important;background:none!important;-webkit-text-fill-color:currentColor;font:inherit;letter-spacing:inherit}
@@ -4074,6 +4074,22 @@ STOOM Clermont-Ferrand · 109 B avenue Édouard Michelin · Produits de vapotage
   </div>
 </section>
 
+<script>
+  // L’ordre de lecture au clavier suit celui des rubriques à l’écran.
+  (function () {
+    const news = document.getElementById('nouveautes');
+    const univers = document.getElementById('gammes');
+    const previous = news.previousElementSibling;
+    const desktop = window.matchMedia('(min-width: 981px)');
+    function placeNews() {
+      if (desktop.matches) univers.before(news);
+      else previous.after(news);
+    }
+    if (desktop.matches) placeNews();
+    desktop.addEventListener('change', placeNews);
+  })();
+</script>
+
 <section class="home-section">
   <div class="container duo-grid">
     <a class="big-card" href="diy.html">
@@ -4189,12 +4205,12 @@ async function loadJson(path,fallback){
 const fallbackNews = [
   {"titre":"Kit Pod VAST de Vaporesso","nom":"VAST","categorie":"Kit pod · Vaporesso","description":"Une cartouche de 10 ml pour trois modes de puissance. Batterie de 1 600 mAh, jusqu’à 30 W.","image":"uploads/nouveautes-vast.webp","lien":"materiel.html#kit-vast-vaporesso","bouton":"Voir la fiche"},
   {"titre":"DotPod Max Lite de Dotmod","nom":"DotPod Max Lite","categorie":"Kit pod · Dotmod","description":"Boîtier transparent, écran couleur et huit modes d’éclairage. Batterie de 2 100 mAh, jusqu’à 60 W.","image":"uploads/nouveautes-dotpod.webp","lien":"materiel.html#dotpod-max-lite","bouton":"Voir la fiche"},
-  {"titre":"Six Vape","nom":"Six Vape","categorie":"E-liquides · 50 ml","description":"Parmi les six recettes, Miami Blue associe cassis et mûre, et Tropical Sky mêle pêche et mangue.","image":"uploads/nouveautes-six-vape.webp","lien":"sixvape.html#catalogue","bouton":"Voir les 6 recettes"},
-  {"titre":"Tornadoliq Monster","nom":"Tornadoliq","categorie":"E-liquides · 50 ml","description":"La gamme Monster réunit huit recettes fruitées, dont Black Dragon Ice, Cherry Ice et Peach Ice.","image":"uploads/nouveautes-tornadoliq.webp","lien":"tornadoliq.html#catalogue","bouton":"Voir les 8 recettes"}
+  {"titre":"Six Vape","nom":"Six Vape","categorie":"E-liquides · 50 ml","description":"Ce soir, les néons d’Ocean Drive colorent le ciel d’Auvergne.","image":"uploads/nouveautes-six-vape.webp","lien":"sixvape.html#catalogue","bouton":"Voir les 6 recettes"},
+  {"titre":"Tornadoliq Monster","nom":"Tornadoliq","categorie":"E-liquides · 50 ml","description":"L’orage gronde sur le puy de Dôme. Dans la brume, les monstres s’éveillent.","image":"uploads/nouveautes-tornadoliq.webp","lien":"tornadoliq.html#catalogue","bouton":"Voir les 8 recettes"}
 ];
 
 async function initHome(){
-  const news = await loadJson('data/home/nouveautes.json?v=20261224-panorama', fallbackNews);
+  const news = await loadJson('data/home/nouveautes.json?v=20261224-recits', fallbackNews);
   if(window.STOOMNews) window.STOOMNews.mount(news);
 }
 initHome();

@@ -141,7 +141,7 @@
     const list = document.getElementById('newsGrid');
 
     try{
-      const response = await fetch('data/home/nouveautes.json?v=20261224-panorama');
+      const response = await fetch('data/home/nouveautes.json?v=20261224-recits');
       if(!response.ok) throw new Error('Catalogue indisponible');
       const news = await response.json();
 
