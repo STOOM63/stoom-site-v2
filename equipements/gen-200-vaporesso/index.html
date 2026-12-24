@@ -14,9 +14,9 @@
 <link rel="stylesheet" href="/assets/background-stable.css?v=1" media="(max-width:980px) and (hover:none) and (pointer:coarse)">
 <link rel="stylesheet" href="/assets/header-desktop.css?v=20261211-nav" media="(min-width:981px)">
 <link rel="stylesheet" href="/assets/recette.css?v=20261224-2">
-<link rel="stylesheet" href="/assets/materiel-fiche.css?v=1">
+<link rel="stylesheet" href="/assets/materiel-fiche.css?v=2">
 <script src="/assets/recette.js?v=20261224-m1" defer></script>
-<script src="/assets/choix-accus.js?v=1" defer></script>
+<script src="/assets/choix-accus.js?v=2" defer></script>
 </head><body data-page="equipement">
 <a class="skip" href="/equipements/gen-200-vaporesso/#fiche">Aller à la fiche</a>
 <div class="top">
@@ -84,7 +84,7 @@
       <div class="gear-info">
         <div class="gear-facts"><span>2 accus 18650 identiques</span><span>220 W max.</span></div>
     <p class="gear-note">Prévoyez une paire dédiée à cette box. Pour la recharge externe, un chargeur à 2 emplacements suffit.</p>
-    <a class="gear-jump" data-helper href="/equipements/gen-200-vaporesso/#choisir">Quel accu choisir ? ↓</a>
+    <a class="gear-jump" href="/equipements/gen-200-vaporesso/#choisir">Accus nécessaires ↓</a>
         <div class="hero-actions"><a class="hero-btn primary" data-return-range href="/materiel.html#gen-200-vaporesso">← Retour au catalogue</a><button type="button" class="hero-btn soft" data-open="visit">Infos boutique</button></div>
         <div class="gear-stock">Disponibilité à confirmer en boutique</div>
       </div>
@@ -92,26 +92,27 @@
     <button type="button" class="gear-photo" data-open="zoom" aria-label="Agrandir la photo de Gen 200"><img id="bottle" src="/uploads/gen-200.webp" alt="Gen 200 · Vaporesso" fetchpriority="high"><span class="recipe-round"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></button>
   </div></section>
   <div class="catalog"><div class="container">
-    <section class="gear-essential">
-    <div class="gear-label">Pour faire fonctionner la box</div>
-    <h2 class="gear-title">2 accus 18650 identiques</h2>
-    <p class="gear-intro">Utilisez deux accus du même modèle et du même âge, toujours chargés et utilisés ensemble. Le fabricant exige au minimum 25 A par accu.</p>
-    <details id="choisir" class="gear-picker" hidden>
-    <summary><span>Quel accu choisir ?</span><span class="gear-hint">Selon ma puissance</span></summary>
-    <div class="gear-tool">
-      <label for="puissance">Ma puissance maximale en mode watts</label>
+    <section class="gear-essential" id="choisir" aria-labelledby="titre-accus">
+    <div class="gear-label">Accus à prévoir</div>
+    <h2 class="gear-title" id="titre-accus">2 accus 18650 identiques</h2>
+    <p class="gear-intro">Utilisez deux accus du même modèle et du même âge, toujours chargés et utilisés ensemble.</p>
+    <div class="gear-cells">
+    <p class="gear-intro">Le fabricant demande au moins 25 A par accu.</p>
+    <div class="gear-filter" hidden>
+      <label for="puissance">Ma puissance maximale <small>Facultatif</small></label>
       <div class="gear-powers">
         <span class="gear-field"><input type="number" id="puissance" min="1" max="220" step="any" inputmode="decimal" placeholder="Watts" aria-describedby="estimate"><strong>W</strong></span>
         <button type="button" data-w="20" aria-pressed="false">20 W</button><button type="button" data-w="40" aria-pressed="false">40 W</button><button type="button" data-w="60" aria-pressed="false">60 W</button><button type="button" data-w="80" aria-pressed="false">80 W</button>
+        <button type="button" data-reset hidden>Tout afficher</button>
       </div>
-      <p role="status" id="estimate" aria-live="polite"></p>
-      <div class="gear-grid"></div>
-      <p class="gear-intro">Estimation en mode watts régulé uniquement. Faites confirmer le modèle et la limite de décharge de chaque accu avant utilisation.</p>
-      <details class="gear-method"><summary>Comment lire ce résultat ?</summary>
-      <p>Indiquez le réglage le plus élevé que vous utilisez. Les ohms servent à vérifier la plage inscrite sur la résistance. Recalculez si vous augmentez la puissance.</p>
-      <p>Le calcul divise les watts par le nombre d’accus, puis par 3 V et par 0,85. Ces hypothèses de tension basse et de rendement peuvent varier selon la box. Le filtre retient le courant continu, ou la limite recommandée si elle est plus basse. Cette box demande au moins 25 A par accu. Il ne s’applique ni au bypass, ni aux modes boost ou préchauffage, ni aux mods mécaniques.</p></details>
     </div>
-  </details>
+    <p role="status" id="estimate" aria-live="polite">Aucun accu de notre sélection ne répond aux exigences de cette box. Demandez conseil en boutique.</p>
+    <div class="gear-grid"></div>
+    <details class="gear-method"><summary>Comment vérifier mon choix ?</summary>
+      <p>En mode watts régulé, indiquez la puissance la plus élevée que vous utilisez. Respectez aussi la plage inscrite sur la résistance. Si vous augmentez la puissance, vérifiez à nouveau les accus.</p>
+      <p>Le calcul divise les watts par le nombre d’accus, puis par 3 V et par 0,85. La tension de coupure et le rendement réels varient selon la box. Le filtre retient le courant continu, ou la limite recommandée si elle est plus basse. Le fabricant demande au moins 25 A par accu. Ce repère ne s’applique ni au bypass, ni aux modes boost ou préchauffage, ni aux mods mécaniques. Faites confirmer le modèle et la limite de décharge de chaque accu avant utilisation.</p>
+    </details>
+  </div>
   <script type="application/json" id="specs-accus">{"box":{"nombre":2,"formats":[18650],"wattsMax":220,"minimumA":25},"accus":{}}</script>
   </section>
   <section class="gear-section">

@@ -25,20 +25,25 @@
   if (typeof document === 'undefined') return;
 
   const helper = document.getElementById('choisir');
-  if (helper) {
+  if (helper?.querySelector('.gear-filter')) {
     const {box,accus} = JSON.parse(document.getElementById('specs-accus').textContent);
     const field = helper.querySelector('input');
     const status = helper.querySelector('[role="status"]');
+    const filter = helper.querySelector('.gear-filter');
+    const reset = helper.querySelector('[data-reset]');
+    const initial = status.textContent;
     const cards = [...helper.querySelectorAll('[data-accu]')];
     const presets = [...helper.querySelectorAll('button[data-w]')];
     function update() {
       const watts = field.valueAsNumber;
+      const all = !field.value && !field.validity.badInput;
       const result = filtrer(box,accus,watts);
+      reset.hidden = all;
       const n = result?.choix.length || 0;
-      for (const card of cards) card.hidden = !result?.choix.includes(card.dataset.accu);
+      for (const card of cards) card.hidden = !all && !result?.choix.includes(card.dataset.accu);
       for (const preset of presets) preset.setAttribute('aria-pressed',String(Number(preset.dataset.w) === watts));
-      if (!field.value && !field.validity.badInput) {
-        status.textContent = 'Saisissez la puissance maximale que vous utilisez sur cette box.';
+      if (all) {
+        status.textContent = initial;
         return;
       }
       if (!result) {
@@ -46,8 +51,8 @@
         return;
       }
       const spec = result.courant.toLocaleString('fr-FR') + ' A par accu';
-      const count = n === 1 ? '1 référence à vérifier' : n + ' références à vérifier';
-      status.textContent = 'Repère estimé de ' + spec + ' en continu. ' +
+      const count = n === 1 ? '1 référence à confirmer' : n + ' références à confirmer';
+      status.textContent = 'Estimation en mode watts régulé · ' + spec + ' en continu. ' +
         (n ? count + ' en boutique.' : 'Aucune référence vérifiée dans notre sélection pour ce réglage. Demandez conseil en boutique.');
     }
     field.addEventListener('input',update);
@@ -56,12 +61,14 @@
       field.value = button.dataset.w;
       update();
     }));
-    document.querySelectorAll('[data-helper]').forEach(a=>a.addEventListener('click',()=>{
-      helper.open = true;
-    }));
+    reset.addEventListener('click',()=>{
+      field.value = '';
+      update();
+      field.focus({preventScroll:true});
+    });
     window.addEventListener('pageshow',update);
     update();
-    helper.hidden = false;
+    filter.hidden = false;
   }
   // Une cartouche à plusieurs valeurs peut recevoir la sélection depuis le pod.
   const variants = document.querySelectorAll('[data-version]');

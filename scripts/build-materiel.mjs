@@ -40,7 +40,7 @@ const power = 'Pour brancher le chargeur sur une prise, si nécessaire. Vérifie
 const format = box => box.nombre===2 ? '2 accus 18650 identiques' : box.formats.length>1 ? '1 accu 21700 ou 1 accu 18650 avec adaptateur' : '1 accu 18650';
 const sockets = count => count===1 ? '1 emplacement' : count+' emplacements';
 const cellNote = (box,acc) => [
-  box.nombre===2?'Paire de 2 accus identiques':acc.format===18650 && box.formats.length>1?'1 accu avec adaptateur':'1 accu',
+  box.nombre===2?'Prévoir 2 exemplaires identiques':acc.format===18650 && box.formats.length>1?'1 accu avec adaptateur':'1 accu',
   acc.recommandeA?acc.recommandeA+' A recommandés':acc.continuA+' A en continu'
 ].join(' · ');
 for (const [id,box] of Object.entries(config.box)) {
@@ -73,19 +73,19 @@ const footer = trim(base.match(/<footer>[\s\S]*?<\/footer>/)[0]);
 const modals = dialogs.replace('Fiche e-liquide','Fiche matériel')
   .replace('cette recette et le format sélectionné','ce matériel')
   .replace('la disponibilité d’une référence ou d’un dosage','la disponibilité ou la compatibilité d’une pièce');
-const css = `<link rel="stylesheet" href="/assets/style.css">
+const css = id => `<link rel="stylesheet" href="/assets/style.css">
 <link rel="stylesheet" href="/assets/materiel-base.css?v=1">
 <link rel="stylesheet" href="/assets/materiel-signature.css?v=1">
 <link rel="stylesheet" href="/assets/materiel-cadre.css?v=1">
 <link rel="stylesheet" href="/assets/background-stable.css?v=1" media="(max-width:980px) and (hover:none) and (pointer:coarse)">
 <link rel="stylesheet" href="/assets/header-desktop.css?v=20261211-nav" media="(min-width:981px)">
 <link rel="stylesheet" href="/assets/recette.css?v=20261224-2">
-<link rel="stylesheet" href="/assets/materiel-fiche.css?v=1">`;
+<link rel="stylesheet" href="/assets/materiel-fiche.css?v=${config.box[id]?2:1}">`;
 
 function card(e) {
   const x = get(e.id);
   const target = path(x.id)+(e.version?'?version='+encodeURIComponent(e.version):'');
-  const attrs = e.kind==='accus'?' hidden data-accu="'+x.id+'"':
+  const attrs = e.kind==='accus'?' data-accu="'+x.id+'"':
     e.accept?' data-accept="'+esc(e.accept.join(' '))+'"':'';
   return `<a class="material-card" href="${target}"${attrs}>
     <div class="material-img"><img src="/${esc(x.image)}" alt="" loading="lazy" decoding="async"></div>
@@ -100,39 +100,44 @@ const section = (title,edges,subtitle='',label='') => !edges.length?'':`<section
   ${grid(edges)}
 </section>`;
 const pairText='Utilisez deux accus du même modèle et du même âge, toujours chargés et utilisés ensemble.';
-function helper(item,box,edges) {
+function helper(box,edges) {
   const accus = Object.fromEntries(edges.map(({id})=>{
     const {format,continuA,recommandeA}=config.accus[id];
     return [id,{format,continuA,recommandeA}];
   }));
   const {nombre,formats,wattsMax,minimumA} = box;
-  return `<details id="choisir" class="gear-picker" hidden>
-    <summary><span>Quel accu choisir ?</span><span class="gear-hint">Selon ma puissance</span></summary>
-    <div class="gear-tool">
-      <label for="puissance">Ma puissance maximale en mode watts</label>
+  const requirements = minimumA ? ` Le fabricant demande au moins ${minimumA} A par accu.` : '';
+  const fallback = edges.length
+    ? 'Sélection par format. Vérifiez la puissance avant de choisir votre accu.'
+    : 'Aucun accu de notre sélection ne répond aux exigences de cette box. Demandez conseil en boutique.';
+  return `<div class="gear-cells">
+    ${requirements?'<p class="gear-intro">'+requirements.trim()+'</p>':''}
+    <div class="gear-filter" hidden>
+      <label for="puissance">Ma puissance maximale <small>Facultatif</small></label>
       <div class="gear-powers">
         <span class="gear-field"><input type="number" id="puissance" min="1" max="${wattsMax}" step="any" inputmode="decimal" placeholder="Watts" aria-describedby="estimate"><strong>W</strong></span>
         ${(nombre===1?[10,20,40,60]:[20,40,60,80]).map(w=>`<button type="button" data-w="${w}" aria-pressed="false">${w} W</button>`).join('')}
+        <button type="button" data-reset hidden>Tout afficher</button>
       </div>
-      <p role="status" id="estimate" aria-live="polite"></p>
-      ${grid(edges)}
-      <p class="gear-intro">Estimation en mode watts régulé uniquement. Faites confirmer le modèle et la limite de décharge de chaque accu avant utilisation.</p>
-      <details class="gear-method"><summary>Comment lire ce résultat ?</summary>
-      <p>Indiquez le réglage le plus élevé que vous utilisez. Les ohms servent à vérifier la plage inscrite sur la résistance. Recalculez si vous augmentez la puissance.</p>
-      <p>Le calcul divise les watts par le nombre d’accus, puis par 3 V et par 0,85. Ces hypothèses de tension basse et de rendement peuvent varier selon la box. Le filtre retient le courant continu, ou la limite recommandée si elle est plus basse.${minimumA?' Cette box demande au moins '+minimumA+' A par accu.':''} Il ne s’applique ni au bypass, ni aux modes boost ou préchauffage, ni aux mods mécaniques.</p></details>
     </div>
-  </details>
+    <p role="status" id="estimate" aria-live="polite">${fallback}</p>
+    ${grid(edges)}
+    <details class="gear-method"><summary>Comment vérifier mon choix ?</summary>
+      <p>En mode watts régulé, indiquez la puissance la plus élevée que vous utilisez. Respectez aussi la plage inscrite sur la résistance. Si vous augmentez la puissance, vérifiez à nouveau les accus.</p>
+      <p>Le calcul divise les watts par le nombre d’accus, puis par 3 V et par 0,85. La tension de coupure et le rendement réels varient selon la box. Le filtre retient le courant continu, ou la limite recommandée si elle est plus basse.${requirements} Ce repère ne s’applique ni au bypass, ni aux modes boost ou préchauffage, ni aux mods mécaniques. Faites confirmer le modèle et la limite de décharge de chaque accu avant utilisation.</p>
+    </details>
+  </div>
   <script type="application/json" id="specs-accus">${safeJson({box:{nombre,formats,wattsMax,minimumA},accus})}</script>`;
 }
 
 function guide(item) {
   const id = item.id, box = config.box[id], edges = graph.get(id);
   const filter = k=>edges.filter(e=>e.kind===k);
-  if (box) return `<section class="gear-essential">
-    <div class="gear-label">Pour faire fonctionner la box</div>
-    <h2 class="gear-title">${format(box)}</h2>
-    <p class="gear-intro">${box.nombre===2?pairText:box.formats.length>1?'Le 21700 se place directement dans la box. Le 18650 nécessite l’adaptateur prévu par le fabricant.':'Vérifiez le courant de décharge adapté à votre puissance.'}${box.minimumA?' Le fabricant exige au minimum '+box.minimumA+' A par accu.':''}</p>
-    ${helper(item,box,filter('accus'))}
+  if (box) return `<section class="gear-essential" id="choisir" aria-labelledby="titre-accus">
+    <div class="gear-label">Accus à prévoir</div>
+    <h2 class="gear-title" id="titre-accus">${format(box)}</h2>
+    ${box.nombre===2?'<p class="gear-intro">'+pairText+'</p>':''}
+    ${helper(box,filter('accus'))}
   </section>
   ${section('Chargeur externe à '+sockets(box.nombre),filter('chargeurs'),'Un seul de ces modèles suffit si vous souhaitez recharger vos accus hors de la box.','Pour la recharge')}
   ${section('Adaptateur secteur',filter('secteur'),'','Si vous n’en avez pas déjà un')}`;
@@ -153,7 +158,7 @@ function details(item) {
   const box = config.box[item.id];
   if(box) return `<div class="gear-facts"><span>${format(box)}</span><span>${box.wattsMax} W max.</span></div>
     <p class="gear-note">${box.nombre===2?'Prévoyez une paire dédiée à cette box.':'Prévoyez un accu adapté à votre puissance.'} Pour la recharge externe, un chargeur à ${sockets(box.nombre)} suffit.</p>
-    <a class="gear-jump" data-helper href="${path(item.id)}#choisir">Quel accu choisir ? ↓</a>`;
+    <a class="gear-jump" href="${path(item.id)}#choisir">${graph.get(item.id).some(e=>e.kind==="accus")?"Voir les accus":"Accus nécessaires"} ↓</a>`;
   const facts = item.description.split(/\s*•\s*/);
   let html = facts.length===1 ? `<p class="gear-note">${esc(facts[0])}</p>` :
     `<div class="gear-facts">${facts.map(f=>`<span>${esc(f)}</span>`).join('')}</div>`;
@@ -184,9 +189,9 @@ function page(item) {
 <meta property="og:url" content="${url}"><meta property="og:title" content="${title}">
 <meta property="og:image" content="${esc(image)}"><meta property="og:description" content="${desc}">
 <script type="application/ld+json">${safeJson(breadcrumb)}</script>
-${css}
+${css(id)}
 <script src="/assets/recette.js?v=20261224-m1" defer></script>
-${config.box[id] || item.variantes?'<script src="/assets/choix-accus.js?v=1" defer></script>':''}
+${config.box[id] || item.variantes?`<script src="/assets/choix-accus.js?v=${config.box[id]?2:1}" defer></script>`:''}
 </head><body data-page="equipement">
 <a class="skip" href="${path(id)}#fiche">Aller à la fiche</a>
 ${header}

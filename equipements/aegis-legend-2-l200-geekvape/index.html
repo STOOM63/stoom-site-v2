@@ -14,9 +14,9 @@
 <link rel="stylesheet" href="/assets/background-stable.css?v=1" media="(max-width:980px) and (hover:none) and (pointer:coarse)">
 <link rel="stylesheet" href="/assets/header-desktop.css?v=20261211-nav" media="(min-width:981px)">
 <link rel="stylesheet" href="/assets/recette.css?v=20261224-2">
-<link rel="stylesheet" href="/assets/materiel-fiche.css?v=1">
+<link rel="stylesheet" href="/assets/materiel-fiche.css?v=2">
 <script src="/assets/recette.js?v=20261224-m1" defer></script>
-<script src="/assets/choix-accus.js?v=1" defer></script>
+<script src="/assets/choix-accus.js?v=2" defer></script>
 </head><body data-page="equipement">
 <a class="skip" href="/equipements/aegis-legend-2-l200-geekvape/#fiche">Aller à la fiche</a>
 <div class="top">
@@ -84,7 +84,7 @@
       <div class="gear-info">
         <div class="gear-facts"><span>2 accus 18650 identiques</span><span>200 W max.</span></div>
     <p class="gear-note">Prévoyez une paire dédiée à cette box. Pour la recharge externe, un chargeur à 2 emplacements suffit.</p>
-    <a class="gear-jump" data-helper href="/equipements/aegis-legend-2-l200-geekvape/#choisir">Quel accu choisir ? ↓</a>
+    <a class="gear-jump" href="/equipements/aegis-legend-2-l200-geekvape/#choisir">Voir les accus ↓</a>
         <div class="hero-actions"><a class="hero-btn primary" data-return-range href="/materiel.html#aegis-legend-2-l200-geekvape">← Retour au catalogue</a><button type="button" class="hero-btn soft" data-open="visit">Infos boutique</button></div>
         <div class="gear-stock">Disponibilité à confirmer en boutique</div>
       </div>
@@ -92,40 +92,41 @@
     <button type="button" class="gear-photo" data-open="zoom" aria-label="Agrandir la photo de Aegis Legend 2 L200"><img id="bottle" src="/uploads/aegis-legend-2.webp" alt="Aegis Legend 2 L200 · Geekvape" fetchpriority="high"><span class="recipe-round"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></button>
   </div></section>
   <div class="catalog"><div class="container">
-    <section class="gear-essential">
-    <div class="gear-label">Pour faire fonctionner la box</div>
-    <h2 class="gear-title">2 accus 18650 identiques</h2>
+    <section class="gear-essential" id="choisir" aria-labelledby="titre-accus">
+    <div class="gear-label">Accus à prévoir</div>
+    <h2 class="gear-title" id="titre-accus">2 accus 18650 identiques</h2>
     <p class="gear-intro">Utilisez deux accus du même modèle et du même âge, toujours chargés et utilisés ensemble.</p>
-    <details id="choisir" class="gear-picker" hidden>
-    <summary><span>Quel accu choisir ?</span><span class="gear-hint">Selon ma puissance</span></summary>
-    <div class="gear-tool">
-      <label for="puissance">Ma puissance maximale en mode watts</label>
+    <div class="gear-cells">
+
+    <div class="gear-filter" hidden>
+      <label for="puissance">Ma puissance maximale <small>Facultatif</small></label>
       <div class="gear-powers">
         <span class="gear-field"><input type="number" id="puissance" min="1" max="200" step="any" inputmode="decimal" placeholder="Watts" aria-describedby="estimate"><strong>W</strong></span>
         <button type="button" data-w="20" aria-pressed="false">20 W</button><button type="button" data-w="40" aria-pressed="false">40 W</button><button type="button" data-w="60" aria-pressed="false">60 W</button><button type="button" data-w="80" aria-pressed="false">80 W</button>
+        <button type="button" data-reset hidden>Tout afficher</button>
       </div>
-      <p role="status" id="estimate" aria-live="polite"></p>
-      <div class="gear-grid"><a class="material-card" href="/equipements/accu-18650-mpv-4000-mah/" hidden data-accu="accu-18650-mpv-4000-mah">
+    </div>
+    <p role="status" id="estimate" aria-live="polite">Sélection par format. Vérifiez la puissance avant de choisir votre accu.</p>
+    <div class="gear-grid"><a class="material-card" href="/equipements/accu-18650-mpv-4000-mah/" data-accu="accu-18650-mpv-4000-mah">
     <div class="material-img"><img src="/uploads/accu-18650-mpv.webp" alt="" loading="lazy" decoding="async"></div>
     <div class="material-content"><div class="material-top"><div class="material-brand">MPV</div></div>
-    <h2>Accu 18650 MPV 4 000 mAh</h2><p>Paire de 2 accus identiques · 9 A en continu</p><div class="card-cta"><span>Voir la fiche</span></div></div>
+    <h2>Accu 18650 MPV 4 000 mAh</h2><p>Prévoir 2 exemplaires identiques · 9 A en continu</p><div class="card-cta"><span>Voir la fiche</span></div></div>
   </a>
-<a class="material-card" href="/equipements/accu-18650-kuurve-4000-mah/" hidden data-accu="accu-18650-kuurve-4000-mah">
+<a class="material-card" href="/equipements/accu-18650-kuurve-4000-mah/" data-accu="accu-18650-kuurve-4000-mah">
     <div class="material-img"><img src="/uploads/accu-18650-kuurve2.webp" alt="" loading="lazy" decoding="async"></div>
     <div class="material-content"><div class="material-top"><div class="material-brand">Kuurve</div></div>
-    <h2>Accu 18650 Kuurve 4000 mAh</h2><p>Paire de 2 accus identiques · 8 A en continu</p><div class="card-cta"><span>Voir la fiche</span></div></div>
+    <h2>Accu 18650 Kuurve 4000 mAh</h2><p>Prévoir 2 exemplaires identiques · 8 A en continu</p><div class="card-cta"><span>Voir la fiche</span></div></div>
   </a>
-<a class="material-card" href="/equipements/accu-18650-mpv-3800-mah/" hidden data-accu="accu-18650-mpv-3800-mah">
+<a class="material-card" href="/equipements/accu-18650-mpv-3800-mah/" data-accu="accu-18650-mpv-3800-mah">
     <div class="material-img"><img src="/uploads/accu-3800-mpv.webp" alt="" loading="lazy" decoding="async"></div>
     <div class="material-content"><div class="material-top"><div class="material-brand">MPV</div></div>
-    <h2>Accu 18650 MPV 3 800 mAh</h2><p>Paire de 2 accus identiques · 10 A en continu</p><div class="card-cta"><span>Voir la fiche</span></div></div>
+    <h2>Accu 18650 MPV 3 800 mAh</h2><p>Prévoir 2 exemplaires identiques · 10 A en continu</p><div class="card-cta"><span>Voir la fiche</span></div></div>
   </a></div>
-      <p class="gear-intro">Estimation en mode watts régulé uniquement. Faites confirmer le modèle et la limite de décharge de chaque accu avant utilisation.</p>
-      <details class="gear-method"><summary>Comment lire ce résultat ?</summary>
-      <p>Indiquez le réglage le plus élevé que vous utilisez. Les ohms servent à vérifier la plage inscrite sur la résistance. Recalculez si vous augmentez la puissance.</p>
-      <p>Le calcul divise les watts par le nombre d’accus, puis par 3 V et par 0,85. Ces hypothèses de tension basse et de rendement peuvent varier selon la box. Le filtre retient le courant continu, ou la limite recommandée si elle est plus basse. Il ne s’applique ni au bypass, ni aux modes boost ou préchauffage, ni aux mods mécaniques.</p></details>
-    </div>
-  </details>
+    <details class="gear-method"><summary>Comment vérifier mon choix ?</summary>
+      <p>En mode watts régulé, indiquez la puissance la plus élevée que vous utilisez. Respectez aussi la plage inscrite sur la résistance. Si vous augmentez la puissance, vérifiez à nouveau les accus.</p>
+      <p>Le calcul divise les watts par le nombre d’accus, puis par 3 V et par 0,85. La tension de coupure et le rendement réels varient selon la box. Le filtre retient le courant continu, ou la limite recommandée si elle est plus basse. Ce repère ne s’applique ni au bypass, ni aux modes boost ou préchauffage, ni aux mods mécaniques. Faites confirmer le modèle et la limite de décharge de chaque accu avant utilisation.</p>
+    </details>
+  </div>
   <script type="application/json" id="specs-accus">{"box":{"nombre":2,"formats":[18650],"wattsMax":200},"accus":{"accu-18650-mpv-4000-mah":{"format":18650,"continuA":9},"accu-18650-kuurve-4000-mah":{"format":18650,"continuA":8},"accu-18650-mpv-3800-mah":{"format":18650,"continuA":10}}}</script>
   </section>
   <section class="gear-section">

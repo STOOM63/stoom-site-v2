@@ -48,6 +48,48 @@ test('Formats, nombre de logements, chargeur et secteur sur chaque box',()=>{
     assert(page.includes('/equipements/'+secteur+'/'));
   }
 });
+test('Accus visibles dès l’ouverture avant les chargeurs, puis filtrage facultatif',()=>{
+  const vm = require('node:vm');
+  const source = fs.readFileSync(__dirname+'/../assets/choix-accus.js','utf8');
+  for(const [id,b] of Object.entries(box)) {
+    const page=html(id);
+    const section=page.match(/<section [^>]*id="choisir"[^>]*>[\s\S]*?<\/section>/)[0];
+    assert(page.indexOf(section)<page.indexOf('Chargeur externe à '));
+    const firstPart=section.split('<details')[0];
+    const links=[...firstPart.matchAll(/<a [^>]*data-accu="([^"]+)"[^>]*>/g)];
+    const expected=Object.keys(accus).filter(k=>b.formats.includes(accus[k].format) &&
+      limite(accus[k])>0 && limite(accus[k])>=(b.minimumA||0));
+    assert.deepEqual(links.map(m=>m[1]).sort(),expected.sort());
+    if(!expected.length) assert.match(firstPart,/Aucun accu de notre sélection/);
+    for (const [link] of links) assert(!link.includes('hidden'));
+    const cards=links.map(m=>({dataset:{accu:m[1]},hidden:false}));
+    const visible=()=>cards.filter(c=>!c.hidden).map(c=>c.dataset.accu).sort();
+    const on={};
+    const bind=(event,fn)=>{on[event]=fn};
+    const field={value:'',get valueAsNumber(){return Number(this.value)},validity:{badInput:false},addEventListener:bind,focus(){}};
+    const reset={addEventListener:bind};
+    const elements={'input':field,'[data-reset]':reset,'.gear-filter':{hidden:true},'[role="status"]':{textContent:'initial'}};
+    const wrapper={querySelector:s=>elements[s],querySelectorAll:s=>s==='[data-accu]'?cards:[]};
+    const spec={textContent:page.match(/id="specs-accus">([^<]+)<\/script>/)[1]};
+    const document={getElementById:name=>name==='choisir'?wrapper:spec,querySelectorAll:()=>[]};
+    vm.runInNewContext(source,{document,window:{addEventListener:bind}});
+    on.pageshow();
+    assert.deepEqual(visible(),expected);
+    field.value='60';
+    on.input();
+    assert.deepEqual(visible(),filtrer(b,accus,60).choix.sort());
+    assert(!reset.hidden);
+    on.click();
+    assert.deepEqual(visible(),expected);
+    assert(reset.hidden);
+    field.value='999';
+    on.input();
+    assert.deepEqual(visible(),[]);
+    field.value='';
+    on.input();
+    assert.deepEqual(visible(),expected);
+  }
+});
 test('Accès direct, retours, relations et variantes',()=>{
   const keys=new Set(catalogue.map(x=>x.id));
   const map=fs.readFileSync(__dirname+'/../sitemap.xml','utf8');
