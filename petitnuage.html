@@ -1450,6 +1450,7 @@ body main[data-universe="petitnuage"][data-scene-refined] :is(a,button,input,sel
   <script defer src="assets/brand-mobile.js?v=1"></script>
   <link rel="stylesheet" href="assets/background-stable.css?v=1" media="(max-width:980px) and (hover:none) and (pointer:coarse)">
   <link rel="stylesheet" href="assets/header-desktop.css?v=20261211-nav" media="(min-width:981px)">
+<link rel="stylesheet" href="/assets/recettes-liens.css?v=20261224">
 </head>
 
 <body data-page="lepetitnuage">
@@ -1692,6 +1693,7 @@ body main[data-universe="petitnuage"][data-scene-refined] :is(a,button,input,sel
     </div>
   </footer>
 
+  <script src="/assets/recettes-liens.js?v=20261224"></script>
   <script>
   let allProducts = [];
 
@@ -1760,7 +1762,7 @@ body main[data-universe="petitnuage"][data-scene-refined] :is(a,button,input,sel
       const nicotine = item.nicotine || "0mg";
 
       return `
-        <article class="product-card">
+        <a class="product-card" ${window.STOOMRecettes?.attributes(item) || ''}>
           <div class="product-image-wrap">
             <img class="product-image" src="${escapeHtml(image)}" alt="${escapeHtml(item.nom || "E-liquide Petit Nuage")}" loading="lazy" decoding="async">
           </div>
@@ -1777,7 +1779,7 @@ body main[data-universe="petitnuage"][data-scene-refined] :is(a,button,input,sel
 
             <div class="available">Disponible en boutique</div>
           </div>
-        </article>
+        </a>
       `;
     }).join("");
 

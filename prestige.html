@@ -1470,6 +1470,7 @@ body main[data-universe="prestige"][data-scene-refined] :is(a,button,input,selec
   <script defer src="assets/brand-mobile.js?v=1"></script>
   <link rel="stylesheet" href="assets/background-stable.css?v=1" media="(max-width:980px) and (hover:none) and (pointer:coarse)">
   <link rel="stylesheet" href="assets/header-desktop.css?v=20261211-nav" media="(min-width:981px)">
+<link rel="stylesheet" href="/assets/recettes-liens.css?v=20261224">
 </head>
 <body data-page="leprestige">
 <!-- Google Tag Manager (noscript) -->
@@ -1684,7 +1685,8 @@ body main[data-universe="prestige"][data-scene-refined] :is(a,button,input,selec
 <span>Catalogue vitrine · Conseil en boutique · Pas de vente en ligne</span>
 </div>
 </footer>
-<script>
+<script src="/assets/recettes-liens.js?v=20261224"></script>
+  <script>
   let allProducts = [];
 
   function escapeHtml(str){
@@ -1728,7 +1730,7 @@ body main[data-universe="prestige"][data-scene-refined] :is(a,button,input,selec
     grid.innerHTML = products.map(function(item){
       const image = item.image || "uploads/headprestige.webp";
       return `
-        <article class="product-card">
+        <a class="product-card" ${window.STOOMRecettes?.attributes(item) || ''}>
           <div class="product-image-wrap">
             <img class="product-image" src="${escapeHtml(image)}" alt="${escapeHtml(item.nom || "E-liquide Prestige")}" loading="lazy" decoding="async">
           </div>
@@ -1742,7 +1744,7 @@ body main[data-universe="prestige"][data-scene-refined] :is(a,button,input,selec
             </div>
             <div class="available">Disponible en boutique</div>
           </div>
-        </article>`;
+        </a>`;
     }).join("");
     grid.setAttribute("aria-busy", "false");
   }

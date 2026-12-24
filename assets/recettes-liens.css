@@ -1,0 +1,4 @@
+/* Conserver la présentation de la gamme tout en rendant la vignette accessible. */
+a.product-card, a.liquid-reference-card {color:inherit;text-decoration:none}
+a.product-card[href], a.liquid-reference-card[href] {cursor:pointer;scroll-margin-top:155px}
+a.product-card:focus-visible, a.liquid-reference-card:focus-visible {outline:3px solid #9aebff;outline-offset:3px}

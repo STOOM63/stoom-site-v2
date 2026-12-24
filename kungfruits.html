@@ -1573,6 +1573,7 @@ body main[data-universe="kungfruits"][data-scene-refined] > :is(.brand-hero,.loc
   <script defer src="assets/brand-mobile.js?v=1"></script>
   <link rel="stylesheet" href="assets/background-stable.css?v=1" media="(max-width:980px) and (hover:none) and (pointer:coarse)">
   <link rel="stylesheet" href="assets/header-desktop.css?v=20261211-nav" media="(min-width:981px)">
+<link rel="stylesheet" href="/assets/recettes-liens.css?v=20261224">
 </head>
 
 <body data-page="kungfruits">
@@ -1652,6 +1653,7 @@ body main[data-universe="kungfruits"][data-scene-refined] > :is(.brand-hero,.loc
     </div>
   </footer>
 
+  <script src="/assets/recettes-liens.js?v=20261224"></script>
   <script>
   let allProducts = [];
 
@@ -1703,7 +1705,7 @@ body main[data-universe="kungfruits"][data-scene-refined] > :is(.brand-hero,.loc
       const nicotine = item.nicotine || "0mg";
 
       return `
-        <article class="product-card">
+        <a class="product-card" ${window.STOOMRecettes?.attributes(item) || ''}>
           <div class="product-image-wrap">
             <img class="product-image" src="${escapeHtml(image)}" alt="${escapeHtml(item.nom || "E-liquide Kung Fruits")}" loading="lazy" decoding="async">
           </div>
@@ -1720,7 +1722,7 @@ body main[data-universe="kungfruits"][data-scene-refined] > :is(.brand-hero,.loc
 
             <div class="available">Disponibilité à confirmer</div>
           </div>
-        </article>
+        </a>
       `;
     }).join("");
 

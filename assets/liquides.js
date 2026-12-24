@@ -99,7 +99,9 @@ function rangeCard(item){
  const action=make("span","liquid-card-action","Consulter les références ");const arrow=make("span","","→");arrow.setAttribute("aria-hidden","true");action.append(arrow);info.append(action);a.append(media,info);return a;
 }
 function productCard(r,rank){
- const a=make("article","liquid-reference-card");
+ const detail=window.STOOMRecettes?.url(r);
+ const a=make(detail?"a":"article","liquid-reference-card");
+ if(detail)a.href=detail;
  const media=make("div","liquid-reference-media");picture(media,r.image,400,400);
  const info=make("div","liquid-reference-info");
  info.append(make("p","liquid-reference-range",r.gamme),make("h3","",r.name));
@@ -107,7 +109,8 @@ function productCard(r,rank){
  if(rank===4&&r.description)info.append(make("p","liquid-reference-format",r.description));
  const meta=[r.format,r.nicotine].filter(Boolean).join(" · ");
  if(meta)info.append(make("p","liquid-reference-format",meta));
- const link=make("a","liquid-reference-link","Consulter la gamme →");link.href=r.page+"#productGrid";link.setAttribute("aria-label","Consulter la gamme : "+r.gamme);
+ const link=make(detail?"span":"a","liquid-reference-link",detail?"Voir la fiche":"Consulter la gamme →");
+ if(!detail){link.href=r.page+"#productGrid";link.setAttribute("aria-label","Consulter la gamme : "+r.gamme);}
  info.append(link);a.append(media,info);return a;
 }
 let cards=Array.from(grid.querySelectorAll(".liquid-card"));
