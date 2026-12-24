@@ -1853,7 +1853,7 @@ body main.material-signature::after{
 
   async function loadMaterials(){
     try{
-      const response = await fetch("data/materiel.json?v=21", {cache:"no-store"});
+      const response = await fetch("data/materiel.json?v=22", {cache:"no-store"});
       if(!response.ok) throw new Error("JSON introuvable");
       const data = await response.json();
       allMaterials = Array.isArray(data) ? data : fallbackMaterials;

@@ -2,8 +2,8 @@
 (function () {
   'use strict';
 
-  const CYCLE_MS = 7500;
-  const ACCENTS = ['255 151 112', '90 219 218', '225 195 139', '177 157 255'];
+  const CYCLE_MS = 8000;
+  const ACCENTS = ['255 212 151', '209 186 255', '255 178 172', '150 227 255'];
   let dispose = function () {};
 
   const escapeHtml = function (value) {
@@ -38,11 +38,6 @@
     const previous = document.getElementById('homeNewsPrev');
     const next = document.getElementById('homeNewsNext');
     const pause = document.getElementById('homeNewsPause');
-    const current = document.getElementById('homeNewsCurrent');
-    const total = document.getElementById('homeNewsTotal');
-    const count = document.getElementById('homeNewsCount');
-    const meter = document.getElementById('homeNewsMeter');
-    const fill = meter && meter.querySelector('i');
     const status = document.getElementById('homeNewsStatus');
     if (!region || !stage || !toolbar || !previews || !previous || !next || !pause) return;
 
@@ -52,46 +47,44 @@
     toolbar.hidden = items.length < 2;
     previews.hidden = items.length < 2;
     region.classList.remove('is-running');
-    if (count) count.textContent = items.length + (items.length === 1 ? ' nouveauté à explorer' : ' nouveautés à explorer');
-    if (total) total.textContent = number(items.length);
     if (status) status.textContent = '';
 
     if (!items.length) {
       stage.innerHTML = '<p class="stoom-news-empty">Nos prochaines nouveautés arrivent bientôt. Découvrez les gammes disponibles en boutique.</p>';
       previews.innerHTML = '';
-      if (current) current.textContent = '00';
       return;
     }
 
     stage.innerHTML = items.map(function (item, index) {
       const title = String(item.titre);
+      const name = String(item.nom || title);
+      const size = name.length <= 5 ? 'short' : name.length <= 8 ? 'medium' : name.length <= 11 ? 'regular' : 'long';
       const src = safeUrl(item.image, '');
       const imageSource = src ? ' src="' + escapeHtml(src) + '"' : '';
       const loading = index === 0 ? 'eager' : 'lazy';
       return '<article class="stoom-news-slide' + (src ? '' : ' is-image-missing') + '" role="group" aria-roledescription="diapositive" aria-label="' + escapeHtml((index + 1) + ' sur ' + items.length + ' : ' + title) + '" style="--news-accent:' + ACCENTS[index % ACCENTS.length] + '">' +
         '<img class="stoom-news-backdrop"' + imageSource + ' alt="" aria-hidden="true" loading="' + loading + '" decoding="async">' +
-        '<span class="stoom-news-number" aria-hidden="true">' + number(index + 1) + '</span>' +
+        '<div class="stoom-news-art"><img' + imageSource + ' width="1536" height="1024" alt="' + escapeHtml(title) + '" loading="' + loading + '" decoding="async" draggable="false"></div>' +
         '<div class="stoom-news-copy">' +
           '<span class="stoom-news-tag">' + escapeHtml(item.categorie || 'Nouveauté STOOM') + '</span>' +
-          '<h3 class="stoom-news-title' + (title.length > 19 ? ' is-long' : '') + '">' + escapeHtml(title) + '</h3>' +
+          '<h3 class="stoom-news-title is-' + size + '">' + escapeHtml(name) + '</h3>' +
           '<p class="stoom-news-description">' + escapeHtml(item.description || '') + '</p>' +
           '<a class="stoom-news-link" href="' + escapeHtml(safeUrl(item.lien, 'contact.html')) + '"><span>' + escapeHtml(item.bouton || 'Découvrir') + '</span>' + arrow + '</a>' +
         '</div>' +
-        '<div class="stoom-news-art"><img' + imageSource + ' alt="' + escapeHtml(title) + '" loading="' + loading + '" decoding="async"></div>' +
       '</article>';
     }).join('');
 
     previews.innerHTML = items.map(function (item, index) {
-      const src = safeUrl(item.image, '');
-      return '<button class="stoom-news-preview" type="button" aria-label="Afficher ' + escapeHtml(item.titre) + '" style="--news-accent:' + ACCENTS[index % ACCENTS.length] + '">' +
-        '<img' + (src ? ' src="' + escapeHtml(src) + '"' : '') + ' alt="" loading="lazy" decoding="async">' +
-        '<span class="stoom-news-preview-copy"><small>' + escapeHtml(item.categorie || 'Nouveauté') + '</small><strong>' + escapeHtml(item.titre) + '</strong></span>' +
-        '<span class="stoom-news-preview-number" aria-hidden="true">' + number(index + 1) + '</span>' +
+      return '<button class="stoom-news-preview" type="button" aria-label="Afficher ' + escapeHtml(item.titre) + '">' +
+        '<span class="stoom-news-position" aria-hidden="true">' + number(index + 1) + '</span>' +
+        '<span>' + escapeHtml(item.nom || item.titre) + '</span>' +
+        '<i aria-hidden="true"></i>' +
       '</button>';
     }).join('');
 
     const slides = Array.from(stage.querySelectorAll('.stoom-news-slide'));
     const selectors = Array.from(previews.querySelectorAll('.stoom-news-preview'));
+    const meters = selectors.map(function (button) { return button.querySelector('i'); });
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const mobile = window.matchMedia('(max-width:760px)');
     const listeners = new AbortController();
@@ -114,7 +107,7 @@
       return items.length > 1 && inView && !document.hidden && !hovered && !focused && !userPaused && !reducedMotion.matches && !mobile.matches;
     };
     const paintMeter = function () {
-      if (fill) fill.style.transform = 'scaleX(' + Math.min(1, elapsed / CYCLE_MS) + ')';
+      meters[index].style.transform = 'scaleX(' + Math.min(1, elapsed / CYCLE_MS) + ')';
     };
 
     const revealPreview = function () {
@@ -122,8 +115,8 @@
       const box = button.getBoundingClientRect();
       const rail = previews.getBoundingClientRect();
       let delta = 0;
-      if (box.left < rail.left) delta = box.left - rail.left - 4;
-      else if (box.right > rail.right) delta = box.right - rail.right + 4;
+      if (box.left < rail.left - 1) delta = box.left - rail.left;
+      else if (box.right > rail.right + 1) delta = box.right - rail.right;
       if (delta) previews.scrollBy({ left: delta, top: 0, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
     };
 
@@ -143,7 +136,6 @@
         else selectors[position].removeAttribute('aria-current');
       });
       region.style.setProperty('--news-accent', ACCENTS[index % ACCENTS.length]);
-      if (current) current.textContent = number(index + 1);
       paintMeter();
       revealPreview();
       if (manual && status) status.textContent = (index + 1) + ' sur ' + items.length + ' : ' + items[index].titre;
@@ -182,7 +174,9 @@
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName)) return;
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
       event.preventDefault();
+      const inPicker = previews.contains(event.target);
       navigate(index + (event.key === 'ArrowRight' ? 1 : -1));
+      if (inPicker) selectors[index].focus({ preventScroll: true });
     });
     listen(region, 'pointerenter', function (event) {
       if (event.pointerType === 'mouse') { hovered = true; sync(); }

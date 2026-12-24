@@ -91,13 +91,14 @@
     "ordre": 7
   },
    {
+    "id": "dotpod-max-lite",
     "nom": "DotPod Max Lite",
     "marque": "DotMod",
     "categorie": "Pods",
     "type": "Pod rechargeable",
     "profil": "Intermédiaire",
     "usage": "Polyvalent, Grande autonomie",
-    "description": "2100 mAh • Systeme LED • Trés bonne restitution saveur",
+    "description": "2 100 mAh • 60 W max. • Écran couleur • 8 modes d’éclairage LED • Tirage réglable",
     "image": "uploads/dotpod.webp",
     "badge": "Polyvalent",
     "stock": "Disponible",

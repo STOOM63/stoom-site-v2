@@ -13,26 +13,70 @@
 <link rel="stylesheet" href="assets/style.css">
 
   <style>
-    .news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
-    .news-card{display:flex;flex-direction:column;background:rgba(255,255,255,.075);border:1px solid var(--line);border-radius:30px;overflow:hidden;box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:.25s ease}
-    .news-card:hover{transform:translateY(-6px);border-color:rgba(142,234,255,.45)}
-    .news-top{padding:18px 22px 14px;background:rgba(255,255,255,.035)}
-    .news-category{display:inline-flex;background:linear-gradient(135deg,var(--blue2),var(--cyan));color:#06131d;border-radius:999px;padding:9px 13px;font-weight:900;text-transform:uppercase;font-size:.75rem}
-    .news-image{width:100%;height:125px;object-fit:cover;display:block;background:#06131d}
-    .news-image[src$="/kit-vast-vaporesso.webp"]{aspect-ratio:16/9;height:auto}
-    .news-placeholder{width:100%;height:125px;display:grid;place-items:center;font-size:4rem;background:rgba(255,255,255,.08)}
-    .news-content{padding:26px;display:flex;flex-direction:column;flex:1}
-    .news-content h3{color:white;text-transform:uppercase;font-size:1.6rem;line-height:1.05;margin-bottom:14px}
-    .news-content p{color:var(--muted);line-height:1.65;font-weight:600;margin-bottom:18px}
-    .news-button{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:48px;border-radius:16px;border:1px solid var(--cyan);color:white;font-weight:900;text-transform:uppercase;font-size:.82rem}
-    .news-empty{color:var(--muted);font-weight:700;line-height:1.6;padding:24px;border-radius:24px;background:rgba(255,255,255,.075);border:1px solid var(--line);grid-column:1/-1}
-
-    @media(max-width:640px){
-      main section{padding-top:70px}
-      .section-head .badge{margin-bottom:22px}
-      .section-head h2{margin-top:6px;font-size:3.1rem;line-height:.9}
-      .news-grid{grid-template-columns:1fr}
-      .news-image,.news-placeholder{height:135px}
+    .news-section{
+      --gold:#eed5a9;
+      --night:#081620;
+      padding:clamp(34px,4vw,70px) 0 clamp(58px,6vw,96px);
+      background:radial-gradient(ellipse at 75% 0%,#153042 0%,transparent 42%),var(--night);
+    }
+    .news-section .container{width:min(92%,1440px)}
+    .news-kicker,.news-category{
+      display:flex;align-items:center;gap:12px;
+      color:var(--gold);font-size:.7rem;line-height:1.45;font-weight:700;
+      letter-spacing:.15em;text-transform:uppercase;
+    }
+    .news-kicker::before{content:"";width:32px;height:1px;background:currentColor}
+    .news-section h1{
+      margin:9px 0 clamp(24px,3vw,44px);
+      font-size:clamp(2.6rem,5vw,5rem);color:#fffaf0;letter-spacing:-.045em!important;
+    }
+    .news-section .news-grid{
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:clamp(36px,4vw,62px) clamp(22px,2.4vw,38px);
+    }
+    .news-section .news-card{
+      display:flex;flex-direction:column;min-width:0;min-height:0;
+      background:none;border:0;border-bottom:1px solid #eed5a936;border-radius:0;
+      box-shadow:none;overflow:visible;padding-bottom:22px;
+    }
+    .news-visual{
+      aspect-ratio:5/3;position:relative;overflow:hidden;
+      background:linear-gradient(135deg,#20384c,var(--night));border-radius:8px;
+    }
+    .news-visual::after{
+      content:"";position:absolute;inset:0;
+      background:linear-gradient(0deg,#081620a6,transparent 19%);
+    }
+    .news-image{width:100%;height:100%;object-fit:cover;object-position:65% 32%;display:block}
+    .news-category{margin:21px 0 7px;font-size:.67rem}
+    .news-section .news-card h2{
+      margin:0;color:white;font-size:clamp(1.95rem,3vw,3rem);
+      line-height:1.08!important;letter-spacing:-.04em!important;
+    }
+    .news-section .news-card p{
+      color:#d5e0e6;max-width:60ch;margin:12px 0 20px;
+      font-size:clamp(.95rem,1.08vw,1.06rem);line-height:1.6;
+    }
+    .news-button{
+      display:inline-flex;align-items:center;gap:15px;margin-top:auto;
+      color:var(--gold);font-size:.9rem;font-weight:700;
+    }
+    .news-button svg{width:22px;height:22px}
+    .news-card:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
+    .news-empty{grid-column:1/-1;color:#d5e0e6;line-height:1.6}
+    @media(hover:hover) and (prefers-reduced-motion:no-preference){
+      .news-image{transition:transform .65s cubic-bezier(.22,.75,.32,1)}
+      .news-button svg{transition:transform .25s ease}
+      .news-card:hover .news-image{transform:scale(1.035)}
+      .news-card:hover .news-button svg{transform:translateX(6px)}
+    }
+    @media(max-width:760px){
+      .news-section .container{width:calc(100% - 34px)}
+      .news-section .news-grid{grid-template-columns:1fr;gap:30px}
+      .news-visual{aspect-ratio:3/2}
+      .news-category{margin:17px 0 6px}
+      .news-kicker,.news-category{font-size:.63rem}
+      .news-section .news-card p{margin:9px 0 16px}
     }
   </style>
   <link rel="stylesheet" href="assets/header-desktop.css?v=20261211-nav" media="(min-width:981px)">
@@ -69,17 +113,12 @@
 </div>
 
 <main>
-  <section>
+  <section class="news-section" aria-labelledby="news-title">
     <div class="container">
-      <div class="section-head">
-        <div>
-          <span class="badge">Arrivages & retours stock</span>
-          <h2>Nouveautés</h2>
-        </div>
-        <p>La page à consulter pour suivre les arrivages, les coups de cœur et les produits à découvrir en magasin.</p>
-      </div>
-
-      <div class="news-grid" id="newsGrid"></div>
+      <p class="news-kicker">STOOM Clermont-Ferrand</p>
+      <h1 id="news-title">Nouveautés</h1>
+      <div class="news-grid" id="newsGrid" aria-live="polite" aria-busy="true"></div>
+      <noscript><a href="materiel.html">Matériel</a> · <a href="liquides.html">E-liquides</a></noscript>
     </div>
   </section>
 </main>
@@ -102,7 +141,8 @@
     const list = document.getElementById('newsGrid');
 
     try{
-      const response = await fetch('data/home/nouveautes.json?v=20261224-vast');
+      const response = await fetch('data/home/nouveautes.json?v=20261224-panorama');
+      if(!response.ok) throw new Error('Catalogue indisponible');
       const news = await response.json();
 
       if(!Array.isArray(news) || news.length === 0){
@@ -110,32 +150,29 @@
         return;
       }
 
-      list.innerHTML = news.map(function(item){
-        const image = item.image && item.image.trim() !== ''
-          ? `<img class="news-image" src="${escapeHtml(item.image)}" alt="${escapeHtml(item.titre)}">`
-          : `<div class="news-placeholder">${escapeHtml(item.emoji || '✨')}</div>`;
-
-        const destination = item.lien && item.lien.trim() !== ''
-          ? item.lien
-          : 'vapecity.html';
+      list.innerHTML = news.map(function(item, index){
+        const destination = item.lien || 'contact.html';
+        const image = item.image
+          ? `<img class="news-image" src="${escapeHtml(item.image)}" alt="" width="1536" height="1024" loading="${index < 2 ? 'eager' : 'lazy'}" decoding="async">`
+          : '';
 
         return `
           <a class="news-card" href="${escapeHtml(destination)}">
-            <div class="news-top">
-              <div class="news-category">${escapeHtml(item.categorie || 'Nouveauté')}</div>
-            </div>
-            ${image}
-            <div class="news-content">
-              <h3>${escapeHtml(item.titre)}</h3>
-              <p>${escapeHtml(item.description)}</p>
-              <div class="news-button">${escapeHtml(item.bouton || "Découvrir")} →</div>
-            </div>
+            ${image ? `<div class="news-visual">${image}</div>` : ''}
+            <span class="news-category">${escapeHtml(item.categorie || 'Nouveauté')}</span>
+            <h2>${escapeHtml(item.nom || item.titre)}</h2>
+            <p>${escapeHtml(item.description)}</p>
+            <span class="news-button">
+              ${escapeHtml(item.bouton || 'Découvrir')}
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+            </span>
           </a>
         `;
       }).join('');
-
     }catch(error){
-      list.innerHTML = '<div class="news-empty">Impossible de charger les nouveautés pour le moment.</div>';
+      list.innerHTML = '<p class="news-empty">Impossible de charger les nouveautés pour le moment.</p>';
+    }finally{
+      list.setAttribute('aria-busy','false');
     }
   }
 

@@ -1,90 +1,38 @@
 [
   {
     "titre": "Kit Pod VAST de Vaporesso",
-    "categorie": "Nouveauté matériel",
-    "description": "Une seule cartouche de 10 ml pour les modes Eco, Normal et Power. Le VAST délivre jusqu’à 30 W avec sa batterie intégrée de 1 600 mAh.",
-    "image": "uploads/kit-vast-vaporesso.webp",
+    "nom": "VAST",
+    "categorie": "Kit pod · Vaporesso",
+    "description": "Une cartouche de 10 ml pour trois modes de puissance. Batterie de 1 600 mAh, jusqu’à 30 W.",
+    "image": "uploads/nouveautes-vast.webp",
     "lien": "materiel.html#kit-vast-vaporesso",
     "bouton": "Voir la fiche"
   },
   {
-    "titre": "JNR Lion King Plus",
-    "categorie": "Référence matériel",
-    "description": "Catalogue des quatre références JNR Lion King Plus.",
-    "image": "uploads/puff-jnr-lion-king-plus-42k-cherry-peach-lemonade-jnr.webp",
-    "lien": "jnr-lion-king-plus.html#catalogue",
-    "bouton": "Consulter"
-  },
-  {
-    "titre": "CATVENGERS",
-    "categorie": "Nouveauté liquide",
-    "description": "Découvrez les e-liquides CATVENGERS en 100 ml, une gamme aux recettes intensément fruitées, fraîches et gourmandes, disponible en boutique.",
-    "image": "uploads/catvengersfinal.webp",
-    "lien": "catvengers.html",
-    "bouton": "Découvrir"
-  },
-  {
-    "titre": "TORNADOLIQ",
-    "categorie": "Nouveauté liquide",
-    "description": "Des liquides français en 50 ml, intensément fruités, sucrés et frais, dans un style inspiré des saveurs puff.",
-    "image": "uploads/tornadoliqfinal.webp",
-    "lien": "tornadoliq.html",
-    "bouton": "Découvrir"
-  },
-  {
-    "titre": "Maître Vapotier",
-    "categorie": "Nouveauté liquide",
-    "description": "Des e-liquides français aux recettes fruitées, fraîches, gourmandes et classiques, à découvrir en boutique.",
-    "image": "uploads/maitrevapotierfinal.webp",
-    "lien": "maitrevapotier.html",
-    "bouton": "Découvrir"
-  },
-  {
-    "titre": "Vape City",
-    "categorie": "Nouveauté liquide",
-    "description": "Une gamme fruitée et fraîche à découvrir en boutique.",
-    "image": "uploads/vapecityfinal.webp",
-    "lien": "vapecity.html",
-    "bouton": "Découvrir"
-  },
-  {
-    "titre": "Dot Pod MAX LITE",
-    "categorie": "Nouveauté Matériel",
-    "description": "Une restitution de saveur exceptionelle, systeme LED lumineux.",
-    "image": "uploads/dotpodmaxled.webp",
-    "lien": "materiel.html",
-    "bouton": "Découvrir"
+    "titre": "DotPod Max Lite de Dotmod",
+    "nom": "DotPod Max Lite",
+    "categorie": "Kit pod · Dotmod",
+    "description": "Boîtier transparent, écran couleur et huit modes d’éclairage. Batterie de 2 100 mAh, jusqu’à 60 W.",
+    "image": "uploads/nouveautes-dotpod.webp",
+    "lien": "materiel.html#dotpod-max-lite",
+    "bouton": "Voir la fiche"
   },
   {
     "titre": "Six Vape",
-    "categorie": "Nouveauté liquide",
-    "description": "Bienvenue dans l'univers SIX VAPE, une gamme inspirée des plus belles destinations de la côte de Miami.",
-    "image": "uploads/sixvapefinal.webp",
-    "lien": "sixvape.html",
-    "bouton": "Découvrir"
+    "nom": "Six Vape",
+    "categorie": "E-liquides · 50 ml",
+    "description": "Parmi les six recettes, Miami Blue associe cassis et mûre, et Tropical Sky mêle pêche et mangue.",
+    "image": "uploads/nouveautes-six-vape.webp",
+    "lien": "sixvape.html#catalogue",
+    "bouton": "Voir les 6 recettes"
   },
   {
-    "titre": "Le Perfect Match",
-    "categorie": "Nouveauté auvergnate",
-    "description": "Nouvelle gamme Flavour Power fabriquée en Auvergne.",
-    "image": "uploads/perfectmatchfinal.webp",
-    "lien": "leperfectmatch.html",
-    "bouton": "Découvrir"
-  },
-  {
-    "titre": "Prestige",
-    "categorie": "Évasion fruitée",
-    "description": "Une invitation au voyage à travers des créations colorées, fraîches et généreuses, inspirées des plus belles associations fruitées.",
-    "image": "uploads/prestigefinal2.webp",
-    "lien": "prestige.html",
-    "bouton": "Découvrir"
-  },
-  {
-    "titre": "La fabrique francaise",
-    "categorie": "Nouveauté délicieusement gourmande",
-    "description": "Retrouvez tous les grands classiques de la patisserie Francaise, à consommer sans modération.",
-    "image": "uploads/lafabriquefrancaise.webp",
-    "lien": "lafabriquefrancaise.html",
-    "bouton": "Découvrir"
+    "titre": "Tornadoliq Monster",
+    "nom": "Tornadoliq",
+    "categorie": "E-liquides · 50 ml",
+    "description": "La gamme Monster réunit huit recettes fruitées, dont Black Dragon Ice, Cherry Ice et Peach Ice.",
+    "image": "uploads/nouveautes-tornadoliq.webp",
+    "lien": "tornadoliq.html#catalogue",
+    "bouton": "Voir les 8 recettes"
   }
 ]
