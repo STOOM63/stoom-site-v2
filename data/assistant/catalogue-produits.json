@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-06-22T14:40:38.833Z",
+  "generated_at": "2026-12-24T09:50:11.608Z",
   "generator": "scripts/build-assistant-catalogue.mjs",
   "rules": {
     "source_of_truth": "Toutes les références sont détectées automatiquement parmi les JSON /data du dépôt.",
@@ -11,7 +11,7 @@
     "pages_html_scanned": 35,
     "json_data_scanned": 32,
     "sources_produits": 25,
-    "produits": 340,
+    "produits": 344,
     "liquides": 214
   },
   "sources": [
@@ -138,7 +138,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "page_title": "Matériel vape à Clermont-Ferrand | Pods, box, résistances – STOOM",
       "page_h1": "Le matériel vape disponible en boutique",
-      "produits": 126,
+      "produits": 130,
       "liquides": 0
     },
     {
@@ -2284,6 +2284,8 @@
     },
     {
       "id": "data/materiel.json#1",
+      "reference": "vilter-2-aspire",
+      "fiche": "/equipements/vilter-2-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2301,6 +2303,8 @@
     },
     {
       "id": "data/materiel.json#2",
+      "reference": "vilter-max-aspire",
+      "fiche": "/equipements/vilter-max-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2318,23 +2322,27 @@
     },
     {
       "id": "data/materiel.json#3",
+      "reference": "xros-6-mini-vaporesso",
+      "fiche": "/equipements/xros-6-mini-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Vaporesso",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "XROS 5 Mini",
+      "nom": "XROS 6 Mini",
       "saveurs": "",
-      "description": "1500 mAh • Pod compact • Excellent rendu saveur",
+      "description": "1 600 mAh • Tirage réglable • Cartouches XROS",
       "format": "",
       "nicotine": "",
       "versions": "",
-      "image": "uploads/xros-5-mini.webp",
+      "image": "uploads/xros-6-mini.webp",
       "categorie": "Pods",
       "tags": []
     },
     {
       "id": "data/materiel.json#4",
+      "reference": "vibe-se-vaporesso",
+      "fiche": "/equipements/vibe-se-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2352,6 +2360,8 @@
     },
     {
       "id": "data/materiel.json#5",
+      "reference": "peak-2-geekvape",
+      "fiche": "/equipements/peak-2-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2369,12 +2379,14 @@
     },
     {
       "id": "data/materiel.json#6",
+      "reference": "digi-q-geekvape",
+      "fiche": "/equipements/digi-q-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Geekvape",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Digi Q",
+      "nom": "Digi Q Vista",
       "saveurs": "",
       "description": "1600 mAh • Écran LED incurvé • Compact et lisible",
       "format": "",
@@ -2386,6 +2398,8 @@
     },
     {
       "id": "data/materiel.json#7",
+      "reference": "soul-2-geekvape",
+      "fiche": "/equipements/soul-2-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2403,6 +2417,27 @@
     },
     {
       "id": "data/materiel.json#8",
+      "reference": "dotpod-max-lite",
+      "fiche": "/equipements/dotpod-max-lite/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "DotMod",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "DotPod Max Lite",
+      "saveurs": "",
+      "description": "2 100 mAh • 60 W max. • Écran couleur • 8 modes d’éclairage LED • Tirage réglable",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/dotpod.webp",
+      "categorie": "Pods",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#9",
+      "reference": "aegis-force-geekvape",
+      "fiche": "/equipements/aegis-force-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2410,7 +2445,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Aegis Force",
       "saveurs": "",
-      "description": "3000 mAh • Kit robuste • Très bonne autonomie",
+      "description": "3 200 mAh • Cartouche Force • Résistance B Series interchangeable",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2419,7 +2454,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#9",
+      "id": "data/materiel.json#10",
+      "reference": "magnum-aspire",
+      "fiche": "/equipements/magnum-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2427,7 +2464,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Magnum",
       "saveurs": "",
-      "description": "3800 mAh • Grande contenance 6Ml • Très bonne autonomie",
+      "description": "3800 mAh • Cartouche de 6 ml • Très bonne autonomie",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2436,7 +2473,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#10",
+      "id": "data/materiel.json#11",
+      "reference": "magnum-nano-aspire",
+      "fiche": "/equipements/magnum-nano-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2444,7 +2483,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Magnum NANO",
       "saveurs": "",
-      "description": "1800 mAh • Grande contenance 6Ml",
+      "description": "1800 mAh • Cartouche de 6 ml",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2453,7 +2492,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#11",
+      "id": "data/materiel.json#12",
+      "reference": "luxe-xr-max-2-vaporesso",
+      "fiche": "/equipements/luxe-xr-max-2-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2461,7 +2502,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Luxe XR Max 2",
       "saveurs": "",
-      "description": "3000 mAh • Ultra polyvalent • Vape RDL à DL",
+      "description": "3 200 mAh • Cartouches Luxe X ou Luxe XR • Tirage RDL à DL",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2470,13 +2511,15 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#12",
+      "id": "data/materiel.json#13",
+      "reference": "box-batterie-integree-solo-3-geekvape",
+      "fiche": "/equipements/box-batterie-integree-solo-3-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Geekvape",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Box batterie intégrée Solo 3",
+      "nom": "Aegis Solo 3 · batterie intégrée",
       "saveurs": "",
       "description": "Batterie intégrée • Format robuste • Usage quotidien",
       "format": "",
@@ -2487,7 +2530,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#13",
+      "id": "data/materiel.json#14",
+      "reference": "huracan-lx-aspire",
+      "fiche": "/equipements/huracan-lx-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2504,13 +2549,15 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#14",
+      "id": "data/materiel.json#15",
+      "reference": "aegis-solo-3-geekvape",
+      "fiche": "/equipements/aegis-solo-3-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Geekvape",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Aegis Solo 3",
+      "nom": "Aegis Solo 3 · 18650",
       "saveurs": "",
       "description": "Simple accu 18650 • Robuste • Jusqu'à 100W",
       "format": "",
@@ -2521,7 +2568,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#15",
+      "id": "data/materiel.json#16",
+      "reference": "vinci-spark-100-voopoo",
+      "fiche": "/equipements/vinci-spark-100-voopoo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2538,7 +2587,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#16",
+      "id": "data/materiel.json#17",
+      "reference": "centaurus-m100-v2-lost-vape",
+      "fiche": "/equipements/centaurus-m100-v2-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2555,7 +2606,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#17",
+      "id": "data/materiel.json#18",
+      "reference": "thelema-solo-100w-lost-vape",
+      "fiche": "/equipements/thelema-solo-100w-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2563,7 +2616,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Thelema Solo 100W",
       "saveurs": "",
-      "description": "Simple accu 21700 / 18650 • Légère • Jusqu'à 100W",
+      "description": "1 accu 21700 ou 18650 avec adaptateur • Jusqu’à 100 W",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2572,7 +2625,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#18",
+      "id": "data/materiel.json#19",
+      "reference": "centaurus-n100-lost-vape",
+      "fiche": "/equipements/centaurus-n100-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2580,7 +2635,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Centaurus N100",
       "saveurs": "",
-      "description": "Simple accu 21700 • Légère • Jusqu'à 100W",
+      "description": "1 accu 21700 ou 18650 avec adaptateur • Jusqu’à 100 W",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2589,7 +2644,47 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#19",
+      "id": "data/materiel.json#20",
+      "reference": "thelema-solo-pro-lost-vape",
+      "fiche": "/equipements/thelema-solo-pro-lost-vape/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Lost Vape",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Thelema Solo PRO",
+      "saveurs": "",
+      "description": "1 accu 21700 ou 18650 avec adaptateur • Jusqu’à 100 W",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/thelemasolopro.webp",
+      "categorie": "Box simple accu 21700",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#21",
+      "reference": "aegis-solo-5-geekvape",
+      "fiche": "/equipements/aegis-solo-5-geekvape/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Geekvape",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Aegis Solo 5",
+      "saveurs": "",
+      "description": "Simple accu 21700 ou 18650 avec adaptateur • 5 à 100 W • IP68",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/box-aegis-solo-5-geekvape.webp",
+      "categorie": "Box simple accu 21700",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#22",
+      "reference": "aegis-legend-2-l200-geekvape",
+      "fiche": "/equipements/aegis-legend-2-l200-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2606,7 +2701,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#20",
+      "id": "data/materiel.json#23",
+      "reference": "aegis-legend-3-geekvape",
+      "fiche": "/equipements/aegis-legend-3-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2623,7 +2720,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#21",
+      "id": "data/materiel.json#24",
+      "reference": "aegis-legend-5-geekvape",
+      "fiche": "/equipements/aegis-legend-5-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2640,49 +2739,17 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#22",
+      "id": "data/materiel.json#25",
+      "reference": "centaurus-m200-moonlit-spire-lost-vape",
+      "fiche": "/equipements/centaurus-m200-moonlit-spire-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Lost Vape",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Centaurus M200 ASAKUZA BLOOM",
+      "nom": "Centaurus M200 Moonlit Spire",
       "saveurs": "",
-      "description": "Double accu 18650 • Finition premium • 200W",
-      "format": "",
-      "nicotine": "",
-      "versions": "",
-      "image": "uploads/centaurus-m200-asakuza.webp",
-      "categorie": "Box double accus",
-      "tags": []
-    },
-    {
-      "id": "data/materiel.json#23",
-      "type": "produit",
-      "source": "data/materiel.json",
-      "page": "materiel.html",
-      "marque": "Lost Vape",
-      "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Centaurus M200 Sakura Edition",
-      "saveurs": "",
-      "description": "Double accu 18650 • Édition Sakura • 200W",
-      "format": "",
-      "nicotine": "",
-      "versions": "",
-      "image": "uploads/centaurus-m200-sakura.webp",
-      "categorie": "Box double accus",
-      "tags": []
-    },
-    {
-      "id": "data/materiel.json#24",
-      "type": "produit",
-      "source": "data/materiel.json",
-      "page": "materiel.html",
-      "marque": "Lost Vape",
-      "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Centaurus M200 Moonlight Spire",
-      "saveurs": "",
-      "description": "Double accu 18650 • Édition Monolith Spire • 200W",
+      "description": "2 accus 18650 • Édition Moonlit Spire • 200 W",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2691,7 +2758,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#25",
+      "id": "data/materiel.json#26",
+      "reference": "centaurus-n200-lost-vape",
+      "fiche": "/equipements/centaurus-n200-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2708,7 +2777,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#26",
+      "id": "data/materiel.json#27",
+      "reference": "gen-200-vaporesso",
+      "fiche": "/equipements/gen-200-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2725,7 +2796,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#27",
+      "id": "data/materiel.json#28",
+      "reference": "melo-6-eleaf",
+      "fiche": "/equipements/melo-6-eleaf/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2742,7 +2815,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#28",
+      "id": "data/materiel.json#29",
+      "reference": "itank-t-dual-vaporesso",
+      "fiche": "/equipements/itank-t-dual-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2759,7 +2834,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#29",
+      "id": "data/materiel.json#30",
+      "reference": "z-subohm-5-geekvape",
+      "fiche": "/equipements/z-subohm-5-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2776,7 +2853,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#30",
+      "id": "data/materiel.json#31",
+      "reference": "z-subohm-se-geekvape",
+      "fiche": "/equipements/z-subohm-se-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2793,7 +2872,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#31",
+      "id": "data/materiel.json#32",
+      "reference": "centaurus-lost-vape",
+      "fiche": "/equipements/centaurus-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2810,7 +2891,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#32",
+      "id": "data/materiel.json#33",
+      "reference": "centaurus-sub-coo-lost-vape",
+      "fiche": "/equipements/centaurus-sub-coo-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2827,7 +2910,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#33",
+      "id": "data/materiel.json#34",
+      "reference": "z-nano-v3-geekvape",
+      "fiche": "/equipements/z-nano-v3-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2844,7 +2929,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#34",
+      "id": "data/materiel.json#35",
+      "reference": "zenith-nex-innokin",
+      "fiche": "/equipements/zenith-nex-innokin/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2861,7 +2948,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#35",
+      "id": "data/materiel.json#36",
+      "reference": "zlide-d24-innokin",
+      "fiche": "/equipements/zlide-d24-innokin/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2878,7 +2967,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#36",
+      "id": "data/materiel.json#37",
+      "reference": "zenith-2-innokin",
+      "fiche": "/equipements/zenith-2-innokin/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2895,7 +2986,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#37",
+      "id": "data/materiel.json#38",
+      "reference": "resistances-geekvape-b-series",
+      "fiche": "/equipements/resistances-geekvape-b-series/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2903,7 +2996,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape B Series",
       "saveurs": "",
-      "description": "0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 1.2 Ω • Compatibles B Series",
+      "description": "0,2 Ω • 0,3 Ω • 0,4 Ω • 0,6 Ω • 1,2 Ω • Compatibles B Series",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2912,7 +3005,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#38",
+      "id": "data/materiel.json#39",
+      "reference": "resistances-geekvape-z-series",
+      "fiche": "/equipements/resistances-geekvape-z-series/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2920,7 +3015,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape Z Series",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.4 Ω • Compatibles clearomiseurs Z Series",
+      "description": "0,15 Ω • 0,2 Ω • 0,4 Ω • Compatibles clearomiseurs Z Series",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2929,7 +3024,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#39",
+      "id": "data/materiel.json#40",
+      "reference": "resistances-geekvape-z-xm",
+      "fiche": "/equipements/resistances-geekvape-z-xm/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2937,7 +3034,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape Z XM",
       "saveurs": "",
-      "description": "0.15 Ω • 0.4 Ω • Version Boost • Compatibles Z XM",
+      "description": "0,15 Ω • 0,4 Ω • Version Boost • Compatibles Z XM",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2946,7 +3043,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#40",
+      "id": "data/materiel.json#41",
+      "reference": "resistances-geekvape-m-series",
+      "fiche": "/equipements/resistances-geekvape-m-series/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2954,7 +3053,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape M Series",
       "saveurs": "",
-      "description": "0.14 Ω • 0.15 Ω Quadra • 0.2 Ω Triple • Vape très puissante",
+      "description": "0,14 Ω • 0,15 Ω Quadra • 0,2 Ω Triple • Vape très puissante",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2963,7 +3062,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#41",
+      "id": "data/materiel.json#42",
+      "reference": "resistances-geekvape-p-series",
+      "fiche": "/equipements/resistances-geekvape-p-series/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2971,7 +3072,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape P Series",
       "saveurs": "",
-      "description": "0.2 Ω • 0.4 Ω • Compatibles P Series",
+      "description": "0,2 Ω • 0,4 Ω • Compatibles P Series",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2980,7 +3081,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#42",
+      "id": "data/materiel.json#43",
+      "reference": "resistances-vaporesso-gtx",
+      "fiche": "/equipements/resistances-vaporesso-gtx/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -2988,7 +3091,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaporesso GTX",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 0.8 Ω • 1.2 Ω",
+      "description": "0,15 Ω • 0,2 Ω • 0,3 Ω • 0,4 Ω • 0,6 Ω • 0,8 Ω • 1,2 Ω",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -2997,7 +3100,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#43",
+      "id": "data/materiel.json#44",
+      "reference": "resistances-vaporesso-gti",
+      "fiche": "/equipements/resistances-vaporesso-gti/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3005,7 +3110,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaporesso GTi",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.4 Ω • 0.5 Ω • Compatibles iTank",
+      "description": "0,15 Ω • 0,2 Ω • 0,4 Ω • 0,5 Ω • Compatibles iTank",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3014,7 +3119,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#44",
+      "id": "data/materiel.json#45",
+      "reference": "resistances-vaporesso-euc",
+      "fiche": "/equipements/resistances-vaporesso-euc/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3022,7 +3129,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaporesso EUC",
       "saveurs": "",
-      "description": "Ceramic 0.3 Ω / 0.6 Ω • Traditional 0.3 Ω / 0.4 Ω / 0.5 Ω",
+      "description": "Ceramic 0,3 Ω / 0,6 Ω • Traditional 0,3 Ω / 0,4 Ω / 0,5 Ω",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3031,7 +3138,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#45",
+      "id": "data/materiel.json#46",
+      "reference": "resistances-vaporesso-gt-core",
+      "fiche": "/equipements/resistances-vaporesso-gt-core/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3039,7 +3148,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaporesso GT Core",
       "saveurs": "",
-      "description": "0.5 Ω • Compatible GT Core",
+      "description": "0,5 Ω • Compatible GT Core",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3048,7 +3157,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#46",
+      "id": "data/materiel.json#47",
+      "reference": "resistances-innokin-z-coil",
+      "fiche": "/equipements/resistances-innokin-z-coil/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3056,7 +3167,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Innokin Z-Coil",
       "saveurs": "",
-      "description": "0.3 Ω • 0.8 Ω • 1.6 Ω • Compatibles Zenith, Zenith 2, Zenith Nex et Zlide",
+      "description": "0,3 Ω • 0,8 Ω • 1,6 Ω • Compatibles Zenith, Zenith 2, Zenith Nex et Zlide",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3065,7 +3176,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#47",
+      "id": "data/materiel.json#48",
+      "reference": "resistances-innokin-prism-s",
+      "fiche": "/equipements/resistances-innokin-prism-s/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3073,7 +3186,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Innokin Prism S",
       "saveurs": "",
-      "description": "0.8 Ω • 1.5 Ω • Compatibles Prism S",
+      "description": "0,8 Ω • 1,5 Ω • Compatibles Prism S",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3082,7 +3195,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#48",
+      "id": "data/materiel.json#49",
+      "reference": "resistances-innokin-prism-t18e",
+      "fiche": "/equipements/resistances-innokin-prism-t18e/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3099,7 +3214,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#49",
+      "id": "data/materiel.json#50",
+      "reference": "resistances-aspire-nautilus",
+      "fiche": "/equipements/resistances-aspire-nautilus/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3107,7 +3224,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Aspire Nautilus",
       "saveurs": "",
-      "description": "0.7 Ω • 1.6 Ω • 1.8 Ω • Compatibles Nautilus",
+      "description": "0,7 Ω • 1,6 Ω • 1,8 Ω • Compatibles Nautilus",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3116,7 +3233,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#50",
+      "id": "data/materiel.json#51",
+      "reference": "resistances-aspire-bp",
+      "fiche": "/equipements/resistances-aspire-bp/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3124,7 +3243,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Aspire BP",
       "saveurs": "",
-      "description": "0.15 Ω • 0.4 Ω • 0.6 Ω • Compatibles BP Series",
+      "description": "0,15 Ω • 0,4 Ω • 0,6 Ω • Compatibles BP Series",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3133,7 +3252,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#51",
+      "id": "data/materiel.json#52",
+      "reference": "resistances-aspire-bvc-k1",
+      "fiche": "/equipements/resistances-aspire-bvc-k1/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3141,7 +3262,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Aspire BVC K1",
       "saveurs": "",
-      "description": "1.6 Ω • 1.8 Ω • Compatibles K1 / BVC",
+      "description": "1,6 Ω • 1,8 Ω • Compatibles K1 / BVC",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3150,7 +3271,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#52",
+      "id": "data/materiel.json#53",
+      "reference": "resistances-lost-vape-ub-max",
+      "fiche": "/equipements/resistances-lost-vape-ub-max/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3158,7 +3281,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Lost Vape UB Max",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.3 Ω • Compatibles Centaurus Sub Ohm / Sub-Coo",
+      "description": "0,15 Ω • 0,2 Ω • 0,3 Ω • Compatibles Centaurus Sub Ohm / Sub-Coo",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3167,7 +3290,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#53",
+      "id": "data/materiel.json#54",
+      "reference": "resistances-lost-vape-ub-ultra",
+      "fiche": "/equipements/resistances-lost-vape-ub-ultra/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3175,7 +3300,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Lost Vape UB Ultra",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.3 Ω • Compatibles UB Ultra / PM-100",
+      "description": "0,15 Ω • 0,2 Ω • 0,3 Ω • Compatibles UB Ultra / PM-100",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3184,7 +3309,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#54",
+      "id": "data/materiel.json#55",
+      "reference": "resistances-lost-vape-ub-mini",
+      "fiche": "/equipements/resistances-lost-vape-ub-mini/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3192,7 +3319,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Lost Vape UB Mini",
       "saveurs": "",
-      "description": "0.6 Ω • Compatibles UB Mini / Thelema Go",
+      "description": "0,6 Ω • Compatibles UB Mini / Thelema Go",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3201,7 +3328,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#55",
+      "id": "data/materiel.json#56",
+      "reference": "resistances-voopoo-pnp",
+      "fiche": "/equipements/resistances-voopoo-pnp/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3209,7 +3338,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Voopoo PnP",
       "saveurs": "",
-      "description": "TM2 0.8 Ω • VM1 0.3 Ω • VM3 0.45 Ω • VM4 0.6 Ω • VM5 0.2 Ω • VM6 0.15 Ω",
+      "description": "TM2 0,8 Ω • VM1 0,3 Ω • VM3 0,45 Ω • VM4 0,6 Ω • VM5 0,2 Ω • VM6 0,15 Ω",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3218,7 +3347,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#56",
+      "id": "data/materiel.json#57",
+      "reference": "resistances-voopoo-pnp-x",
+      "fiche": "/equipements/resistances-voopoo-pnp-x/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3226,7 +3357,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Voopoo PnP X",
       "saveurs": "",
-      "description": "0.6 Ω • Compatibles PnP X",
+      "description": "0,6 Ω • Compatibles PnP X",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3235,7 +3366,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#57",
+      "id": "data/materiel.json#58",
+      "reference": "resistances-voopoo-tpp",
+      "fiche": "/equipements/resistances-voopoo-tpp/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3243,7 +3376,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Voopoo TPP",
       "saveurs": "",
-      "description": "DM1 0.15 Ω • DM2 0.2 Ω • DM3 0.15 Ω • DM4 0.3 Ω",
+      "description": "DM1 0,15 Ω • DM2 0,2 Ω • DM3 0,15 Ω • DM4 0,3 Ω",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3252,7 +3385,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#58",
+      "id": "data/materiel.json#59",
+      "reference": "resistances-justfog-q14-q16",
+      "fiche": "/equipements/resistances-justfog-q14-q16/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3260,7 +3395,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Justfog Q14 / Q16",
       "saveurs": "",
-      "description": "1.2 Ω • 1.6 Ω • Compatibles Q14 / Q16 / Q16 Pro",
+      "description": "1,2 Ω • 1,6 Ω • Compatibles Q14 / Q16 / Q16 Pro",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3269,7 +3404,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#59",
+      "id": "data/materiel.json#60",
+      "reference": "resistances-vaptio-cosmo",
+      "fiche": "/equipements/resistances-vaptio-cosmo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3277,7 +3414,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaptio Cosmo",
       "saveurs": "",
-      "description": "0.7 Ω • 1.2 Ω • Compatibles Cosmo",
+      "description": "0,7 Ω • 1,2 Ω • Compatibles Cosmo",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3286,7 +3423,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#60",
+      "id": "data/materiel.json#61",
+      "reference": "resistances-dotmod-dotstick",
+      "fiche": "/equipements/resistances-dotmod-dotstick/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3294,7 +3433,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Dotmod DotStick",
       "saveurs": "",
-      "description": "1.0 Ω • Compatible DotStick",
+      "description": "1,0 Ω • Compatible DotStick",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3303,7 +3442,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#61",
+      "id": "data/materiel.json#62",
+      "reference": "resistances-eleaf-ec2-melo",
+      "fiche": "/equipements/resistances-eleaf-ec2-melo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3311,7 +3452,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Eleaf EC2 Melo",
       "saveurs": "",
-      "description": "0.3 Ω • 0.5 Ω • Compatibles Melo",
+      "description": "0,3 Ω • 0,5 Ω • Compatibles Melo",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3320,7 +3461,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#62",
+      "id": "data/materiel.json#63",
+      "reference": "resistances-eleaf-hw",
+      "fiche": "/equipements/resistances-eleaf-hw/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3328,7 +3471,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Eleaf HW",
       "saveurs": "",
-      "description": "HW1 0.2 Ω • Compatible HW",
+      "description": "HW1 0,2 Ω • Compatible HW",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3337,7 +3480,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#63",
+      "id": "data/materiel.json#64",
+      "reference": "resistances-joyetech-bf-ss316",
+      "fiche": "/equipements/resistances-joyetech-bf-ss316/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3354,7 +3499,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#64",
+      "id": "data/materiel.json#65",
+      "reference": "resistances-smok-tfv16",
+      "fiche": "/equipements/resistances-smok-tfv16/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3362,7 +3509,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Smok TFV16",
       "saveurs": "",
-      "description": "Dual Mesh 0.12 Ω • Compatible TFV16",
+      "description": "Dual Mesh 0,12 Ω • Compatible TFV16",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3371,7 +3518,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#65",
+      "id": "data/materiel.json#66",
+      "reference": "resistances-smok-tfv18",
+      "fiche": "/equipements/resistances-smok-tfv18/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3379,7 +3528,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Smok TFV18",
       "saveurs": "",
-      "description": "0.15 Ω • 0.33 Ω • Compatible TFV18",
+      "description": "0,15 Ω • 0,33 Ω • Compatible TFV18",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3388,7 +3537,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#66",
+      "id": "data/materiel.json#67",
+      "reference": "cartouches-xros-vaporesso",
+      "fiche": "/equipements/cartouches-xros-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3396,7 +3547,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches XROS",
       "saveurs": "",
-      "description": "0.4 Ω • 0.6 Ω • 1.0 Ω • 1.2 Ω • Compatibles XROS, XROS Pro et XROS 5.",
+      "description": "0,4 Ω • 0,6 Ω • 1,0 Ω • 1,2 Ω • Compatibles XROS, XROS Pro, XROS 5 et XROS 6 Mini.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3405,7 +3556,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#67",
+      "id": "data/materiel.json#68",
+      "reference": "cartouches-vibe-se-vaporesso",
+      "fiche": "/equipements/cartouches-vibe-se-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3413,7 +3566,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Vibe SE",
       "saveurs": "",
-      "description": "0.6 Ω / 0.8 Ω • Compatibles Vibe et Vibe SE.",
+      "description": "0,6 Ω / 0,8 Ω • Compatibles Vibe et Vibe SE.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3422,7 +3575,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#68",
+      "id": "data/materiel.json#69",
+      "reference": "cartouches-armour-g-vaporesso",
+      "fiche": "/equipements/cartouches-armour-g-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3439,7 +3594,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#69",
+      "id": "data/materiel.json#70",
+      "reference": "cartouches-luxe-xr-vaporesso",
+      "fiche": "/equipements/cartouches-luxe-xr-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3456,7 +3613,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#70",
+      "id": "data/materiel.json#71",
+      "reference": "cartouches-luxe-x-vaporesso",
+      "fiche": "/equipements/cartouches-luxe-x-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3464,7 +3623,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Luxe X",
       "saveurs": "",
-      "description": "0.4 Ω • Compatibles Luxe X.",
+      "description": "0,4 Ω • Compatibles Luxe X.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3473,7 +3632,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#71",
+      "id": "data/materiel.json#72",
+      "reference": "cartouches-eco-nano-vaporesso",
+      "fiche": "/equipements/cartouches-eco-nano-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3481,7 +3642,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Eco Nano",
       "saveurs": "",
-      "description": "0.8 Ω • Grande autonomie 6 ml.",
+      "description": "0,8 Ω • Grande autonomie 6 ml.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3490,7 +3651,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#72",
+      "id": "data/materiel.json#73",
+      "reference": "cartouches-veco-go-vaporesso",
+      "fiche": "/equipements/cartouches-veco-go-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3498,7 +3661,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Veco Go",
       "saveurs": "",
-      "description": "0.6 Ω • Réservoir 5 ml.",
+      "description": "0,6 Ω • Réservoir 5 ml.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3507,7 +3670,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#73",
+      "id": "data/materiel.json#74",
+      "reference": "cartouches-soul-geekvape",
+      "fiche": "/equipements/cartouches-soul-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3515,7 +3680,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Soul",
       "saveurs": "",
-      "description": "0.6 Ω • 1.0 Ω • Compatibles Soul et Soul 2.",
+      "description": "0,6 Ω • 1,0 Ω • Compatibles Soul et Soul 2.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3524,7 +3689,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#74",
+      "id": "data/materiel.json#75",
+      "reference": "cartouches-peak-geekvape",
+      "fiche": "/equipements/cartouches-peak-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3532,7 +3699,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Peak",
       "saveurs": "",
-      "description": "0.8 Ω • Compatibles Peak.",
+      "description": "0,8 Ω • 4 ml • Compatibles Peak et Peak 2.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3541,7 +3708,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#75",
+      "id": "data/materiel.json#76",
+      "reference": "cartouches-digi-q-geekvape",
+      "fiche": "/equipements/cartouches-digi-q-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3549,7 +3718,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Digi Q",
       "saveurs": "",
-      "description": "0.6 Ω • Compatibles Digi Q et Vista.",
+      "description": "0,6 Ω • Compatibles Digi Q et Vista.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3558,7 +3727,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#76",
+      "id": "data/materiel.json#77",
+      "reference": "cartouches-force-geekvape",
+      "fiche": "/equipements/cartouches-force-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3575,7 +3746,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#77",
+      "id": "data/materiel.json#78",
+      "reference": "cartouches-vilter-aspire",
+      "fiche": "/equipements/cartouches-vilter-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3583,7 +3756,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Vilter",
       "saveurs": "",
-      "description": "0.8 Ω • 1.0 Ω • Compatibles Vilter et Vilter 2.",
+      "description": "0,8 Ω • 1,0 Ω • Compatibles Vilter, Vilter 2 et Vilter Max.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3592,7 +3765,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#78",
+      "id": "data/materiel.json#79",
+      "reference": "cartouches-fluffi-aspire",
+      "fiche": "/equipements/cartouches-fluffi-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3600,7 +3775,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Fluffi",
       "saveurs": "",
-      "description": "0.6 Ω • 1.0 Ω • Compatibles Fluffi.",
+      "description": "0,6 Ω • 1,0 Ω • Compatibles Fluffi.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3609,7 +3784,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#79",
+      "id": "data/materiel.json#80",
+      "reference": "cartouches-magnum-aspire",
+      "fiche": "/equipements/cartouches-magnum-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3617,7 +3794,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Magnum",
       "saveurs": "",
-      "description": "0.25 Ω • Compatibles Magnum.",
+      "description": "Magnum : 0,25 Ω ou 0,40 Ω • Magnum Nano : 0,40 Ω uniquement parmi ces deux versions.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3626,7 +3803,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#80",
+      "id": "data/materiel.json#81",
+      "reference": "cartouches-tg-pod-aspire",
+      "fiche": "/equipements/cartouches-tg-pod-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3634,7 +3813,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches TG Pod",
       "saveurs": "",
-      "description": "0.8 Ω • 1.0 Ω • Compatibles Cyber G et TG Pod.",
+      "description": "0,8 Ω • 1,0 Ω • Compatibles Cyber G et TG Pod.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3643,7 +3822,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#81",
+      "id": "data/materiel.json#82",
+      "reference": "cartouches-vmate-voopoo",
+      "fiche": "/equipements/cartouches-vmate-voopoo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3651,7 +3832,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Vmate",
       "saveurs": "",
-      "description": "0.7 Ω • 1.0 Ω • 1.2 Ω • Compatibles Vmate.",
+      "description": "0,7 Ω • 1,0 Ω • 1,2 Ω • Compatibles Vmate.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3660,7 +3841,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#82",
+      "id": "data/materiel.json#83",
+      "reference": "cartouches-ito-voopoo",
+      "fiche": "/equipements/cartouches-ito-voopoo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3668,7 +3851,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches ITO",
       "saveurs": "",
-      "description": "0.7 Ω • Compatibles Doric et ITO.",
+      "description": "0,7 Ω • Compatibles Doric et ITO.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3677,7 +3860,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#83",
+      "id": "data/materiel.json#84",
+      "reference": "cartouches-vprime-oxva",
+      "fiche": "/equipements/cartouches-vprime-oxva/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3694,15 +3879,36 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#84",
+      "id": "data/materiel.json#85",
+      "reference": "cartouches-dotpod-max-dotmod",
+      "fiche": "/equipements/cartouches-dotpod-max-dotmod/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Dotmod",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Cartouches DotPod Max",
+      "saveurs": "",
+      "description": "Compatibles dotPod Max et dotPod Max Lite.",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/cartouche-dotpod.webp",
+      "categorie": "Cartouches",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#86",
+      "reference": "accu-18650-mpv-4000-mah",
+      "fiche": "/equipements/accu-18650-mpv-4000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "MPV",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Accu 18650 MPV 20A 4000 mAh",
+      "nom": "Accu 18650 MPV 4 000 mAh",
       "saveurs": "",
-      "description": "18650 • 4000 mAh • 20A",
+      "description": "9 A en continu • 18 A maximum en pointe • 4 000 mAh",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3711,7 +3917,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#85",
+      "id": "data/materiel.json#87",
+      "reference": "accu-18650-kuurve-4000-mah",
+      "fiche": "/equipements/accu-18650-kuurve-4000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3719,7 +3927,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu 18650 Kuurve 4000 mAh",
       "saveurs": "",
-      "description": "18650 • 4000 mAh • Double accu conseillé",
+      "description": "18650 • 4 000 mAh • 8 A en continu",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3728,15 +3936,17 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#86",
+      "id": "data/materiel.json#88",
+      "reference": "accu-18650-mpv-3800-mah",
+      "fiche": "/equipements/accu-18650-mpv-3800-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "MPV",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Accu 20A 3800 mAh MPV",
+      "nom": "Accu 18650 MPV 3 800 mAh",
       "saveurs": "",
-      "description": "18650 • 3800 mAh • 20A",
+      "description": "10 A en continu • 20 A maximum en pointe • Version 3 800 mAh / 20 A",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3745,7 +3955,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#87",
+      "id": "data/materiel.json#89",
+      "reference": "accu-samsung-25r",
+      "fiche": "/equipements/accu-samsung-25r/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3753,7 +3965,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu Samsung 25R",
       "saveurs": "",
-      "description": "18650 • Référence fiable • Forte décharge",
+      "description": "18650 • Le fabricant déconseille l’utilisation de cette cellule seule dans une cigarette électronique.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3762,15 +3974,17 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#88",
+      "id": "data/materiel.json#90",
+      "reference": "accu-30a-21700-mpv-5000-mah",
+      "fiche": "/equipements/accu-30a-21700-mpv-5000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "MPV",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Accu 30A 21700 MPV 5000 mAh",
+      "nom": "Accu 21700 MPV 5 000 mAh",
       "saveurs": "",
-      "description": "21700 • 5000 mAh • 30A",
+      "description": "21700 • 5 000 mAh • 30 A en continu",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3779,7 +3993,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#89",
+      "id": "data/materiel.json#91",
+      "reference": "accu-kuurve-21700-5000-mah",
+      "fiche": "/equipements/accu-kuurve-21700-5000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3787,7 +4003,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu Kuurve 21700 5000 mAh",
       "saveurs": "",
-      "description": "21700 • 5000 mAh • Grande autonomie",
+      "description": "21700 • 5 000 mAh • Courant recommandé de 10 A",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3796,7 +4012,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#90",
+      "id": "data/materiel.json#92",
+      "reference": "accu-sony-vtc6-3000-mah",
+      "fiche": "/equipements/accu-sony-vtc6-3000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3804,7 +4022,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu Sony VTC6 3000 mAh",
       "saveurs": "",
-      "description": "18650 • 3000 mAh • Pour double accus",
+      "description": "18650 • Le fabricant déconseille l’utilisation de cette cellule seule dans une cigarette électronique.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3813,7 +4031,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#91",
+      "id": "data/materiel.json#93",
+      "reference": "accu-vtc5a-2600-mah-sony",
+      "fiche": "/equipements/accu-vtc5a-2600-mah-sony/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3821,7 +4041,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu VTC5A 2600 mAh",
       "saveurs": "",
-      "description": "18650 • 2600 mAh • Haute décharge",
+      "description": "18650 • Le fabricant déconseille l’utilisation de cette cellule seule dans une cigarette électronique.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3830,7 +4050,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#92",
+      "id": "data/materiel.json#94",
+      "reference": "adaptateur-secteur-usb-usb-c-kuurve",
+      "fiche": "/equipements/adaptateur-secteur-usb-usb-c-kuurve/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3847,7 +4069,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#93",
+      "id": "data/materiel.json#95",
+      "reference": "adaptateur-secteur-fumytech",
+      "fiche": "/equipements/adaptateur-secteur-fumytech/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3864,7 +4088,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#94",
+      "id": "data/materiel.json#96",
+      "reference": "adaptateur-secteur-usb-2a",
+      "fiche": "/equipements/adaptateur-secteur-usb-2a/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3872,7 +4098,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Adaptateur secteur USB 2A",
       "saveurs": "",
-      "description": "USB 2A • Recharge simple et fiable",
+      "description": "Adaptateur secteur USB 2 A • Vérifiez la tension et le câble de votre chargeur.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3881,7 +4107,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#95",
+      "id": "data/materiel.json#97",
+      "reference": "cable-usb-c",
+      "fiche": "/equipements/cable-usb-c/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3898,7 +4126,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#96",
+      "id": "data/materiel.json#98",
+      "reference": "chargeur-a1-kuurve",
+      "fiche": "/equipements/chargeur-a1-kuurve/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3906,7 +4136,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur A1 Kuurve",
       "saveurs": "",
-      "description": "Simple accu • Charge externe compacte",
+      "description": "1 emplacement • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3915,7 +4145,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#97",
+      "id": "data/materiel.json#99",
+      "reference": "chargeur-a2-kuurve",
+      "fiche": "/equipements/chargeur-a2-kuurve/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3923,7 +4155,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur A2 Kuurve",
       "saveurs": "",
-      "description": "Double accus • Charge externe pratique",
+      "description": "2 emplacements • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3932,7 +4164,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#98",
+      "id": "data/materiel.json#100",
+      "reference": "chargeur-c4-mpv",
+      "fiche": "/equipements/chargeur-c4-mpv/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3940,7 +4174,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur C4 MPV",
       "saveurs": "",
-      "description": "4 accus • Idéal box double accu",
+      "description": "4 emplacements • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3949,7 +4183,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#99",
+      "id": "data/materiel.json#101",
+      "reference": "chargeur-fc1-mpv",
+      "fiche": "/equipements/chargeur-fc1-mpv/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3957,7 +4193,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur FC1 MPV",
       "saveurs": "",
-      "description": "Simple accu • Compact et pratique",
+      "description": "1 emplacement • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3966,7 +4202,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#100",
+      "id": "data/materiel.json#102",
+      "reference": "chargeur-fc2-mpv",
+      "fiche": "/equipements/chargeur-fc2-mpv/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3974,7 +4212,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur FC2 MPV",
       "saveurs": "",
-      "description": "Double accus • Charge externe",
+      "description": "2 emplacements • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -3983,7 +4221,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#101",
+      "id": "data/materiel.json#103",
+      "reference": "slim-k2-chargeur-efest",
+      "fiche": "/equipements/slim-k2-chargeur-efest/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -3991,7 +4231,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Slim K2 Chargeur",
       "saveurs": "",
-      "description": "Double accus • Chargeur compact",
+      "description": "2 emplacements • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -4000,7 +4240,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#102",
+      "id": "data/materiel.json#104",
+      "reference": "bouteille-vide-dual-fill-75-ml",
+      "fiche": "/equipements/bouteille-vide-dual-fill-75-ml/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4017,7 +4259,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#103",
+      "id": "data/materiel.json#105",
+      "reference": "coton-cotton-pro-bp-mods",
+      "fiche": "/equipements/coton-cotton-pro-bp-mods/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4034,7 +4278,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#104",
+      "id": "data/materiel.json#106",
+      "reference": "decapsuleur-we-are-vape",
+      "fiche": "/equipements/decapsuleur-we-are-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4051,7 +4297,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#105",
+      "id": "data/materiel.json#107",
+      "reference": "drip-tip-t2",
+      "fiche": "/equipements/drip-tip-t2/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4068,7 +4316,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#106",
+      "id": "data/materiel.json#108",
+      "reference": "drip-tip-teflon",
+      "fiche": "/equipements/drip-tip-teflon/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4085,7 +4335,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#107",
+      "id": "data/materiel.json#109",
+      "reference": "drip-tip-tout-modele",
+      "fiche": "/equipements/drip-tip-tout-modele/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4102,7 +4354,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#108",
+      "id": "data/materiel.json#110",
+      "reference": "drip-tip-zlide-innokin",
+      "fiche": "/equipements/drip-tip-zlide-innokin/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4119,7 +4373,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#109",
+      "id": "data/materiel.json#111",
+      "reference": "etui",
+      "fiche": "/equipements/etui/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4136,7 +4392,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#110",
+      "id": "data/materiel.json#112",
+      "reference": "etui-silicone-accu-18650",
+      "fiche": "/equipements/etui-silicone-accu-18650/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4153,7 +4411,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#111",
+      "id": "data/materiel.json#113",
+      "reference": "filtre-pod-vilter-vilter-v2-vilter-max-aspire",
+      "fiche": "/equipements/filtre-pod-vilter-vilter-v2-vilter-max-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4170,7 +4430,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#112",
+      "id": "data/materiel.json#114",
+      "reference": "fiole-bouteille-vide-toute-contenance",
+      "fiche": "/equipements/fiole-bouteille-vide-toute-contenance/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4187,7 +4449,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#113",
+      "id": "data/materiel.json#115",
+      "reference": "mini-tools-kit-v2-geekvape",
+      "fiche": "/equipements/mini-tools-kit-v2-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4204,7 +4468,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#114",
+      "id": "data/materiel.json#116",
+      "reference": "pochette-neoprene-s-ou-l",
+      "fiche": "/equipements/pochette-neoprene-s-ou-l/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4221,7 +4487,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#115",
+      "id": "data/materiel.json#117",
+      "reference": "porte-interchangeable-bt200-limited-lost-vape",
+      "fiche": "/equipements/porte-interchangeable-bt200-limited-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4238,11 +4506,13 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#116",
+      "id": "data/materiel.json#118",
+      "reference": "portes-m200-rose-lost-vape",
+      "fiche": "/equipements/portes-m200-rose-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
-      "marque": "Geekvape",
+      "marque": "Lost Vape",
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Portes M200 Rose",
       "saveurs": "",
@@ -4255,7 +4525,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#117",
+      "id": "data/materiel.json#119",
+      "reference": "protection-tpu-armour-itank-5-ml-vaporesso",
+      "fiche": "/equipements/protection-tpu-armour-itank-5-ml-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4272,7 +4544,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#118",
+      "id": "data/materiel.json#120",
+      "reference": "protection-tpu-armour-itank-8-ml-vaporesso",
+      "fiche": "/equipements/protection-tpu-armour-itank-8-ml-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4289,7 +4563,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#119",
+      "id": "data/materiel.json#121",
+      "reference": "pyrex",
+      "fiche": "/equipements/pyrex/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4306,7 +4582,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#120",
+      "id": "data/materiel.json#122",
+      "reference": "sacoche-de-transport-army-camouflage",
+      "fiche": "/equipements/sacoche-de-transport-army-camouflage/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4323,7 +4601,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#121",
+      "id": "data/materiel.json#123",
+      "reference": "spray-hydroalcoolique-vanille-100-ml-akiva",
+      "fiche": "/equipements/spray-hydroalcoolique-vanille-100-ml-akiva/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4340,7 +4620,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#122",
+      "id": "data/materiel.json#124",
+      "reference": "support-e-cig-voiture",
+      "fiche": "/equipements/support-e-cig-voiture/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4357,7 +4639,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#123",
+      "id": "data/materiel.json#125",
+      "reference": "vape-band-heroes",
+      "fiche": "/equipements/vape-band-heroes/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4374,7 +4658,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#124",
+      "id": "data/materiel.json#126",
+      "reference": "wrap-divers-installation-21700",
+      "fiche": "/equipements/wrap-divers-installation-21700/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4391,7 +4677,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#125",
+      "id": "data/materiel.json#127",
+      "reference": "wrap-dotmod-installation-18650",
+      "fiche": "/equipements/wrap-dotmod-installation-18650/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4408,7 +4696,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#126",
+      "id": "data/materiel.json#128",
+      "reference": "thelema-quest-q200-pro-lost-vape",
+      "fiche": "/equipements/thelema-quest-q200-pro-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -4422,6 +4712,44 @@
       "versions": "",
       "image": "uploads/questq200.webp",
       "categorie": "Box double accus",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#129",
+      "reference": "kit-vast-vaporesso",
+      "fiche": "/equipements/kit-vast-vaporesso/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Vaporesso",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Kit Pod VAST 10 ml",
+      "saveurs": "",
+      "description": "Batterie de 1 600 mAh • 30 W max. • Tirage réglable • Cartouche 3 en 1 (0,8 / 0,6 / 0,4 Ω) • USB-C",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/kit-vast-vaporesso.webp",
+      "categorie": "Pods",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#130",
+      "reference": "cartouches-vast-vaporesso-x2",
+      "fiche": "/equipements/cartouches-vast-vaporesso-x2/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Vaporesso",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Cartouches VAST 10 ml × 2",
+      "saveurs": "",
+      "description": "Lot de 2 cartouches de 10 ml • Résistance intégrée 3 en 1 (0,8 / 0,6 / 0,4 Ω) • Pour le kit VAST.",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/cartouches-vast-vaporesso-x2.webp",
+      "categorie": "Cartouches",
       "tags": []
     },
     {
@@ -9666,6 +9994,8 @@
   "autres_produits": [
     {
       "id": "data/materiel.json#1",
+      "reference": "vilter-2-aspire",
+      "fiche": "/equipements/vilter-2-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9683,6 +10013,8 @@
     },
     {
       "id": "data/materiel.json#2",
+      "reference": "vilter-max-aspire",
+      "fiche": "/equipements/vilter-max-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9700,23 +10032,27 @@
     },
     {
       "id": "data/materiel.json#3",
+      "reference": "xros-6-mini-vaporesso",
+      "fiche": "/equipements/xros-6-mini-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Vaporesso",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "XROS 5 Mini",
+      "nom": "XROS 6 Mini",
       "saveurs": "",
-      "description": "1500 mAh • Pod compact • Excellent rendu saveur",
+      "description": "1 600 mAh • Tirage réglable • Cartouches XROS",
       "format": "",
       "nicotine": "",
       "versions": "",
-      "image": "uploads/xros-5-mini.webp",
+      "image": "uploads/xros-6-mini.webp",
       "categorie": "Pods",
       "tags": []
     },
     {
       "id": "data/materiel.json#4",
+      "reference": "vibe-se-vaporesso",
+      "fiche": "/equipements/vibe-se-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9734,6 +10070,8 @@
     },
     {
       "id": "data/materiel.json#5",
+      "reference": "peak-2-geekvape",
+      "fiche": "/equipements/peak-2-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9751,12 +10089,14 @@
     },
     {
       "id": "data/materiel.json#6",
+      "reference": "digi-q-geekvape",
+      "fiche": "/equipements/digi-q-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Geekvape",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Digi Q",
+      "nom": "Digi Q Vista",
       "saveurs": "",
       "description": "1600 mAh • Écran LED incurvé • Compact et lisible",
       "format": "",
@@ -9768,6 +10108,8 @@
     },
     {
       "id": "data/materiel.json#7",
+      "reference": "soul-2-geekvape",
+      "fiche": "/equipements/soul-2-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9785,6 +10127,27 @@
     },
     {
       "id": "data/materiel.json#8",
+      "reference": "dotpod-max-lite",
+      "fiche": "/equipements/dotpod-max-lite/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "DotMod",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "DotPod Max Lite",
+      "saveurs": "",
+      "description": "2 100 mAh • 60 W max. • Écran couleur • 8 modes d’éclairage LED • Tirage réglable",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/dotpod.webp",
+      "categorie": "Pods",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#9",
+      "reference": "aegis-force-geekvape",
+      "fiche": "/equipements/aegis-force-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9792,7 +10155,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Aegis Force",
       "saveurs": "",
-      "description": "3000 mAh • Kit robuste • Très bonne autonomie",
+      "description": "3 200 mAh • Cartouche Force • Résistance B Series interchangeable",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -9801,7 +10164,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#9",
+      "id": "data/materiel.json#10",
+      "reference": "magnum-aspire",
+      "fiche": "/equipements/magnum-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9809,7 +10174,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Magnum",
       "saveurs": "",
-      "description": "3800 mAh • Grande contenance 6Ml • Très bonne autonomie",
+      "description": "3800 mAh • Cartouche de 6 ml • Très bonne autonomie",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -9818,7 +10183,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#10",
+      "id": "data/materiel.json#11",
+      "reference": "magnum-nano-aspire",
+      "fiche": "/equipements/magnum-nano-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9826,7 +10193,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Magnum NANO",
       "saveurs": "",
-      "description": "1800 mAh • Grande contenance 6Ml",
+      "description": "1800 mAh • Cartouche de 6 ml",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -9835,7 +10202,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#11",
+      "id": "data/materiel.json#12",
+      "reference": "luxe-xr-max-2-vaporesso",
+      "fiche": "/equipements/luxe-xr-max-2-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9843,7 +10212,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Luxe XR Max 2",
       "saveurs": "",
-      "description": "3000 mAh • Ultra polyvalent • Vape RDL à DL",
+      "description": "3 200 mAh • Cartouches Luxe X ou Luxe XR • Tirage RDL à DL",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -9852,13 +10221,15 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#12",
+      "id": "data/materiel.json#13",
+      "reference": "box-batterie-integree-solo-3-geekvape",
+      "fiche": "/equipements/box-batterie-integree-solo-3-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Geekvape",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Box batterie intégrée Solo 3",
+      "nom": "Aegis Solo 3 · batterie intégrée",
       "saveurs": "",
       "description": "Batterie intégrée • Format robuste • Usage quotidien",
       "format": "",
@@ -9869,7 +10240,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#13",
+      "id": "data/materiel.json#14",
+      "reference": "huracan-lx-aspire",
+      "fiche": "/equipements/huracan-lx-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9886,13 +10259,15 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#14",
+      "id": "data/materiel.json#15",
+      "reference": "aegis-solo-3-geekvape",
+      "fiche": "/equipements/aegis-solo-3-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Geekvape",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Aegis Solo 3",
+      "nom": "Aegis Solo 3 · 18650",
       "saveurs": "",
       "description": "Simple accu 18650 • Robuste • Jusqu'à 100W",
       "format": "",
@@ -9903,7 +10278,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#15",
+      "id": "data/materiel.json#16",
+      "reference": "vinci-spark-100-voopoo",
+      "fiche": "/equipements/vinci-spark-100-voopoo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9920,7 +10297,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#16",
+      "id": "data/materiel.json#17",
+      "reference": "centaurus-m100-v2-lost-vape",
+      "fiche": "/equipements/centaurus-m100-v2-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9937,7 +10316,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#17",
+      "id": "data/materiel.json#18",
+      "reference": "thelema-solo-100w-lost-vape",
+      "fiche": "/equipements/thelema-solo-100w-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9945,7 +10326,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Thelema Solo 100W",
       "saveurs": "",
-      "description": "Simple accu 21700 / 18650 • Légère • Jusqu'à 100W",
+      "description": "1 accu 21700 ou 18650 avec adaptateur • Jusqu’à 100 W",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -9954,7 +10335,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#18",
+      "id": "data/materiel.json#19",
+      "reference": "centaurus-n100-lost-vape",
+      "fiche": "/equipements/centaurus-n100-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9962,7 +10345,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Centaurus N100",
       "saveurs": "",
-      "description": "Simple accu 21700 • Légère • Jusqu'à 100W",
+      "description": "1 accu 21700 ou 18650 avec adaptateur • Jusqu’à 100 W",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -9971,7 +10354,47 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#19",
+      "id": "data/materiel.json#20",
+      "reference": "thelema-solo-pro-lost-vape",
+      "fiche": "/equipements/thelema-solo-pro-lost-vape/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Lost Vape",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Thelema Solo PRO",
+      "saveurs": "",
+      "description": "1 accu 21700 ou 18650 avec adaptateur • Jusqu’à 100 W",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/thelemasolopro.webp",
+      "categorie": "Box simple accu 21700",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#21",
+      "reference": "aegis-solo-5-geekvape",
+      "fiche": "/equipements/aegis-solo-5-geekvape/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Geekvape",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Aegis Solo 5",
+      "saveurs": "",
+      "description": "Simple accu 21700 ou 18650 avec adaptateur • 5 à 100 W • IP68",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/box-aegis-solo-5-geekvape.webp",
+      "categorie": "Box simple accu 21700",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#22",
+      "reference": "aegis-legend-2-l200-geekvape",
+      "fiche": "/equipements/aegis-legend-2-l200-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -9988,7 +10411,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#20",
+      "id": "data/materiel.json#23",
+      "reference": "aegis-legend-3-geekvape",
+      "fiche": "/equipements/aegis-legend-3-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10005,7 +10430,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#21",
+      "id": "data/materiel.json#24",
+      "reference": "aegis-legend-5-geekvape",
+      "fiche": "/equipements/aegis-legend-5-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10022,49 +10449,17 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#22",
+      "id": "data/materiel.json#25",
+      "reference": "centaurus-m200-moonlit-spire-lost-vape",
+      "fiche": "/equipements/centaurus-m200-moonlit-spire-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "Lost Vape",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Centaurus M200 ASAKUZA BLOOM",
+      "nom": "Centaurus M200 Moonlit Spire",
       "saveurs": "",
-      "description": "Double accu 18650 • Finition premium • 200W",
-      "format": "",
-      "nicotine": "",
-      "versions": "",
-      "image": "uploads/centaurus-m200-asakuza.webp",
-      "categorie": "Box double accus",
-      "tags": []
-    },
-    {
-      "id": "data/materiel.json#23",
-      "type": "produit",
-      "source": "data/materiel.json",
-      "page": "materiel.html",
-      "marque": "Lost Vape",
-      "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Centaurus M200 Sakura Edition",
-      "saveurs": "",
-      "description": "Double accu 18650 • Édition Sakura • 200W",
-      "format": "",
-      "nicotine": "",
-      "versions": "",
-      "image": "uploads/centaurus-m200-sakura.webp",
-      "categorie": "Box double accus",
-      "tags": []
-    },
-    {
-      "id": "data/materiel.json#24",
-      "type": "produit",
-      "source": "data/materiel.json",
-      "page": "materiel.html",
-      "marque": "Lost Vape",
-      "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Centaurus M200 Moonlight Spire",
-      "saveurs": "",
-      "description": "Double accu 18650 • Édition Monolith Spire • 200W",
+      "description": "2 accus 18650 • Édition Moonlit Spire • 200 W",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10073,7 +10468,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#25",
+      "id": "data/materiel.json#26",
+      "reference": "centaurus-n200-lost-vape",
+      "fiche": "/equipements/centaurus-n200-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10090,7 +10487,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#26",
+      "id": "data/materiel.json#27",
+      "reference": "gen-200-vaporesso",
+      "fiche": "/equipements/gen-200-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10107,7 +10506,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#27",
+      "id": "data/materiel.json#28",
+      "reference": "melo-6-eleaf",
+      "fiche": "/equipements/melo-6-eleaf/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10124,7 +10525,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#28",
+      "id": "data/materiel.json#29",
+      "reference": "itank-t-dual-vaporesso",
+      "fiche": "/equipements/itank-t-dual-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10141,7 +10544,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#29",
+      "id": "data/materiel.json#30",
+      "reference": "z-subohm-5-geekvape",
+      "fiche": "/equipements/z-subohm-5-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10158,7 +10563,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#30",
+      "id": "data/materiel.json#31",
+      "reference": "z-subohm-se-geekvape",
+      "fiche": "/equipements/z-subohm-se-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10175,7 +10582,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#31",
+      "id": "data/materiel.json#32",
+      "reference": "centaurus-lost-vape",
+      "fiche": "/equipements/centaurus-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10192,7 +10601,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#32",
+      "id": "data/materiel.json#33",
+      "reference": "centaurus-sub-coo-lost-vape",
+      "fiche": "/equipements/centaurus-sub-coo-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10209,7 +10620,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#33",
+      "id": "data/materiel.json#34",
+      "reference": "z-nano-v3-geekvape",
+      "fiche": "/equipements/z-nano-v3-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10226,7 +10639,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#34",
+      "id": "data/materiel.json#35",
+      "reference": "zenith-nex-innokin",
+      "fiche": "/equipements/zenith-nex-innokin/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10243,7 +10658,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#35",
+      "id": "data/materiel.json#36",
+      "reference": "zlide-d24-innokin",
+      "fiche": "/equipements/zlide-d24-innokin/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10260,7 +10677,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#36",
+      "id": "data/materiel.json#37",
+      "reference": "zenith-2-innokin",
+      "fiche": "/equipements/zenith-2-innokin/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10277,7 +10696,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#37",
+      "id": "data/materiel.json#38",
+      "reference": "resistances-geekvape-b-series",
+      "fiche": "/equipements/resistances-geekvape-b-series/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10285,7 +10706,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape B Series",
       "saveurs": "",
-      "description": "0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 1.2 Ω • Compatibles B Series",
+      "description": "0,2 Ω • 0,3 Ω • 0,4 Ω • 0,6 Ω • 1,2 Ω • Compatibles B Series",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10294,7 +10715,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#38",
+      "id": "data/materiel.json#39",
+      "reference": "resistances-geekvape-z-series",
+      "fiche": "/equipements/resistances-geekvape-z-series/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10302,7 +10725,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape Z Series",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.4 Ω • Compatibles clearomiseurs Z Series",
+      "description": "0,15 Ω • 0,2 Ω • 0,4 Ω • Compatibles clearomiseurs Z Series",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10311,7 +10734,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#39",
+      "id": "data/materiel.json#40",
+      "reference": "resistances-geekvape-z-xm",
+      "fiche": "/equipements/resistances-geekvape-z-xm/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10319,7 +10744,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape Z XM",
       "saveurs": "",
-      "description": "0.15 Ω • 0.4 Ω • Version Boost • Compatibles Z XM",
+      "description": "0,15 Ω • 0,4 Ω • Version Boost • Compatibles Z XM",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10328,7 +10753,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#40",
+      "id": "data/materiel.json#41",
+      "reference": "resistances-geekvape-m-series",
+      "fiche": "/equipements/resistances-geekvape-m-series/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10336,7 +10763,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape M Series",
       "saveurs": "",
-      "description": "0.14 Ω • 0.15 Ω Quadra • 0.2 Ω Triple • Vape très puissante",
+      "description": "0,14 Ω • 0,15 Ω Quadra • 0,2 Ω Triple • Vape très puissante",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10345,7 +10772,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#41",
+      "id": "data/materiel.json#42",
+      "reference": "resistances-geekvape-p-series",
+      "fiche": "/equipements/resistances-geekvape-p-series/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10353,7 +10782,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Geekvape P Series",
       "saveurs": "",
-      "description": "0.2 Ω • 0.4 Ω • Compatibles P Series",
+      "description": "0,2 Ω • 0,4 Ω • Compatibles P Series",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10362,7 +10791,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#42",
+      "id": "data/materiel.json#43",
+      "reference": "resistances-vaporesso-gtx",
+      "fiche": "/equipements/resistances-vaporesso-gtx/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10370,7 +10801,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaporesso GTX",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 0.8 Ω • 1.2 Ω",
+      "description": "0,15 Ω • 0,2 Ω • 0,3 Ω • 0,4 Ω • 0,6 Ω • 0,8 Ω • 1,2 Ω",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10379,7 +10810,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#43",
+      "id": "data/materiel.json#44",
+      "reference": "resistances-vaporesso-gti",
+      "fiche": "/equipements/resistances-vaporesso-gti/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10387,7 +10820,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaporesso GTi",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.4 Ω • 0.5 Ω • Compatibles iTank",
+      "description": "0,15 Ω • 0,2 Ω • 0,4 Ω • 0,5 Ω • Compatibles iTank",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10396,7 +10829,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#44",
+      "id": "data/materiel.json#45",
+      "reference": "resistances-vaporesso-euc",
+      "fiche": "/equipements/resistances-vaporesso-euc/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10404,7 +10839,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaporesso EUC",
       "saveurs": "",
-      "description": "Ceramic 0.3 Ω / 0.6 Ω • Traditional 0.3 Ω / 0.4 Ω / 0.5 Ω",
+      "description": "Ceramic 0,3 Ω / 0,6 Ω • Traditional 0,3 Ω / 0,4 Ω / 0,5 Ω",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10413,7 +10848,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#45",
+      "id": "data/materiel.json#46",
+      "reference": "resistances-vaporesso-gt-core",
+      "fiche": "/equipements/resistances-vaporesso-gt-core/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10421,7 +10858,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaporesso GT Core",
       "saveurs": "",
-      "description": "0.5 Ω • Compatible GT Core",
+      "description": "0,5 Ω • Compatible GT Core",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10430,7 +10867,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#46",
+      "id": "data/materiel.json#47",
+      "reference": "resistances-innokin-z-coil",
+      "fiche": "/equipements/resistances-innokin-z-coil/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10438,7 +10877,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Innokin Z-Coil",
       "saveurs": "",
-      "description": "0.3 Ω • 0.8 Ω • 1.6 Ω • Compatibles Zenith, Zenith 2, Zenith Nex et Zlide",
+      "description": "0,3 Ω • 0,8 Ω • 1,6 Ω • Compatibles Zenith, Zenith 2, Zenith Nex et Zlide",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10447,7 +10886,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#47",
+      "id": "data/materiel.json#48",
+      "reference": "resistances-innokin-prism-s",
+      "fiche": "/equipements/resistances-innokin-prism-s/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10455,7 +10896,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Innokin Prism S",
       "saveurs": "",
-      "description": "0.8 Ω • 1.5 Ω • Compatibles Prism S",
+      "description": "0,8 Ω • 1,5 Ω • Compatibles Prism S",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10464,7 +10905,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#48",
+      "id": "data/materiel.json#49",
+      "reference": "resistances-innokin-prism-t18e",
+      "fiche": "/equipements/resistances-innokin-prism-t18e/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10481,7 +10924,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#49",
+      "id": "data/materiel.json#50",
+      "reference": "resistances-aspire-nautilus",
+      "fiche": "/equipements/resistances-aspire-nautilus/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10489,7 +10934,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Aspire Nautilus",
       "saveurs": "",
-      "description": "0.7 Ω • 1.6 Ω • 1.8 Ω • Compatibles Nautilus",
+      "description": "0,7 Ω • 1,6 Ω • 1,8 Ω • Compatibles Nautilus",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10498,7 +10943,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#50",
+      "id": "data/materiel.json#51",
+      "reference": "resistances-aspire-bp",
+      "fiche": "/equipements/resistances-aspire-bp/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10506,7 +10953,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Aspire BP",
       "saveurs": "",
-      "description": "0.15 Ω • 0.4 Ω • 0.6 Ω • Compatibles BP Series",
+      "description": "0,15 Ω • 0,4 Ω • 0,6 Ω • Compatibles BP Series",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10515,7 +10962,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#51",
+      "id": "data/materiel.json#52",
+      "reference": "resistances-aspire-bvc-k1",
+      "fiche": "/equipements/resistances-aspire-bvc-k1/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10523,7 +10972,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Aspire BVC K1",
       "saveurs": "",
-      "description": "1.6 Ω • 1.8 Ω • Compatibles K1 / BVC",
+      "description": "1,6 Ω • 1,8 Ω • Compatibles K1 / BVC",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10532,7 +10981,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#52",
+      "id": "data/materiel.json#53",
+      "reference": "resistances-lost-vape-ub-max",
+      "fiche": "/equipements/resistances-lost-vape-ub-max/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10540,7 +10991,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Lost Vape UB Max",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.3 Ω • Compatibles Centaurus Sub Ohm / Sub-Coo",
+      "description": "0,15 Ω • 0,2 Ω • 0,3 Ω • Compatibles Centaurus Sub Ohm / Sub-Coo",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10549,7 +11000,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#53",
+      "id": "data/materiel.json#54",
+      "reference": "resistances-lost-vape-ub-ultra",
+      "fiche": "/equipements/resistances-lost-vape-ub-ultra/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10557,7 +11010,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Lost Vape UB Ultra",
       "saveurs": "",
-      "description": "0.15 Ω • 0.2 Ω • 0.3 Ω • Compatibles UB Ultra / PM-100",
+      "description": "0,15 Ω • 0,2 Ω • 0,3 Ω • Compatibles UB Ultra / PM-100",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10566,7 +11019,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#54",
+      "id": "data/materiel.json#55",
+      "reference": "resistances-lost-vape-ub-mini",
+      "fiche": "/equipements/resistances-lost-vape-ub-mini/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10574,7 +11029,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Lost Vape UB Mini",
       "saveurs": "",
-      "description": "0.6 Ω • Compatibles UB Mini / Thelema Go",
+      "description": "0,6 Ω • Compatibles UB Mini / Thelema Go",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10583,7 +11038,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#55",
+      "id": "data/materiel.json#56",
+      "reference": "resistances-voopoo-pnp",
+      "fiche": "/equipements/resistances-voopoo-pnp/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10591,7 +11048,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Voopoo PnP",
       "saveurs": "",
-      "description": "TM2 0.8 Ω • VM1 0.3 Ω • VM3 0.45 Ω • VM4 0.6 Ω • VM5 0.2 Ω • VM6 0.15 Ω",
+      "description": "TM2 0,8 Ω • VM1 0,3 Ω • VM3 0,45 Ω • VM4 0,6 Ω • VM5 0,2 Ω • VM6 0,15 Ω",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10600,7 +11057,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#56",
+      "id": "data/materiel.json#57",
+      "reference": "resistances-voopoo-pnp-x",
+      "fiche": "/equipements/resistances-voopoo-pnp-x/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10608,7 +11067,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Voopoo PnP X",
       "saveurs": "",
-      "description": "0.6 Ω • Compatibles PnP X",
+      "description": "0,6 Ω • Compatibles PnP X",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10617,7 +11076,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#57",
+      "id": "data/materiel.json#58",
+      "reference": "resistances-voopoo-tpp",
+      "fiche": "/equipements/resistances-voopoo-tpp/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10625,7 +11086,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Voopoo TPP",
       "saveurs": "",
-      "description": "DM1 0.15 Ω • DM2 0.2 Ω • DM3 0.15 Ω • DM4 0.3 Ω",
+      "description": "DM1 0,15 Ω • DM2 0,2 Ω • DM3 0,15 Ω • DM4 0,3 Ω",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10634,7 +11095,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#58",
+      "id": "data/materiel.json#59",
+      "reference": "resistances-justfog-q14-q16",
+      "fiche": "/equipements/resistances-justfog-q14-q16/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10642,7 +11105,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Justfog Q14 / Q16",
       "saveurs": "",
-      "description": "1.2 Ω • 1.6 Ω • Compatibles Q14 / Q16 / Q16 Pro",
+      "description": "1,2 Ω • 1,6 Ω • Compatibles Q14 / Q16 / Q16 Pro",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10651,7 +11114,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#59",
+      "id": "data/materiel.json#60",
+      "reference": "resistances-vaptio-cosmo",
+      "fiche": "/equipements/resistances-vaptio-cosmo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10659,7 +11124,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Vaptio Cosmo",
       "saveurs": "",
-      "description": "0.7 Ω • 1.2 Ω • Compatibles Cosmo",
+      "description": "0,7 Ω • 1,2 Ω • Compatibles Cosmo",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10668,7 +11133,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#60",
+      "id": "data/materiel.json#61",
+      "reference": "resistances-dotmod-dotstick",
+      "fiche": "/equipements/resistances-dotmod-dotstick/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10676,7 +11143,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Dotmod DotStick",
       "saveurs": "",
-      "description": "1.0 Ω • Compatible DotStick",
+      "description": "1,0 Ω • Compatible DotStick",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10685,7 +11152,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#61",
+      "id": "data/materiel.json#62",
+      "reference": "resistances-eleaf-ec2-melo",
+      "fiche": "/equipements/resistances-eleaf-ec2-melo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10693,7 +11162,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Eleaf EC2 Melo",
       "saveurs": "",
-      "description": "0.3 Ω • 0.5 Ω • Compatibles Melo",
+      "description": "0,3 Ω • 0,5 Ω • Compatibles Melo",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10702,7 +11171,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#62",
+      "id": "data/materiel.json#63",
+      "reference": "resistances-eleaf-hw",
+      "fiche": "/equipements/resistances-eleaf-hw/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10710,7 +11181,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Eleaf HW",
       "saveurs": "",
-      "description": "HW1 0.2 Ω • Compatible HW",
+      "description": "HW1 0,2 Ω • Compatible HW",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10719,7 +11190,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#63",
+      "id": "data/materiel.json#64",
+      "reference": "resistances-joyetech-bf-ss316",
+      "fiche": "/equipements/resistances-joyetech-bf-ss316/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10736,7 +11209,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#64",
+      "id": "data/materiel.json#65",
+      "reference": "resistances-smok-tfv16",
+      "fiche": "/equipements/resistances-smok-tfv16/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10744,7 +11219,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Smok TFV16",
       "saveurs": "",
-      "description": "Dual Mesh 0.12 Ω • Compatible TFV16",
+      "description": "Dual Mesh 0,12 Ω • Compatible TFV16",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10753,7 +11228,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#65",
+      "id": "data/materiel.json#66",
+      "reference": "resistances-smok-tfv18",
+      "fiche": "/equipements/resistances-smok-tfv18/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10761,7 +11238,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Résistances Smok TFV18",
       "saveurs": "",
-      "description": "0.15 Ω • 0.33 Ω • Compatible TFV18",
+      "description": "0,15 Ω • 0,33 Ω • Compatible TFV18",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10770,7 +11247,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#66",
+      "id": "data/materiel.json#67",
+      "reference": "cartouches-xros-vaporesso",
+      "fiche": "/equipements/cartouches-xros-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10778,7 +11257,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches XROS",
       "saveurs": "",
-      "description": "0.4 Ω • 0.6 Ω • 1.0 Ω • 1.2 Ω • Compatibles XROS, XROS Pro et XROS 5.",
+      "description": "0,4 Ω • 0,6 Ω • 1,0 Ω • 1,2 Ω • Compatibles XROS, XROS Pro, XROS 5 et XROS 6 Mini.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10787,7 +11266,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#67",
+      "id": "data/materiel.json#68",
+      "reference": "cartouches-vibe-se-vaporesso",
+      "fiche": "/equipements/cartouches-vibe-se-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10795,7 +11276,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Vibe SE",
       "saveurs": "",
-      "description": "0.6 Ω / 0.8 Ω • Compatibles Vibe et Vibe SE.",
+      "description": "0,6 Ω / 0,8 Ω • Compatibles Vibe et Vibe SE.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10804,7 +11285,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#68",
+      "id": "data/materiel.json#69",
+      "reference": "cartouches-armour-g-vaporesso",
+      "fiche": "/equipements/cartouches-armour-g-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10821,7 +11304,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#69",
+      "id": "data/materiel.json#70",
+      "reference": "cartouches-luxe-xr-vaporesso",
+      "fiche": "/equipements/cartouches-luxe-xr-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10838,7 +11323,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#70",
+      "id": "data/materiel.json#71",
+      "reference": "cartouches-luxe-x-vaporesso",
+      "fiche": "/equipements/cartouches-luxe-x-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10846,7 +11333,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Luxe X",
       "saveurs": "",
-      "description": "0.4 Ω • Compatibles Luxe X.",
+      "description": "0,4 Ω • Compatibles Luxe X.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10855,7 +11342,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#71",
+      "id": "data/materiel.json#72",
+      "reference": "cartouches-eco-nano-vaporesso",
+      "fiche": "/equipements/cartouches-eco-nano-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10863,7 +11352,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Eco Nano",
       "saveurs": "",
-      "description": "0.8 Ω • Grande autonomie 6 ml.",
+      "description": "0,8 Ω • Grande autonomie 6 ml.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10872,7 +11361,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#72",
+      "id": "data/materiel.json#73",
+      "reference": "cartouches-veco-go-vaporesso",
+      "fiche": "/equipements/cartouches-veco-go-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10880,7 +11371,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Veco Go",
       "saveurs": "",
-      "description": "0.6 Ω • Réservoir 5 ml.",
+      "description": "0,6 Ω • Réservoir 5 ml.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10889,7 +11380,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#73",
+      "id": "data/materiel.json#74",
+      "reference": "cartouches-soul-geekvape",
+      "fiche": "/equipements/cartouches-soul-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10897,7 +11390,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Soul",
       "saveurs": "",
-      "description": "0.6 Ω • 1.0 Ω • Compatibles Soul et Soul 2.",
+      "description": "0,6 Ω • 1,0 Ω • Compatibles Soul et Soul 2.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10906,7 +11399,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#74",
+      "id": "data/materiel.json#75",
+      "reference": "cartouches-peak-geekvape",
+      "fiche": "/equipements/cartouches-peak-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10914,7 +11409,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Peak",
       "saveurs": "",
-      "description": "0.8 Ω • Compatibles Peak.",
+      "description": "0,8 Ω • 4 ml • Compatibles Peak et Peak 2.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10923,7 +11418,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#75",
+      "id": "data/materiel.json#76",
+      "reference": "cartouches-digi-q-geekvape",
+      "fiche": "/equipements/cartouches-digi-q-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10931,7 +11428,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Digi Q",
       "saveurs": "",
-      "description": "0.6 Ω • Compatibles Digi Q et Vista.",
+      "description": "0,6 Ω • Compatibles Digi Q et Vista.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10940,7 +11437,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#76",
+      "id": "data/materiel.json#77",
+      "reference": "cartouches-force-geekvape",
+      "fiche": "/equipements/cartouches-force-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10957,7 +11456,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#77",
+      "id": "data/materiel.json#78",
+      "reference": "cartouches-vilter-aspire",
+      "fiche": "/equipements/cartouches-vilter-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10965,7 +11466,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Vilter",
       "saveurs": "",
-      "description": "0.8 Ω • 1.0 Ω • Compatibles Vilter et Vilter 2.",
+      "description": "0,8 Ω • 1,0 Ω • Compatibles Vilter, Vilter 2 et Vilter Max.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10974,7 +11475,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#78",
+      "id": "data/materiel.json#79",
+      "reference": "cartouches-fluffi-aspire",
+      "fiche": "/equipements/cartouches-fluffi-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10982,7 +11485,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Fluffi",
       "saveurs": "",
-      "description": "0.6 Ω • 1.0 Ω • Compatibles Fluffi.",
+      "description": "0,6 Ω • 1,0 Ω • Compatibles Fluffi.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -10991,7 +11494,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#79",
+      "id": "data/materiel.json#80",
+      "reference": "cartouches-magnum-aspire",
+      "fiche": "/equipements/cartouches-magnum-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -10999,7 +11504,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Magnum",
       "saveurs": "",
-      "description": "0.25 Ω • Compatibles Magnum.",
+      "description": "Magnum : 0,25 Ω ou 0,40 Ω • Magnum Nano : 0,40 Ω uniquement parmi ces deux versions.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11008,7 +11513,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#80",
+      "id": "data/materiel.json#81",
+      "reference": "cartouches-tg-pod-aspire",
+      "fiche": "/equipements/cartouches-tg-pod-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11016,7 +11523,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches TG Pod",
       "saveurs": "",
-      "description": "0.8 Ω • 1.0 Ω • Compatibles Cyber G et TG Pod.",
+      "description": "0,8 Ω • 1,0 Ω • Compatibles Cyber G et TG Pod.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11025,7 +11532,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#81",
+      "id": "data/materiel.json#82",
+      "reference": "cartouches-vmate-voopoo",
+      "fiche": "/equipements/cartouches-vmate-voopoo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11033,7 +11542,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches Vmate",
       "saveurs": "",
-      "description": "0.7 Ω • 1.0 Ω • 1.2 Ω • Compatibles Vmate.",
+      "description": "0,7 Ω • 1,0 Ω • 1,2 Ω • Compatibles Vmate.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11042,7 +11551,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#82",
+      "id": "data/materiel.json#83",
+      "reference": "cartouches-ito-voopoo",
+      "fiche": "/equipements/cartouches-ito-voopoo/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11050,7 +11561,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Cartouches ITO",
       "saveurs": "",
-      "description": "0.7 Ω • Compatibles Doric et ITO.",
+      "description": "0,7 Ω • Compatibles Doric et ITO.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11059,7 +11570,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#83",
+      "id": "data/materiel.json#84",
+      "reference": "cartouches-vprime-oxva",
+      "fiche": "/equipements/cartouches-vprime-oxva/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11076,15 +11589,36 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#84",
+      "id": "data/materiel.json#85",
+      "reference": "cartouches-dotpod-max-dotmod",
+      "fiche": "/equipements/cartouches-dotpod-max-dotmod/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Dotmod",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Cartouches DotPod Max",
+      "saveurs": "",
+      "description": "Compatibles dotPod Max et dotPod Max Lite.",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/cartouche-dotpod.webp",
+      "categorie": "Cartouches",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#86",
+      "reference": "accu-18650-mpv-4000-mah",
+      "fiche": "/equipements/accu-18650-mpv-4000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "MPV",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Accu 18650 MPV 20A 4000 mAh",
+      "nom": "Accu 18650 MPV 4 000 mAh",
       "saveurs": "",
-      "description": "18650 • 4000 mAh • 20A",
+      "description": "9 A en continu • 18 A maximum en pointe • 4 000 mAh",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11093,7 +11627,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#85",
+      "id": "data/materiel.json#87",
+      "reference": "accu-18650-kuurve-4000-mah",
+      "fiche": "/equipements/accu-18650-kuurve-4000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11101,7 +11637,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu 18650 Kuurve 4000 mAh",
       "saveurs": "",
-      "description": "18650 • 4000 mAh • Double accu conseillé",
+      "description": "18650 • 4 000 mAh • 8 A en continu",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11110,15 +11646,17 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#86",
+      "id": "data/materiel.json#88",
+      "reference": "accu-18650-mpv-3800-mah",
+      "fiche": "/equipements/accu-18650-mpv-3800-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "MPV",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Accu 20A 3800 mAh MPV",
+      "nom": "Accu 18650 MPV 3 800 mAh",
       "saveurs": "",
-      "description": "18650 • 3800 mAh • 20A",
+      "description": "10 A en continu • 20 A maximum en pointe • Version 3 800 mAh / 20 A",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11127,7 +11665,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#87",
+      "id": "data/materiel.json#89",
+      "reference": "accu-samsung-25r",
+      "fiche": "/equipements/accu-samsung-25r/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11135,7 +11675,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu Samsung 25R",
       "saveurs": "",
-      "description": "18650 • Référence fiable • Forte décharge",
+      "description": "18650 • Le fabricant déconseille l’utilisation de cette cellule seule dans une cigarette électronique.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11144,15 +11684,17 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#88",
+      "id": "data/materiel.json#90",
+      "reference": "accu-30a-21700-mpv-5000-mah",
+      "fiche": "/equipements/accu-30a-21700-mpv-5000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
       "marque": "MPV",
       "gamme": "Le matériel vape disponible en boutique",
-      "nom": "Accu 30A 21700 MPV 5000 mAh",
+      "nom": "Accu 21700 MPV 5 000 mAh",
       "saveurs": "",
-      "description": "21700 • 5000 mAh • 30A",
+      "description": "21700 • 5 000 mAh • 30 A en continu",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11161,7 +11703,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#89",
+      "id": "data/materiel.json#91",
+      "reference": "accu-kuurve-21700-5000-mah",
+      "fiche": "/equipements/accu-kuurve-21700-5000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11169,7 +11713,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu Kuurve 21700 5000 mAh",
       "saveurs": "",
-      "description": "21700 • 5000 mAh • Grande autonomie",
+      "description": "21700 • 5 000 mAh • Courant recommandé de 10 A",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11178,7 +11722,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#90",
+      "id": "data/materiel.json#92",
+      "reference": "accu-sony-vtc6-3000-mah",
+      "fiche": "/equipements/accu-sony-vtc6-3000-mah/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11186,7 +11732,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu Sony VTC6 3000 mAh",
       "saveurs": "",
-      "description": "18650 • 3000 mAh • Pour double accus",
+      "description": "18650 • Le fabricant déconseille l’utilisation de cette cellule seule dans une cigarette électronique.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11195,7 +11741,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#91",
+      "id": "data/materiel.json#93",
+      "reference": "accu-vtc5a-2600-mah-sony",
+      "fiche": "/equipements/accu-vtc5a-2600-mah-sony/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11203,7 +11751,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Accu VTC5A 2600 mAh",
       "saveurs": "",
-      "description": "18650 • 2600 mAh • Haute décharge",
+      "description": "18650 • Le fabricant déconseille l’utilisation de cette cellule seule dans une cigarette électronique.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11212,7 +11760,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#92",
+      "id": "data/materiel.json#94",
+      "reference": "adaptateur-secteur-usb-usb-c-kuurve",
+      "fiche": "/equipements/adaptateur-secteur-usb-usb-c-kuurve/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11229,7 +11779,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#93",
+      "id": "data/materiel.json#95",
+      "reference": "adaptateur-secteur-fumytech",
+      "fiche": "/equipements/adaptateur-secteur-fumytech/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11246,7 +11798,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#94",
+      "id": "data/materiel.json#96",
+      "reference": "adaptateur-secteur-usb-2a",
+      "fiche": "/equipements/adaptateur-secteur-usb-2a/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11254,7 +11808,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Adaptateur secteur USB 2A",
       "saveurs": "",
-      "description": "USB 2A • Recharge simple et fiable",
+      "description": "Adaptateur secteur USB 2 A • Vérifiez la tension et le câble de votre chargeur.",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11263,7 +11817,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#95",
+      "id": "data/materiel.json#97",
+      "reference": "cable-usb-c",
+      "fiche": "/equipements/cable-usb-c/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11280,7 +11836,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#96",
+      "id": "data/materiel.json#98",
+      "reference": "chargeur-a1-kuurve",
+      "fiche": "/equipements/chargeur-a1-kuurve/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11288,7 +11846,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur A1 Kuurve",
       "saveurs": "",
-      "description": "Simple accu • Charge externe compacte",
+      "description": "1 emplacement • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11297,7 +11855,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#97",
+      "id": "data/materiel.json#99",
+      "reference": "chargeur-a2-kuurve",
+      "fiche": "/equipements/chargeur-a2-kuurve/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11305,7 +11865,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur A2 Kuurve",
       "saveurs": "",
-      "description": "Double accus • Charge externe pratique",
+      "description": "2 emplacements • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11314,7 +11874,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#98",
+      "id": "data/materiel.json#100",
+      "reference": "chargeur-c4-mpv",
+      "fiche": "/equipements/chargeur-c4-mpv/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11322,7 +11884,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur C4 MPV",
       "saveurs": "",
-      "description": "4 accus • Idéal box double accu",
+      "description": "4 emplacements • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11331,7 +11893,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#99",
+      "id": "data/materiel.json#101",
+      "reference": "chargeur-fc1-mpv",
+      "fiche": "/equipements/chargeur-fc1-mpv/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11339,7 +11903,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur FC1 MPV",
       "saveurs": "",
-      "description": "Simple accu • Compact et pratique",
+      "description": "1 emplacement • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11348,7 +11912,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#100",
+      "id": "data/materiel.json#102",
+      "reference": "chargeur-fc2-mpv",
+      "fiche": "/equipements/chargeur-fc2-mpv/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11356,7 +11922,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Chargeur FC2 MPV",
       "saveurs": "",
-      "description": "Double accus • Charge externe",
+      "description": "2 emplacements • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11365,7 +11931,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#101",
+      "id": "data/materiel.json#103",
+      "reference": "slim-k2-chargeur-efest",
+      "fiche": "/equipements/slim-k2-chargeur-efest/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11373,7 +11941,7 @@
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Slim K2 Chargeur",
       "saveurs": "",
-      "description": "Double accus • Chargeur compact",
+      "description": "2 emplacements • Accus 18650 et 21700",
       "format": "",
       "nicotine": "",
       "versions": "",
@@ -11382,7 +11950,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#102",
+      "id": "data/materiel.json#104",
+      "reference": "bouteille-vide-dual-fill-75-ml",
+      "fiche": "/equipements/bouteille-vide-dual-fill-75-ml/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11399,7 +11969,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#103",
+      "id": "data/materiel.json#105",
+      "reference": "coton-cotton-pro-bp-mods",
+      "fiche": "/equipements/coton-cotton-pro-bp-mods/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11416,7 +11988,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#104",
+      "id": "data/materiel.json#106",
+      "reference": "decapsuleur-we-are-vape",
+      "fiche": "/equipements/decapsuleur-we-are-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11433,7 +12007,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#105",
+      "id": "data/materiel.json#107",
+      "reference": "drip-tip-t2",
+      "fiche": "/equipements/drip-tip-t2/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11450,7 +12026,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#106",
+      "id": "data/materiel.json#108",
+      "reference": "drip-tip-teflon",
+      "fiche": "/equipements/drip-tip-teflon/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11467,7 +12045,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#107",
+      "id": "data/materiel.json#109",
+      "reference": "drip-tip-tout-modele",
+      "fiche": "/equipements/drip-tip-tout-modele/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11484,7 +12064,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#108",
+      "id": "data/materiel.json#110",
+      "reference": "drip-tip-zlide-innokin",
+      "fiche": "/equipements/drip-tip-zlide-innokin/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11501,7 +12083,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#109",
+      "id": "data/materiel.json#111",
+      "reference": "etui",
+      "fiche": "/equipements/etui/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11518,7 +12102,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#110",
+      "id": "data/materiel.json#112",
+      "reference": "etui-silicone-accu-18650",
+      "fiche": "/equipements/etui-silicone-accu-18650/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11535,7 +12121,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#111",
+      "id": "data/materiel.json#113",
+      "reference": "filtre-pod-vilter-vilter-v2-vilter-max-aspire",
+      "fiche": "/equipements/filtre-pod-vilter-vilter-v2-vilter-max-aspire/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11552,7 +12140,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#112",
+      "id": "data/materiel.json#114",
+      "reference": "fiole-bouteille-vide-toute-contenance",
+      "fiche": "/equipements/fiole-bouteille-vide-toute-contenance/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11569,7 +12159,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#113",
+      "id": "data/materiel.json#115",
+      "reference": "mini-tools-kit-v2-geekvape",
+      "fiche": "/equipements/mini-tools-kit-v2-geekvape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11586,7 +12178,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#114",
+      "id": "data/materiel.json#116",
+      "reference": "pochette-neoprene-s-ou-l",
+      "fiche": "/equipements/pochette-neoprene-s-ou-l/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11603,7 +12197,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#115",
+      "id": "data/materiel.json#117",
+      "reference": "porte-interchangeable-bt200-limited-lost-vape",
+      "fiche": "/equipements/porte-interchangeable-bt200-limited-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11620,11 +12216,13 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#116",
+      "id": "data/materiel.json#118",
+      "reference": "portes-m200-rose-lost-vape",
+      "fiche": "/equipements/portes-m200-rose-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
-      "marque": "Geekvape",
+      "marque": "Lost Vape",
       "gamme": "Le matériel vape disponible en boutique",
       "nom": "Portes M200 Rose",
       "saveurs": "",
@@ -11637,7 +12235,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#117",
+      "id": "data/materiel.json#119",
+      "reference": "protection-tpu-armour-itank-5-ml-vaporesso",
+      "fiche": "/equipements/protection-tpu-armour-itank-5-ml-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11654,7 +12254,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#118",
+      "id": "data/materiel.json#120",
+      "reference": "protection-tpu-armour-itank-8-ml-vaporesso",
+      "fiche": "/equipements/protection-tpu-armour-itank-8-ml-vaporesso/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11671,7 +12273,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#119",
+      "id": "data/materiel.json#121",
+      "reference": "pyrex",
+      "fiche": "/equipements/pyrex/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11688,7 +12292,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#120",
+      "id": "data/materiel.json#122",
+      "reference": "sacoche-de-transport-army-camouflage",
+      "fiche": "/equipements/sacoche-de-transport-army-camouflage/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11705,7 +12311,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#121",
+      "id": "data/materiel.json#123",
+      "reference": "spray-hydroalcoolique-vanille-100-ml-akiva",
+      "fiche": "/equipements/spray-hydroalcoolique-vanille-100-ml-akiva/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11722,7 +12330,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#122",
+      "id": "data/materiel.json#124",
+      "reference": "support-e-cig-voiture",
+      "fiche": "/equipements/support-e-cig-voiture/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11739,7 +12349,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#123",
+      "id": "data/materiel.json#125",
+      "reference": "vape-band-heroes",
+      "fiche": "/equipements/vape-band-heroes/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11756,7 +12368,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#124",
+      "id": "data/materiel.json#126",
+      "reference": "wrap-divers-installation-21700",
+      "fiche": "/equipements/wrap-divers-installation-21700/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11773,7 +12387,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#125",
+      "id": "data/materiel.json#127",
+      "reference": "wrap-dotmod-installation-18650",
+      "fiche": "/equipements/wrap-dotmod-installation-18650/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11790,7 +12406,9 @@
       "tags": []
     },
     {
-      "id": "data/materiel.json#126",
+      "id": "data/materiel.json#128",
+      "reference": "thelema-quest-q200-pro-lost-vape",
+      "fiche": "/equipements/thelema-quest-q200-pro-lost-vape/",
       "type": "produit",
       "source": "data/materiel.json",
       "page": "materiel.html",
@@ -11804,6 +12422,44 @@
       "versions": "",
       "image": "uploads/questq200.webp",
       "categorie": "Box double accus",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#129",
+      "reference": "kit-vast-vaporesso",
+      "fiche": "/equipements/kit-vast-vaporesso/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Vaporesso",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Kit Pod VAST 10 ml",
+      "saveurs": "",
+      "description": "Batterie de 1 600 mAh • 30 W max. • Tirage réglable • Cartouche 3 en 1 (0,8 / 0,6 / 0,4 Ω) • USB-C",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/kit-vast-vaporesso.webp",
+      "categorie": "Pods",
+      "tags": []
+    },
+    {
+      "id": "data/materiel.json#130",
+      "reference": "cartouches-vast-vaporesso-x2",
+      "fiche": "/equipements/cartouches-vast-vaporesso-x2/",
+      "type": "produit",
+      "source": "data/materiel.json",
+      "page": "materiel.html",
+      "marque": "Vaporesso",
+      "gamme": "Le matériel vape disponible en boutique",
+      "nom": "Cartouches VAST 10 ml × 2",
+      "saveurs": "",
+      "description": "Lot de 2 cartouches de 10 ml • Résistance intégrée 3 en 1 (0,8 / 0,6 / 0,4 Ω) • Pour le kit VAST.",
+      "format": "",
+      "nicotine": "",
+      "versions": "",
+      "image": "uploads/cartouches-vast-vaporesso-x2.webp",
+      "categorie": "Cartouches",
       "tags": []
     }
   ]

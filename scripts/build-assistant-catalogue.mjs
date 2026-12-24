@@ -155,6 +155,10 @@ async function main() {
     records.forEach((record, index) => {
       products.push({
         id: `${source}#${index + 1}`,
+        ...(source === "data/materiel.json" && record.id ? {
+          reference: record.id,
+          fiche: "/equipements/" + record.id + "/"
+        } : {}),
         type: isLiquid(record) ? "liquide" : "produit",
         source,
         page,

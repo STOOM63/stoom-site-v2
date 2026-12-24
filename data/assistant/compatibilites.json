@@ -1,11 +1,11 @@
 
 {
-  "version": "1.1.0",
-  "mise_a_jour": "2026-06-20",
+  "version": "1.2.0",
+  "mise_a_jour": "2026-12-24",
   "source_catalogue": {
     "fichier": "data/materiel.json",
-    "commit_sha": "b16c4ee35107a5991552393db451fcde598ee67a",
-    "principe": "Les compatibilités indiquées proviennent des descriptions du catalogue STOOM. Toute compatibilité absente ou ambiguë doit être confirmée par une photo nette, une référence imprimée ou la boutique."
+    "commit_sha": null,
+    "principe": "Le catalogue STOOM identifie les références vendues. Les compatibilités tiennent compte du modèle et de la version de chaque consommable. En cas de doute, consulter la référence imprimée ou demander une photo nette ou une confirmation en boutique."
   },
   "boutique": {
     "nom": "STOOM Clermont-Ferrand",
@@ -23,7 +23,9 @@
     "compatibilites": [
       "Lorsqu'un matériel est marqué a_confirmer_reference_consommable, demander une photo nette du dessous de la cartouche ou de la résistance, ou orienter vers la boutique.",
       "Pour une résistance amovible, demander la référence imprimée sur la résistance quand elle est lisible.",
-      "Pour une cartouche intégrée, demander le modèle exact et la valeur en ohm imprimée sous la cartouche."
+      "Pour une cartouche intégrée, demander le modèle exact et la valeur en ohm imprimée sous la cartouche.",
+      "Si le modèle indique des valeurs_ohm, retenir uniquement les options de la famille correspondant à ces valeurs. Vérifier la version de la cartouche avant de choisir une résistance.",
+      "Un filtre est un accessoire optionnel. Les valeurs d’une cartouche 3 en 1 correspondent à ses modes de fonctionnement."
     ],
     "securite": [
       "Arrêter le diagnostic et orienter vers la boutique si un accu chauffe anormalement, est endommagé, gonflé, fuit, sent mauvais ou a subi un choc.",
@@ -55,6 +57,12 @@
       "Installer uniquement une résistance explicitement compatible avec cette cartouche.",
       "Humidifier légèrement le coton de la résistance neuve avant remplissage.",
       "Remplir la cartouche, attendre au moins 10 minutes et commencer doucement."
+    ],
+    "filtre": [
+      "Vérifier la référence du filtre et du pod Vilter. Distinguer le remplacement du filtre de celui de la cartouche."
+    ],
+    "identifier_cartouche": [
+      "Vérifier la référence imprimée sur la cartouche et le type de résistance avant de préciser le consommable à remplacer."
     ]
   },
   "diagnostic_rapide": {
@@ -89,15 +97,15 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches XROS"
+        "nom_reference_catalogue": "Cartouches XROS",
+        "id_reference_catalogue": "cartouches-xros-vaporesso"
       },
-      "description_catalogue": "0.4 Ω • 0.6 Ω • 1.0 Ω • 1.2 Ω • Compatibles XROS, XROS Pro et XROS 5.",
+      "description_catalogue": "0,4 Ω • 0,6 Ω • 1,0 Ω • 1,2 Ω • Compatibles XROS, XROS Pro, XROS 5 et XROS 6 Mini.",
       "resistance_integree": true,
       "options": [
         {
           "ohm": "0.4",
-          "profil": "plus aérien",
-          "conseil": "Réserver à un usage adapté à une cartouche 0.4 Ω ; confirmer le réglage sur le matériel."
+          "profil": "plus aérien"
         },
         {
           "ohm": "0.6",
@@ -113,7 +121,7 @@
         }
       ],
       "materiels_compatibles_connus": [
-        "Vaporesso XROS 5 Mini"
+        "Vaporesso XROS 6 Mini"
       ],
       "procedure": "cartouche_integree",
       "notes": ""
@@ -122,14 +130,17 @@
       "id": "vaporesso-vibe",
       "actif": true,
       "statut": "verifie_catalogue_stoom",
-      "nom": "Cartouches Vibe",
+      "nom": "Cartouches Vibe SE",
       "marque": "Vaporesso",
       "type": "cartouche",
-      "aliases": [],
+      "aliases": [
+        "Cartouches Vibe"
+      ],
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches Vibe SE"
+        "nom_reference_catalogue": "Cartouches Vibe SE",
+        "id_reference_catalogue": "cartouches-vibe-se-vaporesso"
       },
       "description_catalogue": "0.6 Ω / 0.8 Ω • Compatibles Vibe et Vibe SE.",
       "resistance_integree": true,
@@ -160,7 +171,8 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches Soul"
+        "nom_reference_catalogue": "Cartouches Soul",
+        "id_reference_catalogue": "cartouches-soul-geekvape"
       },
       "description_catalogue": "0.6 Ω • 1.0 Ω • Compatibles Soul et Soul 2.",
       "resistance_integree": true,
@@ -191,9 +203,10 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches Peak"
+        "nom_reference_catalogue": "Cartouches Peak",
+        "id_reference_catalogue": "cartouches-peak-geekvape"
       },
-      "description_catalogue": "0.8 Ω • Compatibles Peak.",
+      "description_catalogue": "0,8 Ω • 4 ml • Compatibles Peak et Peak 2.",
       "resistance_integree": true,
       "options": [
         {
@@ -214,11 +227,14 @@
       "nom": "Cartouches Digi Q",
       "marque": "Geekvape",
       "type": "cartouche",
-      "aliases": [],
+      "aliases": [
+        "Cartouches Digi Q Vista"
+      ],
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches Digi Q"
+        "nom_reference_catalogue": "Cartouches Digi Q",
+        "id_reference_catalogue": "cartouches-digi-q-geekvape"
       },
       "description_catalogue": "0.6 Ω • Compatibles Digi Q et Vista.",
       "resistance_integree": true,
@@ -229,7 +245,7 @@
         }
       ],
       "materiels_compatibles_connus": [
-        "Geekvape Digi Q"
+        "Geekvape Digi Q Vista"
       ],
       "procedure": "cartouche_integree",
       "notes": ""
@@ -245,9 +261,10 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches Vilter"
+        "nom_reference_catalogue": "Cartouches Vilter",
+        "id_reference_catalogue": "cartouches-vilter-aspire"
       },
-      "description_catalogue": "0.8 Ω • 1.0 Ω • Compatibles Vilter et Vilter 2.",
+      "description_catalogue": "0,8 Ω • 1,0 Ω • Compatibles Vilter, Vilter 2 et Vilter Max.",
       "resistance_integree": true,
       "options": [
         {
@@ -260,7 +277,8 @@
         }
       ],
       "materiels_compatibles_connus": [
-        "Aspire Vilter 2"
+        "Aspire Vilter 2",
+        "Aspire Vilter Max"
       ],
       "procedure": "cartouche_integree",
       "notes": ""
@@ -276,21 +294,34 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches Magnum"
+        "nom_reference_catalogue": "Cartouches Magnum",
+        "id_reference_catalogue": "cartouches-magnum-aspire"
       },
-      "description_catalogue": "0.25 Ω • Compatibles Magnum.",
+      "description_catalogue": "Magnum : 0,25 Ω ou 0,40 Ω • Magnum Nano : 0,40 Ω uniquement parmi ces deux versions.",
       "resistance_integree": true,
       "options": [
         {
           "ohm": "0.25",
-          "profil": "tirage aérien / puissance"
+          "profil": "tirage aérien / puissance",
+          "materiels_compatibles": [
+            "aspire-magnum"
+          ]
+        },
+        {
+          "ohm": "0.40",
+          "profil": "tirage aérien restreint",
+          "materiels_compatibles": [
+            "aspire-magnum",
+            "aspire-magnum-nano"
+          ]
         }
       ],
       "materiels_compatibles_connus": [
-        "Aspire Magnum"
+        "Aspire Magnum",
+        "Aspire Magnum NANO"
       ],
       "procedure": "cartouche_integree",
-      "notes": "La compatibilité avec Magnum NANO n’est pas ajoutée tant qu’elle n’est pas confirmée par une référence précise."
+      "notes": "Vérifier le modèle exact. Les deux valeurs conviennent au Magnum. Parmi ces deux références, seule la 0,40 Ω convient au Magnum Nano."
     },
     {
       "id": "vaporesso-luxe-xr",
@@ -303,7 +334,8 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches Luxe XR"
+        "nom_reference_catalogue": "Cartouches Luxe XR",
+        "id_reference_catalogue": "cartouches-luxe-xr-vaporesso"
       },
       "description_catalogue": "Version MTL ou DTL compatible Luxe XR et GTX.",
       "resistance_integree": false,
@@ -311,8 +343,25 @@
       "materiels_compatibles_connus": [
         "Vaporesso Luxe XR Max 2"
       ],
-      "procedure": "resistance_remplacable",
-      "notes": "Cartouche vide : associer avec les résistances GTX appropriées. Demander MTL ou DTL avant de recommander."
+      "procedure": "cartouche_vide",
+      "notes": "Vérifier la version Luxe XR et la valeur de la GTX. Les valeurs compatibles dépendent de la version MTL ou DTL.",
+      "resistances_compatibles": [
+        "vaporesso-gtx"
+      ],
+      "valeurs_ohm_par_version": {
+        "MTL": [
+          "0.6",
+          "0.8",
+          "1.2"
+        ],
+        "DTL": [
+          "0.15",
+          "0.2",
+          "0.3",
+          "0.4",
+          "0.6"
+        ]
+      }
     },
     {
       "id": "vaporesso-armour-g",
@@ -345,7 +394,8 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches Force"
+        "nom_reference_catalogue": "Cartouches Force",
+        "id_reference_catalogue": "cartouches-force-geekvape"
       },
       "description_catalogue": "Cartouches vides compatibles Force.",
       "resistance_integree": false,
@@ -353,8 +403,11 @@
       "materiels_compatibles_connus": [
         "Geekvape Aegis Force"
       ],
-      "procedure": "resistance_remplacable",
-      "notes": "Le catalogue confirme la cartouche Force mais pas la famille de résistances. Ne pas annoncer de résistance sans photo ou vérification boutique."
+      "procedure": "cartouche_vide",
+      "notes": "La cartouche Force vide utilise une résistance Geekvape B Series interchangeable.",
+      "resistances_compatibles": [
+        "geekvape-b-series"
+      ]
     },
     {
       "id": "vaporesso-luxe-x",
@@ -367,7 +420,8 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Cartouches Luxe X"
+        "nom_reference_catalogue": "Cartouches Luxe X",
+        "id_reference_catalogue": "cartouches-luxe-x-vaporesso"
       },
       "description_catalogue": "0.4 Ω • Compatibles Luxe X.",
       "resistance_integree": true,
@@ -377,9 +431,11 @@
           "profil": "plus aérien"
         }
       ],
-      "materiels_compatibles_connus": [],
+      "materiels_compatibles_connus": [
+        "Vaporesso Luxe XR Max 2"
+      ],
       "procedure": "cartouche_integree",
-      "notes": ""
+      "notes": "La version Luxe X 0,4 Ω intègre sa résistance. Remplacer la cartouche entière."
     },
     {
       "id": "vaporesso-eco-nano",
@@ -578,9 +634,10 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Résistances Geekvape B Series"
+        "nom_reference_catalogue": "Résistances Geekvape B Series",
+        "id_reference_catalogue": "resistances-geekvape-b-series"
       },
-      "description_catalogue": "0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 1.2 Ω • Compatibles B Series.",
+      "description_catalogue": "0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 1.2 Ω • Compatibles B Series",
       "resistance_integree": false,
       "options": [
         {
@@ -605,7 +662,9 @@
         }
       ],
       "materiels_compatibles_connus": [
-        "Geekvape Z Nano V3"
+        "Geekvape Z Nano V3",
+        "Cartouches Geekvape Force",
+        "Geekvape Aegis Force"
       ],
       "procedure": "resistance_remplacable",
       "notes": ""
@@ -748,9 +807,10 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Résistances Vaporesso GTX"
+        "nom_reference_catalogue": "Résistances Vaporesso GTX",
+        "id_reference_catalogue": "resistances-vaporesso-gtx"
       },
-      "description_catalogue": "0.15 Ω • 0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 0.8 Ω • 1.2 Ω.",
+      "description_catalogue": "0.15 Ω • 0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 0.8 Ω • 1.2 Ω",
       "resistance_integree": false,
       "options": [
         {
@@ -788,7 +848,7 @@
         "Cartouches Vaporesso Armour G"
       ],
       "procedure": "resistance_remplacable",
-      "notes": ""
+      "notes": "Sur le Luxe XR Max 2, la résistance GTX interchangeable nécessite une cartouche Luxe XR vide. Vérifier sa version MTL ou DTL."
     },
     {
       "id": "vaporesso-gti",
@@ -1481,6 +1541,92 @@
       "materiels_compatibles_connus": [],
       "procedure": "resistance_remplacable",
       "notes": ""
+    },
+    {
+      "id": "aspire-filtre-vilter",
+      "actif": true,
+      "statut": "verifie_catalogue_stoom",
+      "nom": "Filtre pod Vilter / Vilter v2 / Vilter MAX",
+      "marque": "Aspire",
+      "type": "filtre",
+      "aliases": [
+        "Filtre Vilter",
+        "Filtre Vilter 2",
+        "Filtre Vilter Max"
+      ],
+      "catalogue": {
+        "vendu_stoom": true,
+        "page": "materiel.html",
+        "nom_reference_catalogue": "Filtre pod Vilter / Vilter v2 / Vilter MAX",
+        "id_reference_catalogue": "filtre-pod-vilter-vilter-v2-vilter-max-aspire"
+      },
+      "description_catalogue": "Filtre type cigarette • Transition plus naturelle",
+      "resistance_integree": false,
+      "options": [],
+      "materiels_compatibles_connus": [
+        "Aspire Vilter 2",
+        "Aspire Vilter Max"
+      ],
+      "procedure": "filtre",
+      "notes": "Filtre facultatif pour les pods Vilter 2 et Vilter Max. La cartouche reste nécessaire."
+    },
+    {
+      "id": "dotmod-dotpod-max",
+      "actif": true,
+      "statut": "verifie_catalogue_stoom",
+      "nom": "Cartouches DotPod Max",
+      "marque": "Dotmod",
+      "type": "cartouche",
+      "aliases": [
+        "Cartouche dotPod Max"
+      ],
+      "catalogue": {
+        "vendu_stoom": true,
+        "page": "materiel.html",
+        "nom_reference_catalogue": "Cartouches DotPod Max",
+        "id_reference_catalogue": "cartouches-dotpod-max-dotmod"
+      },
+      "description_catalogue": "Compatibles dotPod Max et dotPod Max Lite.",
+      "resistance_integree": null,
+      "options": [],
+      "materiels_compatibles_connus": [
+        "DotMod DotPod Max Lite"
+      ],
+      "procedure": "identifier_cartouche",
+      "notes": "Vérifier la version de la cartouche dotPod Max. Le catalogue ne précise aucune valeur en ohms."
+    },
+    {
+      "id": "vaporesso-vast",
+      "actif": true,
+      "statut": "verifie_catalogue_stoom",
+      "nom": "Cartouches VAST 10 ml × 2",
+      "marque": "Vaporesso",
+      "type": "cartouche",
+      "aliases": [
+        "Cartouche VAST",
+        "Cartouches VAST 10 ml"
+      ],
+      "catalogue": {
+        "vendu_stoom": true,
+        "page": "materiel.html",
+        "nom_reference_catalogue": "Cartouches VAST 10 ml × 2",
+        "id_reference_catalogue": "cartouches-vast-vaporesso-x2"
+      },
+      "description_catalogue": "Lot de 2 cartouches de 10 ml • Résistance intégrée 3 en 1 (0,8 / 0,6 / 0,4 Ω) • Pour le kit VAST.",
+      "resistance_integree": true,
+      "options": [],
+      "materiels_compatibles_connus": [
+        "Vaporesso Kit Pod VAST 10 ml"
+      ],
+      "procedure": "cartouche_integree",
+      "notes": "Chaque cartouche VAST de 10 ml réunit les trois modes dans une seule résistance intégrée. Le lot contient deux cartouches identiques.",
+      "contenance_ml": 10,
+      "quantite_par_lot": 2,
+      "modes_ohm": [
+        "0.8",
+        "0.6",
+        "0.4"
+      ]
     }
   ],
   "materiels": [
@@ -1497,13 +1643,20 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Vilter 2"
+        "nom_reference_catalogue": "Vilter 2",
+        "id_reference_catalogue": "vilter-2-aspire"
       },
       "consommables_compatibles": [
         {
           "famille_id": "aspire-vilter",
           "recommande": true,
-          "note": "Cartouches Vilter 0.8 Ω ou 1.0 Ω."
+          "note": "Cartouche Vilter de 0,8 ou 1,0 Ω."
+        },
+        {
+          "famille_id": "aspire-filtre-vilter",
+          "recommande": true,
+          "note": "Filtre Vilter en option.",
+          "facultatif": true
         }
       ],
       "notes_assistant": "",
@@ -1513,26 +1666,27 @@
       ]
     },
     {
-      "id": "vaporesso-xros-5-mini",
+      "id": "vaporesso-xros-6-mini",
       "actif": true,
       "statut": "verifie_catalogue_stoom",
       "marque": "Vaporesso",
-      "nom": "XROS 5 Mini",
+      "nom": "XROS 6 Mini",
       "aliases": [
-        "Xros 5 mini",
-        "XROS Mini 5"
+        "XROS Mini 6",
+        "XROS 6 mini"
       ],
       "categorie": "Pod",
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "XROS 5 Mini"
+        "nom_reference_catalogue": "XROS 6 Mini",
+        "id_reference_catalogue": "xros-6-mini-vaporesso"
       },
       "consommables_compatibles": [
         {
           "famille_id": "vaporesso-xros",
           "recommande": true,
-          "note": "Cartouches XROS référencées sur le catalogue STOOM."
+          "note": "Cartouche XROS de 0,4, 0,6, 1,0 ou 1,2 Ω."
         }
       ],
       "notes_assistant": "",
@@ -1548,19 +1702,20 @@
       "marque": "Vaporesso",
       "nom": "Vibe SE",
       "aliases": [
-        "Vibe"
+        "Vibe SE"
       ],
       "categorie": "Pod",
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Vibe SE"
+        "nom_reference_catalogue": "Vibe SE",
+        "id_reference_catalogue": "vibe-se-vaporesso"
       },
       "consommables_compatibles": [
         {
           "famille_id": "vaporesso-vibe",
           "recommande": true,
-          "note": "Cartouches Vibe 0.6 Ω ou 0.8 Ω."
+          "note": "Cartouche Vibe SE de 0,6 ou 0,8 Ω."
         }
       ],
       "notes_assistant": "",
@@ -1582,13 +1737,14 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Peak 2"
+        "nom_reference_catalogue": "Peak 2",
+        "id_reference_catalogue": "peak-2-geekvape"
       },
       "consommables_compatibles": [
         {
           "famille_id": "geekvape-peak",
           "recommande": true,
-          "note": "Cartouche Peak 0.8 Ω."
+          "note": "Cartouche Peak de 4 ml à 0,8 Ω."
         }
       ],
       "notes_assistant": "",
@@ -1602,21 +1758,24 @@
       "actif": true,
       "statut": "verifie_catalogue_stoom",
       "marque": "Geekvape",
-      "nom": "Digi Q",
+      "nom": "Digi Q Vista",
       "aliases": [
-        "DigiQ"
+        "Digi Q",
+        "DigiQ",
+        "DigiQ Vista"
       ],
       "categorie": "Pod",
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Digi Q"
+        "nom_reference_catalogue": "Digi Q Vista",
+        "id_reference_catalogue": "digi-q-geekvape"
       },
       "consommables_compatibles": [
         {
           "famille_id": "geekvape-digi-q",
           "recommande": true,
-          "note": "Cartouche Digi Q 0.6 Ω."
+          "note": "Cartouche Digi Q de 0,6 Ω pour le Digi Q Vista."
         }
       ],
       "notes_assistant": "",
@@ -1638,13 +1797,14 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Soul 2"
+        "nom_reference_catalogue": "Soul 2",
+        "id_reference_catalogue": "soul-2-geekvape"
       },
       "consommables_compatibles": [
         {
           "famille_id": "geekvape-soul",
           "recommande": true,
-          "note": "Cartouches Soul 0.6 Ω ou 1.0 Ω."
+          "note": "Cartouche Soul de 0,6 ou 1,0 Ω."
         }
       ],
       "notes_assistant": "",
@@ -1664,16 +1824,23 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Aegis Force"
+        "nom_reference_catalogue": "Aegis Force",
+        "id_reference_catalogue": "aegis-force-geekvape"
       },
       "consommables_compatibles": [
         {
           "famille_id": "geekvape-force",
           "recommande": true,
-          "note": "Le catalogue confirme la cartouche Force. La résistance éventuelle doit être identifiée sur le consommable ou vérifiée en boutique."
+          "note": "Cartouche Force vide à équiper d’une résistance B Series."
+        },
+        {
+          "famille_id": "geekvape-b-series",
+          "recommande": true,
+          "note": "Résistance B Series interchangeable pour la cartouche Force.",
+          "cartouche_requise": "geekvape-force"
         }
       ],
-      "notes_assistant": "Ne pas proposer une famille de résistance sans référence lisible ou photo nette.",
+      "notes_assistant": "",
       "orientation_sav": [
         "Identifier le symptôme exact et vérifier le niveau de liquide, l’état des contacts et l’amorçage.",
         "Pour une fuite persistante, un défaut électronique ou un doute sur la compatibilité, orienter vers STOOM Clermont-Ferrand."
@@ -1690,13 +1857,18 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Magnum"
+        "nom_reference_catalogue": "Magnum",
+        "id_reference_catalogue": "magnum-aspire"
       },
       "consommables_compatibles": [
         {
           "famille_id": "aspire-magnum",
           "recommande": true,
-          "note": "Cartouche Magnum 0.25 Ω."
+          "note": "Cartouche Magnum à résistance intégrée de 0,25 ou 0,40 Ω.",
+          "valeurs_ohm": [
+            "0.25",
+            "0.40"
+          ]
         }
       ],
       "notes_assistant": "",
@@ -1712,28 +1884,34 @@
       "marque": "Vaporesso",
       "nom": "Luxe XR Max 2",
       "aliases": [
-        "Luxe XR Max II",
-        "Luxe XR Max"
+        "Luxe XR Max II"
       ],
       "categorie": "Kit",
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Luxe XR Max 2"
+        "nom_reference_catalogue": "Luxe XR Max 2",
+        "id_reference_catalogue": "luxe-xr-max-2-vaporesso"
       },
       "consommables_compatibles": [
         {
+          "famille_id": "vaporesso-luxe-x",
+          "recommande": true,
+          "note": "Cartouche Luxe X de 0,4 Ω à résistance intégrée."
+        },
+        {
           "famille_id": "vaporesso-luxe-xr",
           "recommande": true,
-          "note": "Cartouche Luxe XR version MTL ou DTL."
+          "note": "Cartouche vide Luxe XR, version MTL ou DTL, à équiper d’une résistance GTX."
         },
         {
           "famille_id": "vaporesso-gtx",
           "recommande": true,
-          "note": "Résistances GTX ; demander la cartouche MTL ou DTL et la valeur actuelle avant de proposer une résistance."
+          "note": "Résistance interchangeable GTX pour la cartouche Luxe XR uniquement. Vérifier la version MTL ou DTL.",
+          "cartouche_requise": "vaporesso-luxe-xr"
         }
       ],
-      "notes_assistant": "",
+      "notes_assistant": "Identifier la cartouche installée avant de proposer un remplacement. La Luxe X se remplace entièrement. Sur la Luxe XR, la résistance GTX se remplace séparément.",
       "orientation_sav": [
         "Identifier le symptôme exact et vérifier le niveau de liquide, l’état des contacts et l’amorçage.",
         "Pour une fuite persistante, un défaut électronique ou un doute sur la compatibilité, orienter vers STOOM Clermont-Ferrand."
@@ -2013,7 +2191,7 @@
     {
       "id": "aspire-vilter-max",
       "actif": true,
-      "statut": "a_confirmer_reference_consommable",
+      "statut": "verifie_catalogue_stoom",
       "marque": "Aspire",
       "nom": "Vilter Max",
       "aliases": [
@@ -2023,15 +2201,28 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Vilter Max"
+        "nom_reference_catalogue": "Vilter Max",
+        "id_reference_catalogue": "vilter-max-aspire"
       },
-      "consommables_compatibles": [],
-      "notes_assistant": "Le matériel est présent au catalogue STOOM, mais la cartouche compatible n’est pas explicitement identifiée dans les données actuelles. Demander une photo nette de la cartouche ou orienter vers la boutique."
+      "consommables_compatibles": [
+        {
+          "famille_id": "aspire-vilter",
+          "recommande": true,
+          "note": "Cartouche Vilter de 0,8 ou 1,0 Ω."
+        },
+        {
+          "famille_id": "aspire-filtre-vilter",
+          "recommande": true,
+          "note": "Filtre Vilter en option.",
+          "facultatif": true
+        }
+      ],
+      "notes_assistant": ""
     },
     {
       "id": "aspire-magnum-nano",
       "actif": true,
-      "statut": "a_confirmer_reference_consommable",
+      "statut": "verifie_catalogue_stoom",
       "marque": "Aspire",
       "nom": "Magnum NANO",
       "aliases": [
@@ -2041,10 +2232,20 @@
       "catalogue": {
         "vendu_stoom": true,
         "page": "materiel.html",
-        "nom_reference_catalogue": "Magnum NANO"
+        "nom_reference_catalogue": "Magnum NANO",
+        "id_reference_catalogue": "magnum-nano-aspire"
       },
-      "consommables_compatibles": [],
-      "notes_assistant": "Le matériel est présent au catalogue STOOM, mais la compatibilité avec Cartouches Magnum n’est pas explicitement indiquée. Demander une photo de la cartouche ou orienter vers la boutique."
+      "consommables_compatibles": [
+        {
+          "famille_id": "aspire-magnum",
+          "recommande": true,
+          "note": "Seule la cartouche Magnum de 0,40 Ω convient au Nano parmi les deux références du catalogue.",
+          "valeurs_ohm": [
+            "0.40"
+          ]
+        }
+      ],
+      "notes_assistant": "Pour le Nano, limiter les options du catalogue à la cartouche de 0,40 Ω."
     },
     {
       "id": "aspire-huracan-lx",
@@ -2063,6 +2264,68 @@
       },
       "consommables_compatibles": [],
       "notes_assistant": "La box est présente au catalogue. Le clearomiseur utilisé doit être identifié séparément avant toute recommandation de résistance."
+    },
+    {
+      "id": "dotmod-dotpod-max-lite",
+      "actif": true,
+      "statut": "verifie_catalogue_stoom",
+      "marque": "DotMod",
+      "nom": "DotPod Max Lite",
+      "aliases": [
+        "dotPod Max Lite",
+        "Dot Pod Max Lite"
+      ],
+      "categorie": "Pod",
+      "catalogue": {
+        "vendu_stoom": true,
+        "page": "materiel.html",
+        "nom_reference_catalogue": "DotPod Max Lite",
+        "id_reference_catalogue": "dotpod-max-lite"
+      },
+      "consommables_compatibles": [
+        {
+          "famille_id": "dotmod-dotpod-max",
+          "recommande": true,
+          "note": "Cartouche dotPod Max pour le dotPod Max Lite."
+        }
+      ],
+      "notes_assistant": "Vérifier la version et la référence sur la cartouche avant de préciser une valeur.",
+      "orientation_sav": [
+        "Identifier le symptôme exact et vérifier le niveau de liquide, l’état des contacts et l’amorçage.",
+        "Pour une fuite persistante, un défaut électronique ou un doute sur la compatibilité, orienter vers STOOM Clermont-Ferrand."
+      ]
+    },
+    {
+      "id": "vaporesso-vast-10-ml",
+      "actif": true,
+      "statut": "verifie_catalogue_stoom",
+      "marque": "Vaporesso",
+      "nom": "Kit Pod VAST 10 ml",
+      "aliases": [
+        "VAST",
+        "Pod VAST",
+        "VAST 10 ml",
+        "Kit VAST"
+      ],
+      "categorie": "Pod",
+      "catalogue": {
+        "vendu_stoom": true,
+        "page": "materiel.html",
+        "nom_reference_catalogue": "Kit Pod VAST 10 ml",
+        "id_reference_catalogue": "kit-vast-vaporesso"
+      },
+      "consommables_compatibles": [
+        {
+          "famille_id": "vaporesso-vast",
+          "recommande": true,
+          "note": "Lot de deux cartouches VAST de 10 ml avec résistance intégrée 3 en 1. Les modes 0,8, 0,6 et 0,4 Ω sont réunis dans chaque cartouche."
+        }
+      ],
+      "notes_assistant": "",
+      "orientation_sav": [
+        "Identifier le symptôme exact et vérifier le niveau de liquide, l’état des contacts et l’amorçage.",
+        "Pour une fuite persistante, un défaut électronique ou un doute sur la compatibilité, orienter vers STOOM Clermont-Ferrand."
+      ]
     }
   ]
 }

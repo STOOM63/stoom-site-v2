@@ -1,0 +1,443 @@
+{
+  "pieces": [
+    {
+      "appareil": "vilter-2-aspire",
+      "piece": "cartouches-vilter-aspire",
+      "precision": "Cartouche à résistance intégrée, en 0,8 ou 1,0 Ω.",
+      "source": "https://www.aspirecig.com/coil-platform/vilter-pods/"
+    },
+    {
+      "appareil": "vilter-2-aspire",
+      "piece": "filtre-pod-vilter-vilter-v2-vilter-max-aspire",
+      "precision": "Filtre en papier en option sur la cartouche Vilter.",
+      "source": "https://www.aspirecig.com/community/vilter-max-simple-strength-everyday-comfort/"
+    },
+    {
+      "appareil": "vilter-max-aspire",
+      "piece": "cartouches-vilter-aspire",
+      "precision": "Cartouche à résistance intégrée, en 0,8 ou 1,0 Ω.",
+      "source": "https://www.aspirecig.com/coil-platform/vilter-pods/"
+    },
+    {
+      "appareil": "vilter-max-aspire",
+      "piece": "filtre-pod-vilter-vilter-v2-vilter-max-aspire",
+      "precision": "Filtre en papier en option sur la cartouche Vilter.",
+      "source": "https://www.aspirecig.com/community/vilter-max-simple-strength-everyday-comfort/"
+    },
+    {
+      "appareil": "xros-6-mini-vaporesso",
+      "piece": "cartouches-xros-vaporesso",
+      "precision": "Cartouches de la série XROS à résistance intégrée.",
+      "source": "https://www.vaporesso.com/series-product/xros-series/xros6-mini"
+    },
+    {
+      "appareil": "vibe-se-vaporesso",
+      "piece": "cartouches-vibe-se-vaporesso",
+      "precision": "Une cartouche, deux modes de 0,6 et 0,8 Ω.",
+      "source": "https://www.vaporesso.com/series-product/vibe-pod/vibe-smart-pod"
+    },
+    {
+      "appareil": "peak-2-geekvape",
+      "piece": "cartouches-peak-geekvape",
+      "precision": "Cartouche Peak de 4 ml avec résistance de 0,8 Ω.",
+      "source": "https://store.geekvape.com/products/geekvape-peak-cartridge-pod-4ml"
+    },
+    {
+      "appareil": "digi-q-geekvape",
+      "piece": "cartouches-digi-q-geekvape",
+      "precision": "Cartouche Q à résistance intégrée de 0,6 Ω.",
+      "source": "https://store.geekvape.com/blogs/faq-products/faq-geekvape-q-replacement-cartridge-pod"
+    },
+    {
+      "appareil": "soul-2-geekvape",
+      "piece": "cartouches-soul-geekvape",
+      "precision": "Cartouche Soul en 0,6 ou 1,0 Ω.",
+      "source": "https://store.geekvape.com/products/geekvape-soul-cartridge-pod-2pcs-pack-4ml"
+    },
+    {
+      "appareil": "dotpod-max-lite",
+      "piece": "cartouches-dotpod-max-dotmod",
+      "precision": "La version Lite accepte les cartouches dotPod Max.",
+      "source": "https://dotmod.com/products/dotpod-max-lite"
+    },
+    {
+      "appareil": "aegis-force-geekvape",
+      "piece": "cartouches-force-geekvape",
+      "precision": "Cartouche vide à compléter avec une résistance B Series.",
+      "source": "https://store.geekvape.com/products/geekvape-aegis-force-cartridge-pod"
+    },
+    {
+      "appareil": "aegis-force-geekvape",
+      "piece": "resistances-geekvape-b-series",
+      "precision": "Résistance interchangeable pour la cartouche Force.",
+      "source": "https://store.geekvape.com/products/geekvape-aegis-force-cartridge-pod"
+    },
+    {
+      "appareil": "cartouches-force-geekvape",
+      "piece": "resistances-geekvape-b-series",
+      "precision": "Insérez une résistance B Series dans la cartouche vide.",
+      "source": "https://store.geekvape.com/products/geekvape-aegis-force-cartridge-pod"
+    },
+    {
+      "appareil": "magnum-aspire",
+      "piece": "cartouches-magnum-aspire",
+      "precision": "Magnum classique • 0,25 Ω ou 0,40 Ω au choix.",
+      "source": "https://www.aspirecig.com/vape-pods/magnum/",
+      "variantes": [
+        "magnum-025",
+        "magnum-040"
+      ]
+    },
+    {
+      "appareil": "magnum-nano-aspire",
+      "piece": "cartouches-magnum-aspire",
+      "precision": "Magnum Nano • Choisissez la 0,40 Ω. La 0,25 Ω ne convient pas.",
+      "source": "https://www.aspirecig.com/magnum-series/magnum-nano/",
+      "variantes": [
+        "magnum-040"
+      ]
+    },
+    {
+      "appareil": "luxe-xr-max-2-vaporesso",
+      "piece": "cartouches-luxe-xr-vaporesso",
+      "precision": "Cartouche vide Luxe XR à compléter avec une résistance GTX.",
+      "source": "https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max-2"
+    },
+    {
+      "appareil": "luxe-xr-max-2-vaporesso",
+      "piece": "cartouches-luxe-x-vaporesso",
+      "precision": "Version Luxe X de 0,4 Ω avec résistance intégrée.",
+      "source": "https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max-2"
+    },
+    {
+      "appareil": "luxe-xr-max-2-vaporesso",
+      "piece": "resistances-vaporesso-gtx",
+      "precision": "Uniquement avec la cartouche Luxe XR à résistance interchangeable.",
+      "source": "https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max-2"
+    },
+    {
+      "appareil": "cartouches-luxe-xr-vaporesso",
+      "piece": "resistances-vaporesso-gtx",
+      "precision": "Vérifiez la version MTL ou DTL de la cartouche avant de choisir la valeur GTX.",
+      "source": "https://www.vaporesso.com/series-product/luxe-x-series/luxe-xr-max-2"
+    },
+    {
+      "appareil": "cartouches-armour-g-vaporesso",
+      "piece": "resistances-vaporesso-gtx",
+      "precision": "Choisissez la valeur GTX selon la version MTL ou DTL de la cartouche Armour G.",
+      "source": "https://store.vaporesso.com/products/armour-g-series-pods-2pcs"
+    },
+    {
+      "appareil": "kit-vast-vaporesso",
+      "piece": "cartouches-vast-vaporesso-x2",
+      "precision": "Deux cartouches de 10 ml. Chaque cartouche réunit les trois modes Eco, Normal et Power.",
+      "source": "https://www.vaporesso.com/series-product/vast-series/vast-pod"
+    },
+    {
+      "appareil": "melo-6-eleaf",
+      "piece": "resistances-eleaf-ec2-melo",
+      "precision": "Résistances EC2 de la famille EC pour Melo 6.",
+      "source": "https://www.eleafworld.com/melo-6/"
+    },
+    {
+      "appareil": "itank-t-dual-vaporesso",
+      "piece": "resistances-vaporesso-gti",
+      "precision": "Résistances GTi pour le réservoir iTank T.",
+      "source": "https://store.vaporesso.com/fr/products/itank-t"
+    },
+    {
+      "appareil": "z-subohm-5-geekvape",
+      "piece": "resistances-geekvape-z-series",
+      "precision": "Gamme Z Series classique. Vérifiez la puissance inscrite sur la résistance.",
+      "source": "https://store.geekvape.com/products/geekvape-z-series-coil-5pcs"
+    },
+    {
+      "appareil": "z-subohm-5-geekvape",
+      "piece": "resistances-geekvape-z-xm",
+      "precision": "Version Z XM Boost. Vérifiez la puissance inscrite sur la résistance.",
+      "source": "https://store.geekvape.com/products/geekvape-z-series-coil-5pcs"
+    },
+    {
+      "appareil": "z-subohm-se-geekvape",
+      "piece": "resistances-geekvape-z-series",
+      "precision": "Gamme Z Series classique. Vérifiez la puissance inscrite sur la résistance.",
+      "source": "https://store.geekvape.com/products/geekvape-z-series-coil-5pcs"
+    },
+    {
+      "appareil": "z-subohm-se-geekvape",
+      "piece": "resistances-geekvape-z-xm",
+      "precision": "Version Z XM Boost. Vérifiez la puissance inscrite sur la résistance.",
+      "source": "https://store.geekvape.com/products/geekvape-z-series-coil-5pcs"
+    },
+    {
+      "appareil": "centaurus-lost-vape",
+      "piece": "resistances-lost-vape-ub-max",
+      "precision": "Série UB Max pour le réservoir Centaurus Sub Ohm.",
+      "source": "https://lostvape.com/product/centaurus-n200"
+    },
+    {
+      "appareil": "centaurus-sub-coo-lost-vape",
+      "piece": "resistances-lost-vape-ub-max",
+      "precision": "Série UB Max pour le réservoir Centaurus Sub-Coo.",
+      "source": "https://lostvape.com/platform/tank"
+    },
+    {
+      "appareil": "z-nano-v3-geekvape",
+      "piece": "resistances-geekvape-b-series",
+      "precision": "Le Z Nano 3 utilise la série B de Geekvape.",
+      "source": "https://us.geekvape.com/product/Z-Nano-3-Tank.html"
+    },
+    {
+      "appareil": "zenith-nex-innokin",
+      "piece": "resistances-innokin-z-coil",
+      "precision": "Famille Z-Coil d’Innokin. Choisissez la valeur selon votre puissance et votre tirage.",
+      "source": "https://www.innokin.com/zenith-nex"
+    },
+    {
+      "appareil": "zlide-d24-innokin",
+      "piece": "resistances-innokin-z-coil",
+      "precision": "Famille Z-Coil d’Innokin. Choisissez la valeur selon votre puissance et votre tirage.",
+      "source": "https://www.innokin.com/zlide-tube"
+    },
+    {
+      "appareil": "zenith-2-innokin",
+      "piece": "resistances-innokin-z-coil",
+      "precision": "Famille Z-Coil d’Innokin. Choisissez la valeur selon votre puissance et votre tirage.",
+      "source": "https://www.innokin.com/zenith-ii"
+    },
+    {
+      "appareil": "zlide-d24-innokin",
+      "piece": "drip-tip-zlide-innokin",
+      "precision": "Embout de remplacement pour le Zlide.",
+      "source": "https://support.innokin.com/hc/en-us/articles/4403080174355-Zlide"
+    }
+  ],
+  "box": {
+    "aegis-solo-3-geekvape": {
+      "nombre": 1,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 100,
+      "source": "https://store.geekvape.com/products/geekvape-aegis-solo-3-kit-100w-s100"
+    },
+    "vinci-spark-100-voopoo": {
+      "nombre": 1,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 100,
+      "source": "https://www.voopoo.com/fr/vinci-series/vinci-spark100.html"
+    },
+    "centaurus-m100-v2-lost-vape": {
+      "nombre": 1,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 100,
+      "source": "https://www.kumulusvape.fr/mod-box-electronique/24254-box-centaurus-m100-v2-lost-vape.html"
+    },
+    "thelema-solo-100w-lost-vape": {
+      "nombre": 1,
+      "formats": [
+        21700,
+        18650
+      ],
+      "wattsMax": 100,
+      "source": "https://lostvape.com/2025/12/16/guide-to-thelema-solo-100w-box-mod-5-vaping-modes-setup"
+    },
+    "centaurus-n100-lost-vape": {
+      "nombre": 1,
+      "formats": [
+        21700,
+        18650
+      ],
+      "wattsMax": 100,
+      "source": "https://lostvape.com/2026/08/05/how-does-the-centaurus-n100-balance-100w-output-with-a-single-battery"
+    },
+    "thelema-solo-pro-lost-vape": {
+      "nombre": 1,
+      "formats": [
+        21700,
+        18650
+      ],
+      "wattsMax": 100,
+      "source": "https://lostvape.com/product/thelema-solo-100-pro"
+    },
+    "aegis-solo-5-geekvape": {
+      "nombre": 1,
+      "formats": [
+        21700,
+        18650
+      ],
+      "wattsMax": 100,
+      "source": "https://store.geekvape.com/products/geekvape-aegis-solo-5-box-mod-100w"
+    },
+    "aegis-legend-2-l200-geekvape": {
+      "nombre": 2,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 200,
+      "source": "https://us.geekvape.com/product/geekvape-L200.html"
+    },
+    "aegis-legend-3-geekvape": {
+      "nombre": 2,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 200,
+      "source": "https://store.geekvape.com/blogs/faq-products/faq-geekvape-aegis-legend-3-kit-200w"
+    },
+    "aegis-legend-5-geekvape": {
+      "nombre": 2,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 200,
+      "source": "https://store.geekvape.com/products/geekvape-aegis-legend-5-kit-200w"
+    },
+    "centaurus-m200-moonlit-spire-lost-vape": {
+      "nombre": 2,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 200,
+      "source": "https://lostvape.com/product/centaurus-m200"
+    },
+    "centaurus-n200-lost-vape": {
+      "nombre": 2,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 200,
+      "source": "https://lostvape.com/product/centaurus-n200"
+    },
+    "gen-200-vaporesso": {
+      "nombre": 2,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 220,
+      "minimumA": 25,
+      "source": "https://www.vaporesso.com/blog/how-to-change-vaporesso-gen-settings"
+    },
+    "thelema-quest-q200-pro-lost-vape": {
+      "nombre": 2,
+      "formats": [
+        18650
+      ],
+      "wattsMax": 200,
+      "source": "https://lostvape.com/product/thelema-q200-pro"
+    }
+  },
+  "integrees": [
+    "box-batterie-integree-solo-3-geekvape",
+    "huracan-lx-aspire"
+  ],
+  "accus": {
+    "accu-18650-mpv-4000-mah": {
+      "format": 18650,
+      "continuA": 9,
+      "pointeA": 18,
+      "source": "https://mgvape.com/mpv/5654-accus-mpv-4000-mah-imr-18650-18a-1826200320224.html"
+    },
+    "accu-18650-kuurve-4000-mah": {
+      "format": 18650,
+      "continuA": 8,
+      "pointeA": 16,
+      "source": "https://www.kmls.fr/fr/accus/25627-accu-18650-kuurve-4000mah.html"
+    },
+    "accu-18650-mpv-3800-mah": {
+      "format": 18650,
+      "continuA": 10,
+      "pointeA": 20,
+      "source": "https://www.kmls.fr/fr/accus/19605-accu-18650-mpv-3800mah.html"
+    },
+    "accu-30a-21700-mpv-5000-mah": {
+      "format": 21700,
+      "continuA": 30,
+      "pointeA": 90,
+      "source": "https://www.kmls.fr/fr/accus/20317-accu-21700-mpv-5000mah.html"
+    },
+    "accu-kuurve-21700-5000-mah": {
+      "format": 21700,
+      "continuA": 20,
+      "pointeA": 30,
+      "recommandeA": 10,
+      "source": "https://www.kmls.fr/fr/accus/24324-accu-21700-kuurve-5000mah.html"
+    },
+    "accu-samsung-25r": {
+      "format": 18650,
+      "exclu": true,
+      "source": "https://samsungsdi.com/business/isi.html"
+    },
+    "accu-sony-vtc6-3000-mah": {
+      "format": 18650,
+      "exclu": true,
+      "source": "https://www.murata.com/products/batteries/cylindrical/products-search"
+    },
+    "accu-vtc5a-2600-mah-sony": {
+      "format": 18650,
+      "exclu": true,
+      "source": "https://www.murata.com/products/batteries/cylindrical/products-search"
+    }
+  },
+  "chargeurs": {
+    "chargeur-a1-kuurve": {
+      "places": 1,
+      "formats": [
+        18650,
+        21700
+      ],
+      "source": "https://www.kumulusvape.fr/chargeurs/22512-a1-kuurve.html"
+    },
+    "chargeur-a2-kuurve": {
+      "places": 2,
+      "formats": [
+        18650,
+        21700
+      ],
+      "source": "https://www.kumulusvape.fr/chargeurs/22513-a2-kuurve.html"
+    },
+    "chargeur-c4-mpv": {
+      "places": 4,
+      "formats": [
+        18650,
+        21700
+      ],
+      "source": "https://www.masterprovape.fr/"
+    },
+    "chargeur-fc1-mpv": {
+      "places": 1,
+      "formats": [
+        18650,
+        21700
+      ],
+      "source": "https://www.masterprovape.fr/"
+    },
+    "chargeur-fc2-mpv": {
+      "places": 2,
+      "formats": [
+        18650,
+        21700
+      ],
+      "source": "https://www.masterprovape.fr/"
+    },
+    "slim-k2-chargeur-efest": {
+      "places": 2,
+      "formats": [
+        18650,
+        21700
+      ],
+      "source": "https://www.tme.com/Document/8e01fdaa7431a10a0588b608e33d52da/L3EFT-SLIMK2.pdf"
+    }
+  },
+  "secteur": "adaptateur-secteur-usb-2a",
+  "aVerifier": [
+    "resistances-geekvape-z-series",
+    "resistances-geekvape-z-xm",
+    "adaptateur-secteur-usb-2a",
+    "cable-usb-c"
+  ]
+}

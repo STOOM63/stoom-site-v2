@@ -54,10 +54,10 @@
     }
   }
   document.addEventListener('click', event => {
-    const link = event.target.closest('a[href^="/recettes/"]');
+    const link = event.target.closest('a[href^="/recettes/"],a[href^="/equipements/"]');
     if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     if (link.target === '_blank') {
-      if (link.matches('#productGrid .product-card')) openRecipe(link, event);
+      if (link.matches('#productGrid .product-card, #materialGrid .material-card')) openRecipe(link, event);
       return;
     }
     const values = {};

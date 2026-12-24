@@ -70,12 +70,13 @@
    }
   } catch {}
  }
- // Le menu mobile partagé assimile les URL terminées par une barre à l’accueil.
+ // Les URL des fiches se terminent par une barre. Rétablir leur rubrique.
  window.addEventListener('load',()=>{
   const menu=get('stoom-unified-menu');
   if(!menu)return;
+  const rubrique=document.body?.dataset?.page==='equipement'?'materiel.html':'liquides.html';
   for(const a of menu.querySelectorAll('li a')){
-   const active=a.getAttribute('href')==='liquides.html';
+   const active=a.getAttribute('href')===rubrique;
    a.classList.toggle('active',active);
    if(active)a.setAttribute('aria-current','location');
    else a.removeAttribute('aria-current');
@@ -93,6 +94,8 @@
     const address=new URL(location.pathname,location.origin);
     const selected=document.querySelector('[data-ml][aria-pressed=true]');
     if(selected)address.searchParams.set('ml',selected.dataset.ml);
+    const version=document.querySelector('[data-version][aria-pressed=true]');
+    if(version)address.searchParams.set('version',version.dataset.version);
     get('address').value=address.href;
     get('copied').textContent='';
    }

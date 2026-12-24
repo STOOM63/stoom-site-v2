@@ -1,5 +1,6 @@
 [
   {
+    "id": "vilter-2-aspire",
     "nom": "Vilter 2",
     "marque": "Aspire",
     "categorie": "Pods",
@@ -13,6 +14,7 @@
     "ordre": 1
   },
   {
+    "id": "vilter-max-aspire",
     "nom": "Vilter Max",
     "marque": "Aspire",
     "categorie": "Pods",
@@ -26,19 +28,21 @@
     "ordre": 2
   },
   {
+    "id": "xros-6-mini-vaporesso",
     "nom": "XROS 6 Mini",
     "marque": "Vaporesso",
     "categorie": "Pods",
     "type": "Pod rechargeable",
     "profil": "Débutant",
     "usage": "Sevrage, Compact, Polyvalent",
-    "description": "1500 mAh • Pod compact • Excellent rendu saveur",
+    "description": "1 600 mAh • Tirage réglable • Cartouches XROS",
     "image": "uploads/xros-6-mini.webp",
     "badge": "Nouveauté",
     "stock": "Disponible",
     "ordre": 3
   },
   {
+    "id": "vibe-se-vaporesso",
     "nom": "Vibe SE",
     "marque": "Vaporesso",
     "categorie": "Pods",
@@ -52,6 +56,7 @@
     "ordre": 4
   },
   {
+    "id": "peak-2-geekvape",
     "nom": "Peak 2",
     "marque": "Geekvape",
     "categorie": "Pods",
@@ -65,7 +70,8 @@
     "ordre": 5
   },
   {
-    "nom": "Digi Q",
+    "id": "digi-q-geekvape",
+    "nom": "Digi Q Vista",
     "marque": "Geekvape",
     "categorie": "Pods",
     "type": "Pod rechargeable",
@@ -78,6 +84,7 @@
     "ordre": 6
   },
   {
+    "id": "soul-2-geekvape",
     "nom": "Soul 2",
     "marque": "Geekvape",
     "categorie": "Pods",
@@ -90,7 +97,7 @@
     "stock": "Disponible",
     "ordre": 7
   },
-   {
+  {
     "id": "dotpod-max-lite",
     "nom": "DotPod Max Lite",
     "marque": "DotMod",
@@ -105,59 +112,64 @@
     "ordre": 8
   },
   {
+    "id": "aegis-force-geekvape",
     "nom": "Aegis Force",
     "marque": "Geekvape",
     "categorie": "Kits complets",
     "type": "Batterie intégrée",
     "profil": "Confirmé",
     "usage": "Puissance, Grande autonomie, Polyvalent",
-    "description": "3000 mAh • Kit robuste • Très bonne autonomie",
+    "description": "3 200 mAh • Cartouche Force • Résistance B Series interchangeable",
     "image": "uploads/forcefinal.webp",
     "badge": "Grande autonomie",
     "stock": "Disponible",
     "ordre": 50
   },
   {
+    "id": "magnum-aspire",
     "nom": "Magnum",
     "marque": "Aspire",
     "categorie": "Pods rechargeable",
     "type": "Batterie intégrée",
     "profil": "Intermédiaire",
     "usage": "Puissance, Grande autonomie, Polyvalent",
-    "description": "3800 mAh • Grande contenance 6Ml • Très bonne autonomie",
+    "description": "3800 mAh • Cartouche de 6 ml • Très bonne autonomie",
     "image": "uploads/magnum.webp",
     "badge": "Grande contenance • Tirage Chicha ",
     "stock": "Disponible",
     "ordre": 51
   },
   {
+    "id": "magnum-nano-aspire",
     "nom": "Magnum NANO",
     "marque": "Aspire",
     "categorie": "Pods rechargeable",
     "type": "Batterie intégrée",
     "profil": "Intermédiaire",
     "usage": "Puissance, Grande autonomie, Polyvalent",
-    "description": "1800 mAh • Grande contenance 6Ml",
+    "description": "1800 mAh • Cartouche de 6 ml",
     "image": "uploads/magnumnano.webp",
     "badge": "Grande contenance 6Ml • Tirage Chicha ",
     "stock": "Disponible",
     "ordre": 52
   },
   {
+    "id": "luxe-xr-max-2-vaporesso",
     "nom": "Luxe XR Max 2",
     "marque": "Vaporesso",
     "categorie": "Kits complets",
     "type": "Batterie intégrée",
     "profil": "Confirmé",
     "usage": "Puissance, Grande autonomie, Polyvalent",
-    "description": "3000 mAh • Ultra polyvalent • Vape RDL à DL",
+    "description": "3 200 mAh • Cartouches Luxe X ou Luxe XR • Tirage RDL à DL",
     "image": "uploads/luxefinal.webp",
     "badge": "Grande autonomie",
     "stock": "Disponible",
     "ordre": 53
   },
   {
-    "nom": "Box batterie intégrée Solo 3",
+    "id": "box-batterie-integree-solo-3-geekvape",
+    "nom": "Aegis Solo 3 · batterie intégrée",
     "marque": "Geekvape",
     "categorie": "Box batterie intégrée",
     "type": "Box Batterie intégrée",
@@ -170,6 +182,7 @@
     "ordre": 100
   },
   {
+    "id": "huracan-lx-aspire",
     "nom": "Huracan LX",
     "marque": "Aspire",
     "categorie": "Box batterie intégrée",
@@ -179,11 +192,12 @@
     "description": "Batterie intégrée • Bonne autonomie",
     "image": "uploads/huracan-lx.webp",
     "badge": "Meilleure vente",
-    "stock": "Derniere pieces disponible",
+    "stock": "Dernières pièces",
     "ordre": 101
   },
   {
-    "nom": "Aegis Solo 3",
+    "id": "aegis-solo-3-geekvape",
+    "nom": "Aegis Solo 3 · 18650",
     "marque": "Geekvape",
     "categorie": "Box simple accu 18650",
     "type": "Simple accu 18650",
@@ -196,6 +210,7 @@
     "ordre": 150
   },
   {
+    "id": "vinci-spark-100-voopoo",
     "nom": "Vinci Spark 100",
     "marque": "Voopoo",
     "categorie": "Box simple accu 18650",
@@ -209,6 +224,7 @@
     "ordre": 151
   },
   {
+    "id": "centaurus-m100-v2-lost-vape",
     "nom": "Centaurus M100 V2",
     "marque": "Lost Vape",
     "categorie": "Box simple accu 18650",
@@ -218,49 +234,53 @@
     "description": "Simple accu 18650 • Finition premium • Jusqu'à 100W",
     "image": "uploads/centaurus-m100-v2.webp",
     "badge": "Premium",
-    "stock": "Derniere pieces disponible",
+    "stock": "Dernières pièces",
     "ordre": 152
   },
   {
+    "id": "thelema-solo-100w-lost-vape",
     "nom": "Thelema Solo 100W",
     "marque": "Lost Vape",
     "categorie": "Box simple accu 21700",
     "type": "Simple accu 21700",
     "profil": "Intermédiaire",
     "usage": "Polyvalent, Grande autonomie",
-    "description": "Simple accu 21700 / 18650 • Légère • Jusqu'à 100W",
+    "description": "1 accu 21700 ou 18650 avec adaptateur • Jusqu’à 100 W",
     "image": "uploads/thelema-solo-100.webp",
     "badge": "21700",
     "stock": "Disponible",
     "ordre": 200
   },
   {
+    "id": "centaurus-n100-lost-vape",
     "nom": "Centaurus N100",
     "marque": "Lost Vape",
     "categorie": "Box simple accu 21700",
     "type": "Simple accu 21700",
     "profil": "Intermédiaire",
     "usage": "Polyvalent, Grande autonomie",
-    "description": "Simple accu 21700 • Légère • Jusqu'à 100W",
+    "description": "1 accu 21700 ou 18650 avec adaptateur • Jusqu’à 100 W",
     "image": "uploads/centaurus-n100.webp",
     "badge": "21700",
-    "stock": "Derniere pieces disponible",
+    "stock": "Dernières pièces",
     "ordre": 201
   },
   {
+    "id": "thelema-solo-pro-lost-vape",
     "nom": "Thelema Solo PRO",
     "marque": "Lost Vape",
     "categorie": "Box simple accu 21700",
     "type": "Simple accu 21700",
     "profil": "Intermédiaire",
     "usage": "Polyvalent, Grande autonomie",
-    "description": "Simple accu 21700 • Légère • Jusqu'à 100W",
+    "description": "1 accu 21700 ou 18650 avec adaptateur • Jusqu’à 100 W",
     "image": "uploads/thelemasolopro.webp",
     "badge": "21700",
     "stock": "Nouveauté",
     "ordre": 202
   },
   {
+    "id": "aegis-solo-5-geekvape",
     "nom": "Aegis Solo 5",
     "marque": "Geekvape",
     "categorie": "Box simple accu 21700",
@@ -274,6 +294,7 @@
     "ordre": 203
   },
   {
+    "id": "aegis-legend-2-l200-geekvape",
     "nom": "Aegis Legend 2 L200",
     "marque": "Geekvape",
     "categorie": "Box double accus",
@@ -287,6 +308,7 @@
     "ordre": 250
   },
   {
+    "id": "aegis-legend-3-geekvape",
     "nom": "Aegis Legend 3",
     "marque": "Geekvape",
     "categorie": "Box double accus",
@@ -300,6 +322,7 @@
     "ordre": 251
   },
   {
+    "id": "aegis-legend-5-geekvape",
     "nom": "Aegis Legend 5",
     "marque": "Geekvape",
     "categorie": "Box double accus",
@@ -313,19 +336,21 @@
     "ordre": 252
   },
   {
-    "nom": "Centaurus M200 Moonlight Spire",
+    "id": "centaurus-m200-moonlit-spire-lost-vape",
+    "nom": "Centaurus M200 Moonlit Spire",
     "marque": "Lost Vape",
     "categorie": "Box double accus",
     "type": "Double accu 18650",
     "profil": "Confirmé",
     "usage": "Puissance, Polyvalent",
-    "description": "Double accu 18650 • Édition Monolith Spire • 200W",
+    "description": "2 accus 18650 • Édition Moonlit Spire • 200 W",
     "image": "uploads/centaurus-m200-monolith.webp",
     "badge": "Édition limitée",
     "stock": "Disponible",
     "ordre": 255
   },
   {
+    "id": "centaurus-n200-lost-vape",
     "nom": "Centaurus N200",
     "marque": "Lost Vape",
     "categorie": "Box double accus",
@@ -339,6 +364,7 @@
     "ordre": 256
   },
   {
+    "id": "gen-200-vaporesso",
     "nom": "Gen 200",
     "marque": "Vaporesso",
     "categorie": "Box double accus",
@@ -352,6 +378,7 @@
     "ordre": 257
   },
   {
+    "id": "melo-6-eleaf",
     "nom": "Melo 6",
     "marque": "Eleaf",
     "categorie": "Clearomiseurs",
@@ -365,6 +392,7 @@
     "ordre": 300
   },
   {
+    "id": "itank-t-dual-vaporesso",
     "nom": "iTank T Dual",
     "marque": "Vaporesso",
     "categorie": "Clearomiseurs",
@@ -378,6 +406,7 @@
     "ordre": 301
   },
   {
+    "id": "z-subohm-5-geekvape",
     "nom": "Z Subohm 5",
     "marque": "Geekvape",
     "categorie": "Clearomiseurs",
@@ -391,6 +420,7 @@
     "ordre": 302
   },
   {
+    "id": "z-subohm-se-geekvape",
     "nom": "Z Subohm SE",
     "marque": "Geekvape",
     "categorie": "Clearomiseurs",
@@ -404,6 +434,7 @@
     "ordre": 303
   },
   {
+    "id": "centaurus-lost-vape",
     "nom": "Centaurus",
     "marque": "Lost Vape",
     "categorie": "Clearomiseurs",
@@ -417,6 +448,7 @@
     "ordre": 304
   },
   {
+    "id": "centaurus-sub-coo-lost-vape",
     "nom": "Centaurus SUB-COO",
     "marque": "Lost Vape",
     "categorie": "Clearomiseurs",
@@ -430,6 +462,7 @@
     "ordre": 305
   },
   {
+    "id": "z-nano-v3-geekvape",
     "nom": "Z Nano V3",
     "marque": "Geekvape",
     "categorie": "Clearomiseurs",
@@ -443,6 +476,7 @@
     "ordre": 306
   },
   {
+    "id": "zenith-nex-innokin",
     "nom": "Zenith NEX",
     "marque": "Innokin",
     "categorie": "Clearomiseurs",
@@ -456,6 +490,7 @@
     "ordre": 307
   },
   {
+    "id": "zlide-d24-innokin",
     "nom": "Zlide D24",
     "marque": "Innokin",
     "categorie": "Clearomiseurs",
@@ -469,6 +504,7 @@
     "ordre": 308
   },
   {
+    "id": "zenith-2-innokin",
     "nom": "Zenith 2",
     "marque": "Innokin",
     "categorie": "Clearomiseurs",
@@ -482,149 +518,161 @@
     "ordre": 309
   },
   {
+    "id": "resistances-geekvape-b-series",
     "nom": "Résistances Geekvape B Series",
     "marque": "Geekvape",
     "categorie": "Résistances",
     "type": "B Series",
     "profil": "Débutant",
     "usage": "Sevrage, Polyvalent, Saveurs",
-    "description": "0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 1.2 Ω • Compatibles B Series",
+    "description": "0,2 Ω • 0,3 Ω • 0,4 Ω • 0,6 Ω • 1,2 Ω • Compatibles B Series",
     "image": "uploads/resistance-b-series.webp",
     "badge": "B Series",
     "stock": "Disponible",
     "ordre": 350
   },
   {
+    "id": "resistances-geekvape-z-series",
     "nom": "Résistances Geekvape Z Series",
     "marque": "Geekvape",
     "categorie": "Résistances",
     "type": "Z Series",
     "profil": "Confirmé",
     "usage": "Puissance, Saveurs",
-    "description": "0.15 Ω • 0.2 Ω • 0.4 Ω • Compatibles clearomiseurs Z Series",
+    "description": "0,15 Ω • 0,2 Ω • 0,4 Ω • Compatibles clearomiseurs Z Series",
     "image": "uploads/resistance-z-series.webp",
     "badge": "Z Series",
     "stock": "Disponible",
     "ordre": 351
   },
   {
+    "id": "resistances-geekvape-z-xm",
     "nom": "Résistances Geekvape Z XM",
     "marque": "Geekvape",
     "categorie": "Résistances",
     "type": "Z XM",
     "profil": "Confirmé",
     "usage": "Puissance, Grande autonomie",
-    "description": "0.15 Ω • 0.4 Ω • Version Boost • Compatibles Z XM",
+    "description": "0,15 Ω • 0,4 Ω • Version Boost • Compatibles Z XM",
     "image": "uploads/resistance-z-xm.webp",
     "badge": "Z XM Boost",
     "stock": "Disponible",
     "ordre": 352
   },
   {
+    "id": "resistances-geekvape-m-series",
     "nom": "Résistances Geekvape M Series",
     "marque": "Geekvape",
     "categorie": "Résistances",
     "type": "M Series",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "0.14 Ω • 0.15 Ω Quadra • 0.2 Ω Triple • Vape très puissante",
+    "description": "0,14 Ω • 0,15 Ω Quadra • 0,2 Ω Triple • Vape très puissante",
     "image": "uploads/resistance-m-series.webp",
     "badge": "M Series",
     "stock": "Disponible",
     "ordre": 353
   },
   {
+    "id": "resistances-geekvape-p-series",
     "nom": "Résistances Geekvape P Series",
     "marque": "Geekvape",
     "categorie": "Résistances",
     "type": "P Series",
     "profil": "Confirmé",
     "usage": "Puissance, Polyvalent",
-    "description": "0.2 Ω • 0.4 Ω • Compatibles P Series",
+    "description": "0,2 Ω • 0,4 Ω • Compatibles P Series",
     "image": "uploads/resistance-p-series.webp",
     "badge": "P Series",
     "stock": "Disponible",
     "ordre": 354
   },
   {
+    "id": "resistances-vaporesso-gtx",
     "nom": "Résistances Vaporesso GTX",
     "marque": "Vaporesso",
     "categorie": "Résistances",
     "type": "GTX",
     "profil": "Débutant, Intermédiaire",
     "usage": "Sevrage, Polyvalent, Saveurs",
-    "description": "0.15 Ω • 0.2 Ω • 0.3 Ω • 0.4 Ω • 0.6 Ω • 0.8 Ω • 1.2 Ω",
+    "description": "0,15 Ω • 0,2 Ω • 0,3 Ω • 0,4 Ω • 0,6 Ω • 0,8 Ω • 1,2 Ω",
     "image": "uploads/resistance-gtx.webp",
     "badge": "GTX",
     "stock": "Disponible",
     "ordre": 355
   },
   {
+    "id": "resistances-vaporesso-gti",
     "nom": "Résistances Vaporesso GTi",
     "marque": "Vaporesso",
     "categorie": "Résistances",
     "type": "GTi",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "0.15 Ω • 0.2 Ω • 0.4 Ω • 0.5 Ω • Compatibles iTank",
+    "description": "0,15 Ω • 0,2 Ω • 0,4 Ω • 0,5 Ω • Compatibles iTank",
     "image": "uploads/resistance-gti.webp",
     "badge": "GTi",
     "stock": "Disponible",
     "ordre": 356
   },
   {
+    "id": "resistances-vaporesso-euc",
     "nom": "Résistances Vaporesso EUC",
     "marque": "Vaporesso",
     "categorie": "Résistances",
     "type": "EUC",
     "profil": "Intermédiaire",
     "usage": "Polyvalent, Saveurs",
-    "description": "Ceramic 0.3 Ω / 0.6 Ω • Traditional 0.3 Ω / 0.4 Ω / 0.5 Ω",
+    "description": "Ceramic 0,3 Ω / 0,6 Ω • Traditional 0,3 Ω / 0,4 Ω / 0,5 Ω",
     "image": "uploads/resistance-euc.webp",
     "badge": "EUC",
     "stock": "Disponible",
     "ordre": 357
   },
   {
+    "id": "resistances-vaporesso-gt-core",
     "nom": "Résistances Vaporesso GT Core",
     "marque": "Vaporesso",
     "categorie": "Résistances",
     "type": "GT Core",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "0.5 Ω • Compatible GT Core",
+    "description": "0,5 Ω • Compatible GT Core",
     "image": "uploads/resistance-gt-core.webp",
     "badge": "GT Core",
     "stock": "Disponible",
     "ordre": 358
   },
   {
+    "id": "resistances-innokin-z-coil",
     "nom": "Résistances Innokin Z-Coil",
     "marque": "Innokin",
     "categorie": "Résistances",
     "type": "Z-Coil",
     "profil": "Débutant, Intermédiaire",
     "usage": "Sevrage, Saveurs",
-    "description": "0.3 Ω • 0.8 Ω • 1.6 Ω • Compatibles Zenith, Zenith 2, Zenith Nex et Zlide",
+    "description": "0,3 Ω • 0,8 Ω • 1,6 Ω • Compatibles Zenith, Zenith 2, Zenith Nex et Zlide",
     "image": "uploads/resistance-z-coil.webp",
     "badge": "Z-Coil",
     "stock": "Disponible",
     "ordre": 359
   },
   {
+    "id": "resistances-innokin-prism-s",
     "nom": "Résistances Innokin Prism S",
     "marque": "Innokin",
     "categorie": "Résistances",
     "type": "Prism S",
     "profil": "Débutant",
     "usage": "Sevrage, Saveurs",
-    "description": "0.8 Ω • 1.5 Ω • Compatibles Prism S",
+    "description": "0,8 Ω • 1,5 Ω • Compatibles Prism S",
     "image": "uploads/resistance-prism-s.webp",
     "badge": "Prism S",
     "stock": "Disponible",
     "ordre": 360
   },
   {
+    "id": "resistances-innokin-prism-t18e",
     "nom": "Résistances Innokin Prism T18E",
     "marque": "Innokin",
     "categorie": "Résistances",
@@ -638,188 +686,203 @@
     "ordre": 361
   },
   {
+    "id": "resistances-aspire-nautilus",
     "nom": "Résistances Aspire Nautilus",
     "marque": "Aspire",
     "categorie": "Résistances",
     "type": "Nautilus",
     "profil": "Débutant, Intermédiaire",
     "usage": "Sevrage, Saveurs",
-    "description": "0.7 Ω • 1.6 Ω • 1.8 Ω • Compatibles Nautilus",
+    "description": "0,7 Ω • 1,6 Ω • 1,8 Ω • Compatibles Nautilus",
     "image": "uploads/resistance-nautilus.webp",
     "badge": "Nautilus",
     "stock": "Disponible",
     "ordre": 362
   },
   {
+    "id": "resistances-aspire-bp",
     "nom": "Résistances Aspire BP",
     "marque": "Aspire",
     "categorie": "Résistances",
     "type": "BP",
     "profil": "Intermédiaire, Confirmé",
     "usage": "Polyvalent, Puissance",
-    "description": "0.15 Ω • 0.4 Ω • 0.6 Ω • Compatibles BP Series",
+    "description": "0,15 Ω • 0,4 Ω • 0,6 Ω • Compatibles BP Series",
     "image": "uploads/resistance-bp.webp",
     "badge": "BP",
     "stock": "Disponible",
     "ordre": 363
   },
   {
+    "id": "resistances-aspire-bvc-k1",
     "nom": "Résistances Aspire BVC K1",
     "marque": "Aspire",
     "categorie": "Résistances",
     "type": "BVC K1",
     "profil": "Débutant",
     "usage": "Sevrage, Saveurs",
-    "description": "1.6 Ω • 1.8 Ω • Compatibles K1 / BVC",
+    "description": "1,6 Ω • 1,8 Ω • Compatibles K1 / BVC",
     "image": "uploads/resistance-bvc-k1.webp",
     "badge": "BVC K1",
     "stock": "Disponible",
     "ordre": 364
   },
   {
+    "id": "resistances-lost-vape-ub-max",
     "nom": "Résistances Lost Vape UB Max",
     "marque": "Lost Vape",
     "categorie": "Résistances",
     "type": "UB Max",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "0.15 Ω • 0.2 Ω • 0.3 Ω • Compatibles Centaurus Sub Ohm / Sub-Coo",
+    "description": "0,15 Ω • 0,2 Ω • 0,3 Ω • Compatibles Centaurus Sub Ohm / Sub-Coo",
     "image": "uploads/resistance-ub-max.webp",
     "badge": "UB Max",
     "stock": "Disponible",
     "ordre": 365
   },
   {
+    "id": "resistances-lost-vape-ub-ultra",
     "nom": "Résistances Lost Vape UB Ultra",
     "marque": "Lost Vape",
     "categorie": "Résistances",
     "type": "UB Ultra",
     "profil": "Confirmé",
     "usage": "Puissance, Polyvalent",
-    "description": "0.15 Ω • 0.2 Ω • 0.3 Ω • Compatibles UB Ultra / PM-100",
+    "description": "0,15 Ω • 0,2 Ω • 0,3 Ω • Compatibles UB Ultra / PM-100",
     "image": "uploads/resistance-ub-ultra.webp",
     "badge": "UB Ultra",
     "stock": "Disponible",
     "ordre": 366
   },
   {
+    "id": "resistances-lost-vape-ub-mini",
     "nom": "Résistances Lost Vape UB Mini",
     "marque": "Lost Vape",
     "categorie": "Résistances",
     "type": "UB Mini",
     "profil": "Intermédiaire",
     "usage": "Polyvalent",
-    "description": "0.6 Ω • Compatibles UB Mini / Thelema Go",
+    "description": "0,6 Ω • Compatibles UB Mini / Thelema Go",
     "image": "uploads/resistance-ub-mini.webp",
     "badge": "UB Mini",
     "stock": "Disponible",
     "ordre": 367
   },
   {
+    "id": "resistances-voopoo-pnp",
     "nom": "Résistances Voopoo PnP",
     "marque": "Voopoo",
     "categorie": "Résistances",
     "type": "PnP",
     "profil": "Intermédiaire, Confirmé",
     "usage": "Polyvalent, Puissance, Saveurs",
-    "description": "TM2 0.8 Ω • VM1 0.3 Ω • VM3 0.45 Ω • VM4 0.6 Ω • VM5 0.2 Ω • VM6 0.15 Ω",
+    "description": "TM2 0,8 Ω • VM1 0,3 Ω • VM3 0,45 Ω • VM4 0,6 Ω • VM5 0,2 Ω • VM6 0,15 Ω",
     "image": "uploads/resistance-pnp.webp",
     "badge": "PnP",
     "stock": "Disponible",
     "ordre": 368
   },
   {
+    "id": "resistances-voopoo-pnp-x",
     "nom": "Résistances Voopoo PnP X",
     "marque": "Voopoo",
     "categorie": "Résistances",
     "type": "PnP X",
     "profil": "Intermédiaire",
     "usage": "Polyvalent, Saveurs",
-    "description": "0.6 Ω • Compatibles PnP X",
+    "description": "0,6 Ω • Compatibles PnP X",
     "image": "uploads/resistance-pnp-x.webp",
     "badge": "PnP X",
     "stock": "Disponible",
     "ordre": 369
   },
   {
+    "id": "resistances-voopoo-tpp",
     "nom": "Résistances Voopoo TPP",
     "marque": "Voopoo",
     "categorie": "Résistances",
     "type": "TPP",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "DM1 0.15 Ω • DM2 0.2 Ω • DM3 0.15 Ω • DM4 0.3 Ω",
+    "description": "DM1 0,15 Ω • DM2 0,2 Ω • DM3 0,15 Ω • DM4 0,3 Ω",
     "image": "uploads/resistance-tpp.webp",
     "badge": "TPP",
     "stock": "Disponible",
     "ordre": 370
   },
   {
+    "id": "resistances-justfog-q14-q16",
     "nom": "Résistances Justfog Q14 / Q16",
     "marque": "Justfog",
     "categorie": "Résistances",
     "type": "Q14 / Q16",
     "profil": "Débutant",
     "usage": "Sevrage",
-    "description": "1.2 Ω • 1.6 Ω • Compatibles Q14 / Q16 / Q16 Pro",
+    "description": "1,2 Ω • 1,6 Ω • Compatibles Q14 / Q16 / Q16 Pro",
     "image": "uploads/resistance-justfog-q16.webp",
     "badge": "Q14 / Q16",
     "stock": "Disponible",
     "ordre": 371
   },
   {
+    "id": "resistances-vaptio-cosmo",
     "nom": "Résistances Vaptio Cosmo",
     "marque": "Vaptio",
     "categorie": "Résistances",
     "type": "Cosmo",
     "profil": "Débutant, Intermédiaire",
     "usage": "Sevrage, Polyvalent",
-    "description": "0.7 Ω • 1.2 Ω • Compatibles Cosmo",
+    "description": "0,7 Ω • 1,2 Ω • Compatibles Cosmo",
     "image": "uploads/resistance-cosmo.webp",
     "badge": "Cosmo",
     "stock": "Disponible",
     "ordre": 372
   },
   {
+    "id": "resistances-dotmod-dotstick",
     "nom": "Résistances Dotmod DotStick",
     "marque": "Dotmod",
     "categorie": "Résistances",
     "type": "DotStick",
     "profil": "Intermédiaire",
     "usage": "Saveurs",
-    "description": "1.0 Ω • Compatible DotStick",
+    "description": "1,0 Ω • Compatible DotStick",
     "image": "uploads/resistance-dotstick.webp",
     "badge": "DotStick",
     "stock": "Disponible",
     "ordre": 373
   },
   {
+    "id": "resistances-eleaf-ec2-melo",
     "nom": "Résistances Eleaf EC2 Melo",
     "marque": "Eleaf",
     "categorie": "Résistances",
     "type": "EC2",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "0.3 Ω • 0.5 Ω • Compatibles Melo",
+    "description": "0,3 Ω • 0,5 Ω • Compatibles Melo",
     "image": "uploads/resistance-ec2-melo.webp",
     "badge": "EC2 Melo",
     "stock": "Disponible",
     "ordre": 374
   },
   {
+    "id": "resistances-eleaf-hw",
     "nom": "Résistances Eleaf HW",
     "marque": "Eleaf",
     "categorie": "Résistances",
     "type": "HW",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "HW1 0.2 Ω • Compatible HW",
+    "description": "HW1 0,2 Ω • Compatible HW",
     "image": "uploads/resistance-hw.webp",
     "badge": "HW",
     "stock": "Disponible",
     "ordre": 375
   },
   {
+    "id": "resistances-joyetech-bf-ss316",
     "nom": "Résistances Joyetech BF SS316",
     "marque": "Joyetech",
     "categorie": "Résistances",
@@ -833,58 +896,63 @@
     "ordre": 376
   },
   {
+    "id": "resistances-smok-tfv16",
     "nom": "Résistances Smok TFV16",
     "marque": "Smok",
     "categorie": "Résistances",
     "type": "TFV16",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "Dual Mesh 0.12 Ω • Compatible TFV16",
+    "description": "Dual Mesh 0,12 Ω • Compatible TFV16",
     "image": "uploads/resistance-tfv16.webp",
     "badge": "TFV16",
     "stock": "Disponible",
     "ordre": 377
   },
   {
+    "id": "resistances-smok-tfv18",
     "nom": "Résistances Smok TFV18",
     "marque": "Smok",
     "categorie": "Résistances",
     "type": "TFV18",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "0.15 Ω • 0.33 Ω • Compatible TFV18",
+    "description": "0,15 Ω • 0,33 Ω • Compatible TFV18",
     "image": "uploads/resistance-tfv18.webp",
     "badge": "TFV18",
     "stock": "Disponible",
     "ordre": 378
   },
   {
+    "id": "cartouches-xros-vaporesso",
     "nom": "Cartouches XROS",
     "marque": "Vaporesso",
     "categorie": "Cartouches",
     "type": "XROS",
     "profil": "Débutant,Compact",
     "usage": "Sevrage,Compact,Saveurs",
-    "description": "0.4 Ω • 0.6 Ω • 1.0 Ω • 1.2 Ω • Compatibles XROS, XROS Pro et XROS 5.",
+    "description": "0,4 Ω • 0,6 Ω • 1,0 Ω • 1,2 Ω • Compatibles XROS, XROS Pro, XROS 5 et XROS 6 Mini.",
     "image": "uploads/cartouche-xros.webp",
     "badge": "XROS",
     "stock": "Disponible",
     "ordre": 450
   },
   {
+    "id": "cartouches-vibe-se-vaporesso",
     "nom": "Cartouches Vibe SE",
     "marque": "Vaporesso",
     "categorie": "Cartouches",
     "type": "Vibe",
     "profil": "Débutant,Compact",
     "usage": "Sevrage,Compact",
-    "description": "0.6 Ω / 0.8 Ω • Compatibles Vibe et Vibe SE.",
+    "description": "0,6 Ω / 0,8 Ω • Compatibles Vibe et Vibe SE.",
     "image": "uploads/cartouche-vibe.webp",
     "badge": "Vibe",
     "stock": "Disponible",
     "ordre": 451
   },
   {
+    "id": "cartouches-armour-g-vaporesso",
     "nom": "Cartouches Armour G",
     "marque": "Vaporesso",
     "categorie": "Cartouches",
@@ -898,6 +966,7 @@
     "ordre": 452
   },
   {
+    "id": "cartouches-luxe-xr-vaporesso",
     "nom": "Cartouches Luxe XR",
     "marque": "Vaporesso",
     "categorie": "Cartouches",
@@ -911,84 +980,91 @@
     "ordre": 453
   },
   {
+    "id": "cartouches-luxe-x-vaporesso",
     "nom": "Cartouches Luxe X",
     "marque": "Vaporesso",
     "categorie": "Cartouches",
     "type": "Luxe X",
     "profil": "Polyvalent",
     "usage": "Polyvalent,Saveurs",
-    "description": "0.4 Ω • Compatibles Luxe X.",
+    "description": "0,4 Ω • Compatibles Luxe X.",
     "image": "uploads/cartouche-luxe-x.webp",
     "badge": "Luxe X",
     "stock": "Disponible",
     "ordre": 454
   },
   {
+    "id": "cartouches-eco-nano-vaporesso",
     "nom": "Cartouches Eco Nano",
     "marque": "Vaporesso",
     "categorie": "Cartouches",
     "type": "Eco Nano",
     "profil": "Débutant",
     "usage": "Sevrage,Autonomie",
-    "description": "0.8 Ω • Grande autonomie 6 ml.",
+    "description": "0,8 Ω • Grande autonomie 6 ml.",
     "image": "uploads/cartouche-eco-nano.webp",
     "badge": "Eco Nano",
     "stock": "Disponible",
     "ordre": 455
   },
   {
+    "id": "cartouches-veco-go-vaporesso",
     "nom": "Cartouches Veco Go",
     "marque": "Vaporesso",
     "categorie": "Cartouches",
     "type": "Veco Go",
     "profil": "Débutant",
     "usage": "Sevrage,Autonomie",
-    "description": "0.6 Ω • Réservoir 5 ml.",
+    "description": "0,6 Ω • Réservoir 5 ml.",
     "image": "uploads/cartouche-veco-go.webp",
     "badge": "Veco Go",
     "stock": "Disponible",
     "ordre": 456
   },
   {
+    "id": "cartouches-soul-geekvape",
     "nom": "Cartouches Soul",
     "marque": "Geekvape",
     "categorie": "Cartouches",
     "type": "Soul",
     "profil": "Débutant,Compact",
     "usage": "Sevrage,Compact,Saveurs",
-    "description": "0.6 Ω • 1.0 Ω • Compatibles Soul et Soul 2.",
+    "description": "0,6 Ω • 1,0 Ω • Compatibles Soul et Soul 2.",
     "image": "uploads/cartouche-soul.webp",
     "badge": "Soul",
     "stock": "Disponible",
     "ordre": 457
   },
   {
+    "id": "cartouches-peak-geekvape",
     "nom": "Cartouches Peak",
     "marque": "Geekvape",
     "categorie": "Cartouches",
     "type": "Peak",
     "profil": "Débutant",
     "usage": "Sevrage",
-    "description": "0.8 Ω • Compatibles Peak.",
+    "description": "0,8 Ω • 4 ml • Compatibles Peak et Peak 2.",
     "image": "uploads/cartouche-peak.webp",
     "badge": "Peak",
     "stock": "Disponible",
     "ordre": 458
   },
   {
+    "id": "cartouches-digi-q-geekvape",
     "nom": "Cartouches Digi Q",
     "marque": "Geekvape",
     "categorie": "Cartouches",
     "type": "Digi Q",
     "profil": "Débutant",
     "usage": "Sevrage,Compact",
-    "description": "0.6 Ω • Compatibles Digi Q et Vista.",
+    "description": "0,6 Ω • Compatibles Digi Q et Vista.",
     "image": "uploads/cartouche-digi-q.webp",
     "badge": "Digi Q",
     "stock": "Disponible",
     "ordre": 459
   },
   {
+    "id": "cartouches-force-geekvape",
     "nom": "Cartouches Force",
     "marque": "Geekvape",
     "categorie": "Cartouches",
@@ -1002,84 +1078,103 @@
     "ordre": 460
   },
   {
+    "id": "cartouches-vilter-aspire",
     "nom": "Cartouches Vilter",
     "marque": "Aspire",
     "categorie": "Cartouches",
     "type": "Vilter",
     "profil": "Débutant",
     "usage": "Sevrage",
-    "description": "0.8 Ω • 1.0 Ω • Compatibles Vilter et Vilter 2.",
+    "description": "0,8 Ω • 1,0 Ω • Compatibles Vilter, Vilter 2 et Vilter Max.",
     "image": "uploads/cartouche-vilter.webp",
     "badge": "Vilter",
     "stock": "Disponible",
     "ordre": 461
   },
   {
+    "id": "cartouches-fluffi-aspire",
     "nom": "Cartouches Fluffi",
     "marque": "Aspire",
     "categorie": "Cartouches",
     "type": "Fluffi",
     "profil": "Débutant",
     "usage": "Sevrage,Compact",
-    "description": "0.6 Ω • 1.0 Ω • Compatibles Fluffi.",
+    "description": "0,6 Ω • 1,0 Ω • Compatibles Fluffi.",
     "image": "uploads/cartouche-fluffi.webp",
     "badge": "Fluffi",
     "stock": "Disponible",
     "ordre": 462
   },
   {
+    "id": "cartouches-magnum-aspire",
     "nom": "Cartouches Magnum",
     "marque": "Aspire",
     "categorie": "Cartouches",
     "type": "Magnum",
     "profil": "Confirmé",
     "usage": "Puissance",
-    "description": "0.25 Ω • Compatibles Magnum.",
+    "description": "Magnum : 0,25 Ω ou 0,40 Ω • Magnum Nano : 0,40 Ω uniquement parmi ces deux versions.",
     "image": "uploads/cartouche-magnum.webp",
     "badge": "Magnum",
     "stock": "Disponible",
-    "ordre": 463
+    "ordre": 463,
+    "variantes": [
+      {
+        "id": "magnum-025",
+        "ohms": 0.25,
+        "libelle": "0,25 Ω"
+      },
+      {
+        "id": "magnum-040",
+        "ohms": 0.4,
+        "libelle": "0,40 Ω"
+      }
+    ]
   },
   {
+    "id": "cartouches-tg-pod-aspire",
     "nom": "Cartouches TG Pod",
     "marque": "Aspire",
     "categorie": "Cartouches",
     "type": "TG Pod",
     "profil": "Débutant",
     "usage": "Sevrage,Saveurs",
-    "description": "0.8 Ω • 1.0 Ω • Compatibles Cyber G et TG Pod.",
+    "description": "0,8 Ω • 1,0 Ω • Compatibles Cyber G et TG Pod.",
     "image": "uploads/cartouche-tg-pod.webp",
     "badge": "TG Pod",
     "stock": "Disponible",
     "ordre": 464
   },
   {
+    "id": "cartouches-vmate-voopoo",
     "nom": "Cartouches Vmate",
     "marque": "Voopoo",
     "categorie": "Cartouches",
     "type": "Vmate",
     "profil": "Débutant",
     "usage": "Sevrage,Compact",
-    "description": "0.7 Ω • 1.0 Ω • 1.2 Ω • Compatibles Vmate.",
+    "description": "0,7 Ω • 1,0 Ω • 1,2 Ω • Compatibles Vmate.",
     "image": "uploads/cartouche-vmate.webp",
     "badge": "Vmate",
     "stock": "Disponible",
     "ordre": 465
   },
   {
+    "id": "cartouches-ito-voopoo",
     "nom": "Cartouches ITO",
     "marque": "Voopoo",
     "categorie": "Cartouches",
     "type": "ITO",
     "profil": "Débutant",
     "usage": "Sevrage",
-    "description": "0.7 Ω • Compatibles Doric et ITO.",
+    "description": "0,7 Ω • Compatibles Doric et ITO.",
     "image": "uploads/cartouche-ito.webp",
     "badge": "ITO",
     "stock": "Disponible",
     "ordre": 466
   },
   {
+    "id": "cartouches-vprime-oxva",
     "nom": "Cartouches VPrime",
     "marque": "OXVA",
     "categorie": "Cartouches",
@@ -1092,124 +1187,134 @@
     "stock": "Disponible",
     "ordre": 467
   },
-   {
+  {
+    "id": "cartouches-dotpod-max-dotmod",
     "nom": "Cartouches DotPod Max",
     "marque": "Dotmod",
     "categorie": "Cartouches",
     "type": "DotPod",
     "profil": "Polyvalent",
     "usage": "Polyvalent,Saveurs",
-    "description": "Compatibles DotPro Max et Max Lite.",
+    "description": "Compatibles dotPod Max et dotPod Max Lite.",
     "image": "uploads/cartouche-dotpod.webp",
-    "badge": "DotPro",
+    "badge": "dotPod Max",
     "stock": "Disponible",
     "ordre": 468
   },
   {
-    "nom": "Accu 18650 MPV 20A 4000 mAh",
+    "id": "accu-18650-mpv-4000-mah",
+    "nom": "Accu 18650 MPV 4 000 mAh",
     "marque": "MPV",
     "categorie": "Accus",
     "type": "Accu 18650",
     "profil": "Confirmé",
     "usage": "Batterie, Autonomie",
-    "description": "18650 • 4000 mAh • 20A",
+    "description": "9 A en continu • 18 A maximum en pointe • 4 000 mAh",
     "image": "uploads/accu-18650-mpv.webp",
     "badge": "18650",
     "stock": "Disponible",
     "ordre": 550
   },
   {
+    "id": "accu-18650-kuurve-4000-mah",
     "nom": "Accu 18650 Kuurve 4000 mAh",
     "marque": "Kuurve",
     "categorie": "Accus",
     "type": "Accu 18650",
     "profil": "Confirmé",
     "usage": "Batterie, Autonomie",
-    "description": "18650 • 4000 mAh • Double accu conseillé",
+    "description": "18650 • 4 000 mAh • 8 A en continu",
     "image": "uploads/accu-18650-kuurve2.webp",
     "badge": "18650",
     "stock": "Disponible",
     "ordre": 551
   },
   {
-    "nom": "Accu 20A 3800 mAh MPV",
+    "id": "accu-18650-mpv-3800-mah",
+    "nom": "Accu 18650 MPV 3 800 mAh",
     "marque": "MPV",
     "categorie": "Accus",
     "type": "Accu 18650",
     "profil": "Confirmé",
     "usage": "Batterie, Autonomie",
-    "description": "18650 • 3800 mAh • 20A",
+    "description": "10 A en continu • 20 A maximum en pointe • Version 3 800 mAh / 20 A",
     "image": "uploads/accu-3800-mpv.webp",
     "badge": "18650",
     "stock": "Disponible",
     "ordre": 552
   },
   {
+    "id": "accu-samsung-25r",
     "nom": "Accu Samsung 25R",
     "marque": "Samsung",
     "categorie": "Accus",
     "type": "Accu 18650",
     "profil": "Confirmé",
     "usage": "Batterie, Puissance",
-    "description": "18650 • Référence fiable • Forte décharge",
+    "description": "18650 • Le fabricant déconseille l’utilisation de cette cellule seule dans une cigarette électronique.",
     "image": "uploads/accu-25r.webp",
     "badge": "25R",
     "stock": "Disponible",
     "ordre": 553
   },
   {
-    "nom": "Accu 30A 21700 MPV 5000 mAh",
+    "id": "accu-30a-21700-mpv-5000-mah",
+    "nom": "Accu 21700 MPV 5 000 mAh",
     "marque": "MPV",
     "categorie": "Accus",
     "type": "Accu 21700",
     "profil": "Confirmé",
     "usage": "Batterie, Grande autonomie",
-    "description": "21700 • 5000 mAh • 30A",
+    "description": "21700 • 5 000 mAh • 30 A en continu",
     "image": "uploads/accu-21700-mpv.webp",
     "badge": "21700",
     "stock": "Disponible",
     "ordre": 554
   },
   {
+    "id": "accu-kuurve-21700-5000-mah",
     "nom": "Accu Kuurve 21700 5000 mAh",
     "marque": "Kuurve",
     "categorie": "Accus",
     "type": "Accu 21700",
     "profil": "Confirmé",
     "usage": "Batterie, Grande autonomie",
-    "description": "21700 • 5000 mAh • Grande autonomie",
+    "description": "21700 • 5 000 mAh • Courant recommandé de 10 A",
     "image": "uploads/accu-21700-kuurve.webp",
     "badge": "21700",
     "stock": "Disponible",
     "ordre": 555
   },
   {
+    "id": "accu-sony-vtc6-3000-mah",
     "nom": "Accu Sony VTC6 3000 mAh",
     "marque": "Sony",
     "categorie": "Accus",
     "type": "Accu 18650",
     "profil": "Confirmé",
     "usage": "Batterie, Autonomie",
-    "description": "18650 • 3000 mAh • Pour double accus",
+    "description": "18650 • Le fabricant déconseille l’utilisation de cette cellule seule dans une cigarette électronique.",
     "image": "uploads/accu-vtc6.webp",
     "badge": "VTC6",
     "stock": "Disponible",
     "ordre": 556
   },
   {
+    "id": "accu-vtc5a-2600-mah-sony",
     "nom": "Accu VTC5A 2600 mAh",
     "marque": "Sony",
     "categorie": "Accus",
     "type": "Accu 18650",
     "profil": "Confirmé",
     "usage": "Batterie, Puissance",
-    "description": "18650 • 2600 mAh • Haute décharge",
+    "description": "18650 • Le fabricant déconseille l’utilisation de cette cellule seule dans une cigarette électronique.",
     "image": "uploads/accu-vtc5a.webp",
     "badge": "VTC5A",
     "stock": "Disponible",
     "ordre": 557
   },
   {
+    "id": "adaptateur-secteur-usb-usb-c-kuurve",
     "nom": "Adaptateur secteur USB + USB-C Kuurve",
     "marque": "Kuurve",
     "categorie": "Chargeurs",
@@ -1223,6 +1328,7 @@
     "ordre": 600
   },
   {
+    "id": "adaptateur-secteur-fumytech",
     "nom": "Adaptateur secteur Fumytech",
     "marque": "Fumytech",
     "categorie": "Chargeurs",
@@ -1236,19 +1342,21 @@
     "ordre": 601
   },
   {
+    "id": "adaptateur-secteur-usb-2a",
     "nom": "Adaptateur secteur USB 2A",
     "marque": "STOOM",
     "categorie": "Chargeurs",
     "type": "Adaptateur secteur",
     "profil": "Tous profils",
     "usage": "Recharge",
-    "description": "USB 2A • Recharge simple et fiable",
+    "description": "Adaptateur secteur USB 2 A • Vérifiez la tension et le câble de votre chargeur.",
     "image": "uploads/adaptateur-usb-2a.webp",
     "badge": "2A",
     "stock": "Disponible",
     "ordre": 602
   },
   {
+    "id": "cable-usb-c",
     "nom": "Câble USB-C",
     "marque": "STOOM",
     "categorie": "Chargeurs",
@@ -1262,84 +1370,91 @@
     "ordre": 603
   },
   {
+    "id": "chargeur-a1-kuurve",
     "nom": "Chargeur A1 Kuurve",
     "marque": "Kuurve",
     "categorie": "Chargeurs",
     "type": "Chargeur accu",
     "profil": "Confirmé",
     "usage": "Recharge, Batterie",
-    "description": "Simple accu • Charge externe compacte",
+    "description": "1 emplacement • Accus 18650 et 21700",
     "image": "uploads/chargeur-a1-kuurve.webp",
     "badge": "1 accu",
     "stock": "Disponible",
     "ordre": 604
   },
   {
+    "id": "chargeur-a2-kuurve",
     "nom": "Chargeur A2 Kuurve",
     "marque": "Kuurve",
     "categorie": "Chargeurs",
     "type": "Chargeur accu",
     "profil": "Confirmé",
     "usage": "Recharge, Batterie",
-    "description": "Double accus • Charge externe pratique",
+    "description": "2 emplacements • Accus 18650 et 21700",
     "image": "uploads/chargeur-a2-kuurve.webp",
     "badge": "2 accus",
     "stock": "Disponible",
     "ordre": 605
   },
   {
+    "id": "chargeur-c4-mpv",
     "nom": "Chargeur C4 MPV",
     "marque": "MPV",
     "categorie": "Chargeurs",
     "type": "Chargeur accu",
     "profil": "Confirmé",
     "usage": "Recharge, Grande autonomie",
-    "description": "4 accus • Idéal box double accu",
+    "description": "4 emplacements • Accus 18650 et 21700",
     "image": "uploads/chargeur-c4-mpv.webp",
     "badge": "4 accus",
     "stock": "Disponible",
     "ordre": 606
   },
   {
+    "id": "chargeur-fc1-mpv",
     "nom": "Chargeur FC1 MPV",
     "marque": "MPV",
     "categorie": "Chargeurs",
     "type": "Chargeur accu",
     "profil": "Confirmé",
     "usage": "Recharge, Batterie",
-    "description": "Simple accu • Compact et pratique",
+    "description": "1 emplacement • Accus 18650 et 21700",
     "image": "uploads/chargeur-fc1-mpv.webp",
     "badge": "FC1",
     "stock": "Disponible",
     "ordre": 607
   },
   {
+    "id": "chargeur-fc2-mpv",
     "nom": "Chargeur FC2 MPV",
     "marque": "MPV",
     "categorie": "Chargeurs",
     "type": "Chargeur accu",
     "profil": "Confirmé",
     "usage": "Recharge, Batterie",
-    "description": "Double accus • Charge externe",
+    "description": "2 emplacements • Accus 18650 et 21700",
     "image": "uploads/chargeur-fc2-mpv.webp",
     "badge": "FC2",
     "stock": "Disponible",
     "ordre": 608
   },
   {
+    "id": "slim-k2-chargeur-efest",
     "nom": "Slim K2 Chargeur",
     "marque": "Efest",
     "categorie": "Chargeurs",
     "type": "Chargeur accu",
     "profil": "Confirmé",
     "usage": "Recharge, Batterie",
-    "description": "Double accus • Chargeur compact",
+    "description": "2 emplacements • Accus 18650 et 21700",
     "image": "uploads/slim-k2-chargeur.webp",
     "badge": "Slim K2",
     "stock": "Disponible",
     "ordre": 609
   },
   {
+    "id": "bouteille-vide-dual-fill-75-ml",
     "nom": "Bouteille vide Dual Fill 75 ml",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1353,6 +1468,7 @@
     "ordre": 650
   },
   {
+    "id": "coton-cotton-pro-bp-mods",
     "nom": "Coton Cotton Pro BP Mods",
     "marque": "BP Mods",
     "categorie": "Accessoires",
@@ -1366,6 +1482,7 @@
     "ordre": 651
   },
   {
+    "id": "decapsuleur-we-are-vape",
     "nom": "Décapsuleur We Are Vape",
     "marque": "We Are Vape",
     "categorie": "Accessoires",
@@ -1379,6 +1496,7 @@
     "ordre": 652
   },
   {
+    "id": "drip-tip-t2",
     "nom": "Drip Tip T2",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1392,6 +1510,7 @@
     "ordre": 653
   },
   {
+    "id": "drip-tip-teflon",
     "nom": "Drip Tip Téflon",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1405,6 +1524,7 @@
     "ordre": 654
   },
   {
+    "id": "drip-tip-tout-modele",
     "nom": "Drip Tip tout modèle",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1418,6 +1538,7 @@
     "ordre": 655
   },
   {
+    "id": "drip-tip-zlide-innokin",
     "nom": "Drip Tip Zlide",
     "marque": "Innokin",
     "categorie": "Accessoires",
@@ -1431,6 +1552,7 @@
     "ordre": 656
   },
   {
+    "id": "etui",
     "nom": "Étui",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1444,6 +1566,7 @@
     "ordre": 657
   },
   {
+    "id": "etui-silicone-accu-18650",
     "nom": "Étui silicone accu 18650",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1457,6 +1580,7 @@
     "ordre": 658
   },
   {
+    "id": "filtre-pod-vilter-vilter-v2-vilter-max-aspire",
     "nom": "Filtre pod Vilter / Vilter v2 / Vilter MAX",
     "marque": "Aspire",
     "categorie": "Accessoires",
@@ -1470,6 +1594,7 @@
     "ordre": 659
   },
   {
+    "id": "fiole-bouteille-vide-toute-contenance",
     "nom": "Fiole / bouteille vide toute contenance",
     "marque": "Sans Marque",
     "categorie": "Accessoires",
@@ -1483,6 +1608,7 @@
     "ordre": 660
   },
   {
+    "id": "mini-tools-kit-v2-geekvape",
     "nom": "Mini Tools Kit V2 Geekvape",
     "marque": "Geekvape",
     "categorie": "Accessoires",
@@ -1496,6 +1622,7 @@
     "ordre": 661
   },
   {
+    "id": "pochette-neoprene-s-ou-l",
     "nom": "Pochette néoprène S ou L",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1509,6 +1636,7 @@
     "ordre": 662
   },
   {
+    "id": "porte-interchangeable-bt200-limited-lost-vape",
     "nom": "Porte interchangeable BT200 Limited",
     "marque": "Lost Vape",
     "categorie": "Accessoires",
@@ -1522,8 +1650,9 @@
     "ordre": 663
   },
   {
+    "id": "portes-m200-rose-lost-vape",
     "nom": "Portes M200 Rose",
-    "marque": "Geekvape",
+    "marque": "Lost Vape",
     "categorie": "Accessoires",
     "type": "Pièce détachée",
     "profil": "Confirmé",
@@ -1535,6 +1664,7 @@
     "ordre": 664
   },
   {
+    "id": "protection-tpu-armour-itank-5-ml-vaporesso",
     "nom": "Protection TPU Armour iTank 5 ml",
     "marque": "Vaporesso",
     "categorie": "Accessoires",
@@ -1548,6 +1678,7 @@
     "ordre": 665
   },
   {
+    "id": "protection-tpu-armour-itank-8-ml-vaporesso",
     "nom": "Protection TPU Armour iTank 8 ml",
     "marque": "Vaporesso",
     "categorie": "Accessoires",
@@ -1561,6 +1692,7 @@
     "ordre": 666
   },
   {
+    "id": "pyrex",
     "nom": "Pyrex",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1574,6 +1706,7 @@
     "ordre": 667
   },
   {
+    "id": "sacoche-de-transport-army-camouflage",
     "nom": "Sacoche de transport Army Camouflage",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1587,6 +1720,7 @@
     "ordre": 668
   },
   {
+    "id": "spray-hydroalcoolique-vanille-100-ml-akiva",
     "nom": "Spray hydroalcoolique vanille 100 ml",
     "marque": "Akiva",
     "categorie": "Accessoires",
@@ -1600,6 +1734,7 @@
     "ordre": 669
   },
   {
+    "id": "support-e-cig-voiture",
     "nom": "Support e-cig voiture",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1613,6 +1748,7 @@
     "ordre": 670
   },
   {
+    "id": "vape-band-heroes",
     "nom": "Vape Band Heroes",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1626,6 +1762,7 @@
     "ordre": 671
   },
   {
+    "id": "wrap-divers-installation-21700",
     "nom": "Wrap divers + installation 21700",
     "marque": "STOOM",
     "categorie": "Accessoires",
@@ -1639,6 +1776,7 @@
     "ordre": 672
   },
   {
+    "id": "wrap-dotmod-installation-18650",
     "nom": "Wrap Dotmod + installation 18650",
     "marque": "Dotmod",
     "categorie": "Accessoires",
@@ -1652,6 +1790,7 @@
     "ordre": 673
   },
   {
+    "id": "thelema-quest-q200-pro-lost-vape",
     "nom": "Thelema Quest Q200 PRO",
     "marque": "Lost Vape",
     "categorie": "Box double accus",
@@ -1677,5 +1816,21 @@
     "badge": "10 ml",
     "stock": "Nouveauté",
     "ordre": 0
+  },
+  {
+    "id": "cartouches-vast-vaporesso-x2",
+    "nom": "Cartouches VAST 10 ml × 2",
+    "marque": "Vaporesso",
+    "categorie": "Cartouches",
+    "type": "VAST",
+    "profil": "Débutant, Intermédiaire",
+    "usage": "Polyvalent",
+    "description": "Lot de 2 cartouches de 10 ml • Résistance intégrée 3 en 1 (0,8 / 0,6 / 0,4 Ω) • Pour le kit VAST.",
+    "image": "uploads/cartouches-vast-vaporesso-x2.webp",
+    "badge": "10 ml × 2",
+    "stock": "Nouveauté",
+    "ordre": 449,
+    "contenanceMl": 10,
+    "quantiteLot": 2
   }
 ]

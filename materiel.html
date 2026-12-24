@@ -662,7 +662,10 @@ header{
   transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
 }
 
-.material-card[id]{scroll-margin-top:118px}
+.material-card[id]{scroll-margin-top:138px}
+a.material-card{color:inherit;text-decoration:none}
+a.material-card:focus-visible{outline:2px solid var(--m-accent);outline-offset:4px}
+body main.material-signature a.material-card:hover h2{color:var(--m-accent)}
 .material-card.is-linked,.material-card:target{
   outline:2px solid var(--m-gold);
   outline-offset:4px;
@@ -1770,6 +1773,7 @@ body main.material-signature::after{
   </div>
 </footer>
 
+<script src="/assets/recettes-liens.js?v=20261224-m1"></script>
 <script>
 (function(){
   "use strict";
@@ -1853,7 +1857,7 @@ body main.material-signature::after{
 
   async function loadMaterials(){
     try{
-      const response = await fetch("data/materiel.json?v=22", {cache:"no-store"});
+      const response = await fetch("data/materiel.json?v=23", {cache:"no-store"});
       if(!response.ok) throw new Error("JSON introuvable");
       const data = await response.json();
       allMaterials = Array.isArray(data) ? data : fallbackMaterials;
@@ -2133,9 +2137,13 @@ body main.material-signature::after{
       const stock = item.stock || "Boutique";
       const stockClass = getStockClass(stock);
       const tags = buildTagList(item);
+      const linked = /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.id || "");
+      const link = linked
+        ? ' id="' + item.id + '" href="/equipements/' + item.id + '/" target="_blank" rel="noopener" aria-label="Voir la fiche ' + escapeHtml(item.nom + ' · ' + item.marque) + ' (nouvel onglet)"'
+        : "";
 
       return `
-        <article class="material-card"${item.id ? ' id="' + escapeHtml(item.id) + '"' : ""}>
+        <${linked ? "a" : "article"} class="material-card"${link}>
           <div class="material-img">
             <div class="floating-badge">${escapeHtml(badge)}</div>
             <img src="${escapeHtml(image)}" alt="${escapeHtml(item.nom || "Matériel vape STOOM")}" loading="lazy" decoding="async">
@@ -2156,10 +2164,10 @@ body main.material-signature::after{
             </div>
 
             <div class="card-cta">
-              <span>Conseil en boutique</span>
+              <span>${linked ? "Voir la fiche" : "Conseil en boutique"}</span>
             </div>
           </div>
-        </article>
+        </${linked ? "a" : "article"}>
       `;
     }).join("");
 
