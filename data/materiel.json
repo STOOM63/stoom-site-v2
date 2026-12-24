@@ -1662,5 +1662,19 @@
     "badge": "Nouveauté",
     "stock": "Disponible",
     "ordre": 673
+  },
+  {
+    "id": "kit-vast-vaporesso",
+    "nom": "Kit Pod VAST 10 ml",
+    "marque": "Vaporesso",
+    "categorie": "Pods",
+    "type": "Pod rechargeable",
+    "profil": "Débutant, Intermédiaire",
+    "usage": "Polyvalent",
+    "description": "Batterie de 1 600 mAh • 30 W max. • Tirage réglable • Cartouche 3 en 1 (0,8 / 0,6 / 0,4 Ω) • USB-C",
+    "image": "uploads/kit-vast-vaporesso.webp",
+    "badge": "10 ml",
+    "stock": "Nouveauté",
+    "ordre": 0
   }
 ]

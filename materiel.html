@@ -662,6 +662,12 @@ header{
   transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
 }
 
+.material-card[id]{scroll-margin-top:118px}
+.material-card.is-linked,.material-card:target{
+  outline:2px solid var(--m-gold);
+  outline-offset:4px;
+}
+
 .material-card:hover{
   transform:translateY(-5px);
   border-color:rgba(142,234,255,.47);
@@ -1847,7 +1853,7 @@ body main.material-signature::after{
 
   async function loadMaterials(){
     try{
-      const response = await fetch("data/materiel.json?v=20", {cache:"no-store"});
+      const response = await fetch("data/materiel.json?v=21", {cache:"no-store"});
       if(!response.ok) throw new Error("JSON introuvable");
       const data = await response.json();
       allMaterials = Array.isArray(data) ? data : fallbackMaterials;
@@ -1858,6 +1864,14 @@ body main.material-signature::after{
     buildCategoryStrip();
     buildSelectFilters();
     renderMaterials();
+
+    // Le navigateur peut avoir cherché l’ancre avant le chargement du catalogue.
+    if(!location.hash) return;
+    const card = document.getElementById(location.hash.slice(1));
+    if(card && els.grid.contains(card)){
+      card.classList.add("is-linked");
+      card.scrollIntoView({block:"start", behavior:"instant"});
+    }
   }
 
   function uniqueSingleValues(key, baseItems){
@@ -2121,7 +2135,7 @@ body main.material-signature::after{
       const tags = buildTagList(item);
 
       return `
-        <article class="material-card">
+        <article class="material-card"${item.id ? ' id="' + escapeHtml(item.id) + '"' : ""}>
           <div class="material-img">
             <div class="floating-badge">${escapeHtml(badge)}</div>
             <img src="${escapeHtml(image)}" alt="${escapeHtml(item.nom || "Matériel vape STOOM")}" loading="lazy" decoding="async">
